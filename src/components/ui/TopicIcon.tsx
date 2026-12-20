@@ -1,18 +1,18 @@
 import {
   Boxes,
+  Cpu,
   Database,
   LayoutTemplate,
   PenTool,
   Server,
   ShieldCheck,
   Smartphone,
-  Sparkles,
   Users,
   type LucideIcon,
 } from "lucide-react";
 
 const ICONS: Record<string, LucideIcon> = {
-  sparkles: Sparkles,
+  sparkles: Cpu,
   server: Server,
   database: Database,
   shield: ShieldCheck,
@@ -32,6 +32,6 @@ export function TopicIcon({
   className?: string;
   strokeWidth?: number;
 }) {
-  const Icon = ICONS[icon] ?? Sparkles;
+  const Icon = ICONS[icon] ?? Cpu;
   return <Icon className={className} strokeWidth={strokeWidth} aria-hidden="true" />;
 }

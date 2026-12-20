@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
-import { DM_Sans, JetBrains_Mono, Newsreader } from "next/font/google";
+import { DM_Sans } from "next/font/google";
+import Script from "next/script";
 import "./globals.css";
 import { getCurrentUser } from "@/lib/auth";
 import { AppShell } from "@/components/layout/AppShell";
@@ -10,28 +11,19 @@ const dmSans = DM_Sans({
   variable: "--font-dm-sans",
   subsets: ["latin"],
   display: "swap",
-});
-
-const newsreader = Newsreader({
-  variable: "--font-newsreader",
-  subsets: ["latin"],
-  display: "swap",
   style: ["normal", "italic"],
 });
 
-const jetbrainsMono = JetBrains_Mono({
-  variable: "--font-jetbrains-mono",
-  subsets: ["latin"],
-  display: "swap",
-});
+// Applies the stored (or system) theme before first paint to avoid a flash.
+const themeInitScript = `(function(){try{var t=localStorage.getItem("techstack-theme");if(t==="dark"||(!t&&window.matchMedia("(prefers-color-scheme: dark)").matches)){document.documentElement.classList.add("dark")}}catch(e){}})()`;
 
 export const metadata: Metadata = {
   title: {
-    default: "TechStack — The engineering reading room",
-    template: "%s — TechStack",
+    default: "TechStack: The engineering reading room",
+    template: "%s | TechStack",
   },
   description:
-    "TechStack brings the best writing from the teams building the internet — Uber, Netflix, Meta, DoorDash, Airbnb, Google, Spotify and more — into one calm, searchable reading room.",
+    "TechStack brings the best writing from the teams building the internet: Uber, Netflix, Meta, DoorDash, Airbnb, Google, Spotify and more, in one calm, searchable reading room.",
   applicationName: "TechStack",
   keywords: [
     "engineering blogs",
@@ -41,7 +33,7 @@ export const metadata: Metadata = {
     "developer reading",
   ],
   openGraph: {
-    title: "TechStack — The engineering reading room",
+    title: "TechStack: The engineering reading room",
     description:
       "The best writing from the teams building the internet, in one calm, searchable reading room.",
     type: "website",
@@ -49,14 +41,17 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "TechStack — The engineering reading room",
+    title: "TechStack: The engineering reading room",
     description:
       "The best writing from the teams building the internet, in one calm, searchable reading room.",
   },
 };
 
 export const viewport: Viewport = {
-  themeColor: "#f6f2ea",
+  themeColor: [
+    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
+    { media: "(prefers-color-scheme: dark)", color: "#121212" },
+  ],
   width: "device-width",
   initialScale: 1,
 };
@@ -64,11 +59,11 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const user = await getCurrentUser();
   return (
-    <html
-      lang="en"
-      className={`${dmSans.variable} ${newsreader.variable} ${jetbrainsMono.variable} h-full antialiased`}
-    >
+    <html lang="en" className={`${dmSans.variable} h-full antialiased`} suppressHydrationWarning>
       <body className="min-h-full">
+        <Script id="techstack-theme-init" strategy="beforeInteractive">
+          {themeInitScript}
+        </Script>
         <AppShell user={user}>{children}</AppShell>
       </body>
     </html>

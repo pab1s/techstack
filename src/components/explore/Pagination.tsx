@@ -62,7 +62,7 @@ export function Pagination({
         </span>
       )}
 
-      <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted">
+      <p className="font-sans text-[10.5px] text-muted">
         Page {current} of {totalPages}
       </p>
 

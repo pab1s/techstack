@@ -15,7 +15,7 @@ export function MobileNav() {
   return (
     <nav
       aria-label="Mobile navigation"
-      className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/92 pb-[env(safe-area-inset-bottom)] backdrop-blur-xl lg:hidden"
+      className="fixed inset-x-0 bottom-0 z-40 border-t border-line bg-paper/92 pb-[env(safe-area-inset-bottom)] lg:hidden"
     >
       <div className="grid h-[58px] grid-cols-5">
         {MOBILE_NAV.map((item) => {
@@ -27,13 +27,13 @@ export function MobileNav() {
               href={item.href}
               aria-current={active ? "page" : undefined}
               className={cn(
-                "relative flex flex-col items-center justify-center gap-1 text-[9.5px] font-semibold tracking-[0.01em] transition-colors",
+                "relative flex flex-col items-center justify-center gap-1 text-[9.5px] font-semibold transition-colors",
                 active ? "text-ink" : "text-muted hover:text-ink-soft",
               )}
             >
-              {active ? <span className="absolute top-0 h-[2px] w-7 rounded-full bg-ember" /> : null}
+              {active ? <span className="absolute top-0 h-[2px] w-7 rounded-md bg-ink" /> : null}
               <Icon
-                className={cn("h-[18px] w-[18px]", active ? "text-ember" : "text-muted")}
+                className={cn("h-[18px] w-[18px]", active ? "text-ink" : "text-muted")}
                 strokeWidth={active ? 2.3 : 1.8}
               />
               {item.label}

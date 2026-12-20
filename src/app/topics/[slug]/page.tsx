@@ -51,7 +51,7 @@ export async function generateMetadata({ params }: TopicPageProps): Promise<Meta
   const topic = getTopicBySlug(slug);
   if (!topic) return { title: "Topic not found" };
   return {
-    title: `${topic.name} — Topics`,
+    title: `${topic.name} | Topics`,
     description: topic.description,
   };
 }
@@ -118,28 +118,18 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
         <span className="font-semibold text-ink">{topic.name}</span>
       </nav>
 
-      <header className="relative mt-4 overflow-hidden rounded-[28px] border border-line bg-card shadow-[0_1px_0_rgba(255,255,255,0.7)_inset]">
-        <div
-          className="absolute inset-x-0 top-0 h-1.5"
-          style={{ backgroundColor: topic.accent }}
-          aria-hidden="true"
-        />
-        <div className="p-5 pt-7 sm:p-8 sm:pt-9 lg:p-10 lg:pt-10">
+      <header className="relative mt-4 overflow-hidden rounded-2xl border border-line bg-card ">
+        <div className="p-5 sm:p-8 lg:p-10">
           <div className="flex flex-col gap-5 sm:flex-row sm:items-start sm:gap-6">
             <span
-              className="flex h-16 w-16 shrink-0 items-center justify-center rounded-[20px] border sm:h-[72px] sm:w-[72px] sm:rounded-[22px]"
-              style={{
-                backgroundColor: `color-mix(in srgb, ${topic.accent} 12%, #fbf9f4)`,
-                borderColor: `color-mix(in srgb, ${topic.accent} 24%, #e2dbce)`,
-                color: topic.accent,
-              }}
+              className="flex h-16 w-16 shrink-0 items-center justify-center rounded-xl bg-paper-deep text-ink-soft sm:h-[72px] sm:w-[72px]"
               aria-hidden="true"
             >
               <TopicIcon icon={topic.icon} className="h-8 w-8" strokeWidth={1.7} />
             </span>
 
             <div className="min-w-0 flex-1">
-              <p className="eyebrow text-ember">Topic</p>
+              <p className="eyebrow text-ink">Topic</p>
               <h1 className="mt-2 font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[48px] lg:text-[56px]">
                 {topic.name}
               </h1>
@@ -152,17 +142,12 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
           </div>
 
           <div className="mt-7 flex flex-wrap items-center gap-x-5 gap-y-2.5 border-t border-line pt-5">
-            <span className="inline-flex items-center gap-2.5 font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted">
-              <span
-                className="h-[3px] w-7 rounded-full"
-                style={{ backgroundColor: topic.accent }}
-                aria-hidden="true"
-              />
+            <span className="inline-flex items-center gap-2.5 font-sans text-[10.5px] text-muted">
               {topic.postCount} {topic.postCount === 1 ? "post" : "posts"} tagged
             </span>
             <Link
               href={`/search?q=${encodeURIComponent(topic.name)}`}
-              className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink-soft transition-colors hover:text-ember"
+              className="inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink-soft transition-colors hover:text-ink"
             >
               Search all briefs in {topic.name}
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -172,16 +157,16 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
       </header>
 
       {/* Filters */}
-      <div className="mt-6 rounded-[24px] border border-line bg-card/70 p-4 sm:p-5">
+      <div className="mt-6 rounded-2xl bg-card p-4 sm:p-5">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <div className="flex flex-wrap items-center gap-2" role="group" aria-label="Sort posts">
             <Link
               href={latestHref}
               aria-current={sort === "latest" ? "page" : undefined}
               className={cn(
-                "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-[12.5px] font-semibold transition-colors",
+                "inline-flex h-8 items-center gap-1.5 rounded-lg border px-3.5 text-[12.5px] font-semibold transition-colors",
                 sort === "latest"
-                  ? "border-ink bg-ink text-cream"
+                  ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
               )}
             >
@@ -192,9 +177,9 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
               href={popularHref}
               aria-current={sort === "popular" ? "page" : undefined}
               className={cn(
-                "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-[12.5px] font-semibold transition-colors",
+                "inline-flex h-8 items-center gap-1.5 rounded-lg border px-3.5 text-[12.5px] font-semibold transition-colors",
                 sort === "popular"
-                  ? "border-ink bg-ink text-cream"
+                  ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
               )}
             >
@@ -222,12 +207,12 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
               defaultValue={q}
               placeholder={`Search in ${topic.name}…`}
               autoComplete="off"
-              className="h-10 w-full rounded-full border border-line-strong bg-white/70 pl-10 pr-12 text-[13px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white"
+              className="h-10 w-full rounded-xl border border-transparent bg-paper-deep pl-10 pr-12 text-[13px] text-ink outline-none transition-colors placeholder:text-faint focus:border-line-strong focus:bg-card"
             />
             <button
               type="submit"
               aria-label={`Search within ${topic.name}`}
-              className="absolute right-1.5 top-1/2 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-full bg-ink text-cream transition-colors hover:bg-night-soft"
+              className="absolute right-1.5 top-1/2 inline-flex h-7 w-7 -translate-y-1/2 items-center justify-center rounded-md bg-ink text-paper transition-colors hover:opacity-85"
             >
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
             </button>
@@ -240,7 +225,7 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
             role="group"
             aria-label="Time window"
           >
-            <span className="mr-1.5 font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+            <span className="mr-1.5 font-sans text-[10px] text-faint">
               Window
             </span>
             {WINDOWS.map((item) => {
@@ -255,9 +240,9 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
                   })}
                   aria-current={active ? "true" : undefined}
                   className={cn(
-                    "inline-flex h-7 items-center rounded-full border px-3 text-[11.5px] font-semibold transition-colors",
+                    "inline-flex h-7 items-center rounded-md border px-3 text-[11.5px] font-semibold transition-colors",
                     active
-                      ? "border-ember bg-ember-soft text-ember-dark"
+                      ? "border-ink bg-ink text-paper"
                       : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
                   )}
                 >
@@ -296,7 +281,7 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
                 sort: baseParams.sort,
                 window: baseParams.window,
               })}
-              className="inline-flex items-center gap-1 text-[12px] font-semibold text-ink-soft transition-colors hover:text-ember"
+              className="inline-flex items-center gap-1 text-[12px] font-semibold text-ink-soft transition-colors hover:text-ink"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
               Clear search
@@ -327,7 +312,7 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
                       sort: baseParams.sort,
                       window: baseParams.window,
                     })}
-                    className="inline-flex h-10 items-center gap-2 rounded-full bg-ink px-4 text-[13px] font-semibold text-cream transition-colors hover:bg-night-soft"
+                    className="inline-flex h-10 items-center gap-2 rounded-md bg-ink px-4 text-[13px] font-semibold text-paper transition-colors hover:opacity-85"
                   >
                     Clear search
                   </Link>
@@ -335,7 +320,7 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
                 {sort === "popular" || page > 1 ? (
                   <Link
                     href={isFiltered ? buildHref(path, { q }) : path}
-                    className="inline-flex h-10 items-center gap-2 rounded-full border border-line-strong bg-card px-4 text-[13px] font-semibold text-ink transition-colors hover:border-ink/35 hover:bg-white"
+                    className="inline-flex h-10 items-center gap-2 rounded-md border border-line-strong bg-card px-4 text-[13px] font-semibold text-ink transition-colors hover:border-ink/35 hover:bg-paper-deep"
                   >
                     {isFiltered ? "Show all in this topic" : "Back to latest"}
                   </Link>
@@ -347,7 +332,7 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
               ? `We couldn't find indexed briefs matching “${q}” in ${topic.name}. Try a broader word, or search across every subject.`
               : sort === "popular"
                 ? "No briefs with Hacker News discussion fall inside this window. Try a wider window, or switch to the latest writing."
-                : "No briefs have been filed under this subject yet. New writing is indexed continuously — check back soon."}
+                : "No briefs have been filed under this subject yet. New writing is indexed continuously. Check back soon."}
           </EmptyState>
         )}
       </section>
@@ -363,24 +348,20 @@ export default async function TopicPage({ params, searchParams }: TopicPageProps
               <Link
                 key={item.id}
                 href={`/topics/${item.slug}`}
-                className="group inline-flex items-center gap-2 rounded-full border border-line bg-card py-1.5 pl-2 pr-3.5 text-[12.5px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-white hover:text-ink"
+                className="group inline-flex items-center gap-2 rounded-md border border-line bg-card py-1.5 pl-2 pr-3.5 text-[12.5px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-paper-deep hover:text-ink"
               >
                 <span
-                  className="flex h-6 w-6 items-center justify-center rounded-full"
-                  style={{
-                    backgroundColor: `color-mix(in srgb, ${item.accent} 13%, transparent)`,
-                    color: item.accent,
-                  }}
+                  className="flex h-6 w-6 items-center justify-center rounded-md border border-line bg-paper text-ink-soft"
                 >
                   <TopicIcon icon={item.icon} className="h-3.5 w-3.5" strokeWidth={1.9} />
                 </span>
                 {item.name}
-                <span className="font-mono text-[10px] font-normal text-faint">{item.postCount}</span>
+                <span className="font-sans text-[10px] font-normal text-faint">{item.postCount}</span>
               </Link>
             ))}
             <Link
               href="/topics"
-              className="inline-flex h-9 items-center gap-1.5 rounded-full px-3 text-[12.5px] font-semibold text-ink transition-colors hover:bg-ink/[0.055]"
+              className="inline-flex h-9 items-center gap-1.5 rounded-md px-3 text-[12.5px] font-semibold text-ink transition-colors hover:bg-ink/[0.055]"
             >
               All topics
               <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />

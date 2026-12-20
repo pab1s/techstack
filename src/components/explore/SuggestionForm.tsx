@@ -63,7 +63,7 @@ export function SuggestionForm() {
       setSubmittedName(name);
       setStatus("success");
     } catch {
-      setError("Network error — please check your connection and try again.");
+      setError("Network error. Please check your connection and try again.");
       setStatus("idle");
     }
   }
@@ -72,15 +72,15 @@ export function SuggestionForm() {
     return (
       <div
         role="status"
-        className="rounded-[24px] border border-pine/25 bg-pine-soft/60 p-6 sm:p-7"
+        className="rounded-lg border border-pine/25 bg-pine-soft/60 p-6 sm:p-7"
       >
         <div className="flex items-start gap-3.5">
-          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full bg-pine text-white">
+          <span className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md bg-pine text-white">
             <CheckCircle2 className="h-5 w-5" aria-hidden="true" />
           </span>
           <div className="min-w-0">
             <h3 className="font-serif text-[24px] font-medium leading-tight tracking-[-0.025em] text-ink">
-              Thanks — suggestion received.
+              Suggestion received.
             </h3>
             <p className="mt-2 text-[13.5px] leading-[1.7] text-ink-soft">
               We saved <span className="font-semibold text-ink">{submittedName}</span> for review.
@@ -109,7 +109,7 @@ export function SuggestionForm() {
       key={formKey}
       onSubmit={handleSubmit}
       noValidate
-      className="rounded-[24px] border border-line bg-card p-5 shadow-[0_1px_0_rgba(255,255,255,0.7)_inset] sm:p-7"
+      className="rounded-lg border border-line bg-card p-5 sm:p-7"
     >
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
@@ -127,7 +127,7 @@ export function SuggestionForm() {
             maxLength={120}
             autoComplete="off"
             placeholder="e.g. Discord Engineering"
-            className="mt-1.5 h-11 w-full rounded-xl border border-line-strong bg-paper/50 px-3.5 text-[14px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white"
+            className="mt-1.5 h-11 w-full rounded-md border border-line-strong bg-paper/50 px-3.5 text-[14px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-card"
           />
         </div>
         <div>
@@ -145,7 +145,7 @@ export function SuggestionForm() {
             maxLength={400}
             autoComplete="off"
             placeholder="https://example.com/engineering"
-            className="mt-1.5 h-11 w-full rounded-xl border border-line-strong bg-paper/50 px-3.5 text-[14px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white"
+            className="mt-1.5 h-11 w-full rounded-md border border-line-strong bg-paper/50 px-3.5 text-[14px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-card"
           />
         </div>
       </div>
@@ -163,11 +163,11 @@ export function SuggestionForm() {
           rows={3}
           maxLength={600}
           placeholder="Publisher-owned engineering blog, research lab, or team writing worth indexing…"
-          className="mt-1.5 w-full resize-y rounded-xl border border-line-strong bg-paper/50 px-3.5 py-2.5 text-[14px] leading-relaxed text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white"
+          className="mt-1.5 w-full resize-y rounded-md border border-line-strong bg-paper/50 px-3.5 py-2.5 text-[14px] leading-relaxed text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-card"
         />
       </div>
 
-      {/* Honeypot field for bots — hidden from people and assistive tech. */}
+      {/* Honeypot field for bots: hidden from people and assistive tech. */}
       <div className="hidden" aria-hidden="true">
         <label htmlFor="suggestion-website">Website</label>
         <input id="suggestion-website" name="website" type="text" tabIndex={-1} autoComplete="off" />
@@ -176,7 +176,7 @@ export function SuggestionForm() {
       {error ? (
         <p
           role="alert"
-          className="mt-4 rounded-xl border border-ember/30 bg-ember-soft px-3.5 py-2.5 text-[12.5px] font-medium text-ember-dark"
+          className="mt-4 rounded-md border border-ink/25 bg-ink/[0.04] px-3.5 py-2.5 text-[12.5px] font-medium text-ink"
         >
           {error}
         </p>

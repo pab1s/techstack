@@ -68,7 +68,7 @@ export function PublicationDirectory({
 
   return (
     <div>
-      <div className="rounded-[24px] border border-line bg-card/70 p-4 sm:p-5">
+      <div className="rounded-2xl bg-card p-4 sm:p-5">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center">
           <div className="relative w-full lg:max-w-sm">
             <label htmlFor="publication-search" className="sr-only">
@@ -85,14 +85,14 @@ export function PublicationDirectory({
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search by name, company, or topic…"
               autoComplete="off"
-              className="h-11 w-full rounded-full border border-line-strong bg-white/70 pl-10 pr-10 text-[13.5px] text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white"
+              className="h-11 w-full rounded-xl border border-transparent bg-paper-deep pl-10 pr-10 text-[13.5px] text-ink outline-none transition-colors placeholder:text-faint focus:border-line-strong focus:bg-card"
             />
             {query ? (
               <button
                 type="button"
                 onClick={() => setQuery("")}
                 aria-label="Clear search"
-                className="absolute right-3 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-full text-muted transition-colors hover:bg-ink/[0.06] hover:text-ink"
+                className="absolute right-3 top-1/2 inline-flex h-6 w-6 -translate-y-1/2 items-center justify-center rounded-md text-muted transition-colors hover:bg-ink/[0.06] hover:text-ink"
               >
                 <X className="h-3.5 w-3.5" aria-hidden="true" />
               </button>
@@ -109,14 +109,14 @@ export function PublicationDirectory({
               onClick={() => setTopic("all")}
               aria-pressed={topic === "all"}
               className={cn(
-                "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[12px] font-semibold transition-colors",
+                "inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-[12px] font-semibold transition-colors",
                 topic === "all"
-                  ? "border-ink bg-ink text-cream"
+                  ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
               )}
             >
               All topics
-              <span className="font-mono text-[10px] font-normal opacity-70">
+              <span className="font-sans text-[10px] font-normal opacity-70">
                 {publications.length}
               </span>
             </button>
@@ -127,14 +127,14 @@ export function PublicationDirectory({
                 onClick={() => setTopic(topic === item.slug ? "all" : item.slug)}
                 aria-pressed={topic === item.slug}
                 className={cn(
-                  "inline-flex h-8 items-center gap-1.5 rounded-full border px-3 text-[12px] font-semibold transition-colors",
+                  "inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-[12px] font-semibold transition-colors",
                   topic === item.slug
-                    ? "border-ink bg-ink text-cream"
+                    ? "border-ink bg-ink text-paper"
                     : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
                 )}
               >
                 {item.name}
-                <span className="font-mono text-[10px] font-normal opacity-70">{item.count}</span>
+                <span className="font-sans text-[10px] font-normal opacity-70">{item.count}</span>
               </button>
             ))}
           </div>
@@ -142,7 +142,7 @@ export function PublicationDirectory({
       </div>
 
       <div className="mb-5 mt-6 flex flex-wrap items-center justify-between gap-2">
-        <p className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted">
+        <p className="font-sans text-[10.5px] text-muted">
           Showing <span className="text-ink">{filtered.length}</span> of {publications.length}{" "}
           {publications.length === 1 ? "publication" : "publications"}
         </p>
@@ -150,7 +150,7 @@ export function PublicationDirectory({
           <button
             type="button"
             onClick={resetFilters}
-            className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-ink-soft transition-colors hover:text-ember"
+            className="inline-flex items-center gap-1.5 text-[12px] font-semibold text-ink-soft transition-colors hover:text-ink"
           >
             <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
             Reset filters
@@ -166,7 +166,7 @@ export function PublicationDirectory({
             <button
               type="button"
               onClick={resetFilters}
-              className="inline-flex h-10 items-center gap-2 rounded-full bg-ink px-4 text-[13px] font-semibold text-cream transition-colors hover:bg-night-soft"
+              className="inline-flex h-10 items-center gap-2 rounded-md bg-ink px-4 text-[13px] font-semibold text-paper transition-colors hover:opacity-85"
             >
               <RotateCcw className="h-3.5 w-3.5" aria-hidden="true" />
               Clear filters
@@ -183,7 +183,7 @@ export function PublicationDirectory({
             return (
               <article
                 key={publication.id}
-                className="group relative flex h-full flex-col rounded-[24px] border border-line bg-card p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_26px_48px_-34px_rgba(27,26,23,0.45)] sm:p-6"
+                className="group relative flex h-full flex-col rounded-2xl border border-line bg-card p-5 transition-colors duration-200 hover:border-ink/25 sm:p-6"
               >
                 <div className="flex items-start justify-between gap-3">
                   <PublicationMark
@@ -194,19 +194,19 @@ export function PublicationDirectory({
                     faviconFallbackUrl={publication.faviconFallbackUrl}
                     size="lg"
                   />
-                  <span className="inline-flex h-7 shrink-0 items-center rounded-full border border-line bg-paper/80 px-2.5 font-mono text-[10px] uppercase tracking-[0.1em] text-muted">
+                  <span className="shrink-0 pt-1 text-[11px] font-medium tabular-nums text-muted">
                     {publication.postCount} {publication.postCount === 1 ? "post" : "posts"}
                   </span>
                 </div>
 
                 <div className="mt-5">
-                  <p className="font-mono text-[10px] font-medium uppercase tracking-[0.15em] text-muted">
+                  <p className="font-sans text-[10px] font-medium text-muted">
                     {publication.companyName}
                   </p>
                   <h3 className="mt-1.5 font-serif text-[22px] font-medium leading-[1.12] tracking-[-0.028em] text-ink">
                     <Link
                       href={`/publications/${publication.slug}`}
-                      className="decoration-ember/50 underline-offset-[5px] transition-colors group-hover:text-ember-dark group-hover:underline"
+                      className="decoration-ink/40 underline-offset-[5px] transition-colors group-hover:text-ink group-hover:underline"
                     >
                       {publication.name}
                     </Link>
@@ -233,10 +233,10 @@ export function PublicationDirectory({
                         onClick={() => setTopic(isActiveTopic(item.slug) ? "all" : item.slug)}
                         aria-pressed={isActiveTopic(item.slug)}
                         className={cn(
-                          "inline-flex h-6 items-center rounded-full border px-2.5 text-[10.5px] font-semibold transition-colors",
+                          "inline-flex h-6 items-center rounded-md border px-2.5 text-[10.5px] font-semibold transition-colors",
                           isActiveTopic(item.slug)
-                            ? "border-ink bg-ink text-cream"
-                            : "border-line bg-paper/60 text-ink-soft hover:border-ink/30 hover:bg-white hover:text-ink",
+                            ? "border-ink bg-ink text-paper"
+                            : "border-line bg-paper/60 text-ink-soft hover:border-ink/30 hover:bg-paper-deep hover:text-ink",
                         )}
                       >
                         {item.name}
@@ -249,18 +249,18 @@ export function PublicationDirectory({
 
                 <div className="mt-5 flex items-end justify-between gap-3 border-t border-line pt-4">
                   <div className="min-w-0">
-                    <p className="font-mono text-[10px] uppercase tracking-[0.12em] text-faint">
+                    <p className="font-sans text-[10px] text-faint">
                       {publication.latestPostAt
                         ? `Updated ${formatDate(publication.latestPostAt)}`
                         : "No posts yet"}
                     </p>
                     <Link
                       href={`/publications/${publication.slug}`}
-                      className="mt-1.5 inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ember"
+                      className="mt-1.5 inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ink"
                     >
                       View publication
                       <ArrowUpRight
-                        className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        className="h-3.5 w-3.5 transition-transform duration-200 "
                         aria-hidden="true"
                       />
                     </Link>

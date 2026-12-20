@@ -44,7 +44,7 @@ npm run db:reset      # rebuild DB from the refreshed snapshot (optional)
 
 `npm run ingest` reads the live catalog in `src/lib/catalog.ts`:
 
-- **Native RSS/Atom feeds** for most publications.
+- **Native RSS/Atom feeds** for most publications. Entries whose feed carries no image are enriched by fetching the article page's `og:image`/`twitter:image`, so preview cards show the publisher's real preview image.
 - **Custom HTML adapters** for sources without working feeds (Uber Engineering, DoorDash Engineering, LinkedIn Engineering).
 - **Hacker News via the public Algolia API** for real discussion metrics. Recent feed entries and historical, highly discussed posts are matched to publications; only the strongest HN thread per post is stored.
 
@@ -59,6 +59,7 @@ Network availability and publisher markup change, so a run may skip a source tha
 | `npm start` | Start the production server |
 | `npm run db:reset` | Rebuild `data/techstack.db` from catalog + snapshot |
 | `npm run ingest` | Refresh real posts, HN discussion and snapshot |
+| `npm run backfill:images` | Fetch `og:image` for indexed posts that have no preview image yet (snapshot + DB) |
 | `npm run lint` | ESLint |
 | `npm run typecheck` | TypeScript |
 | `npm run test:e2e` | Playwright end-to-end tests (see below) |
@@ -68,6 +69,7 @@ Network availability and publisher markup change, so a run may skip a source tha
 - **Next.js 16 App Router + React 19 + TypeScript** — server-rendered pages and route handlers.
 - **SQLite via `better-sqlite3`** — zero-ops local database at `data/techstack.db` (`TECHSTACK_DB_PATH` overrides the path). Schema and connection live in `src/lib/schema.ts` and `src/lib/db.ts`.
 - **Tailwind CSS v4** — design tokens and editorial styling in `src/app/globals.css`.
+- **Adaptive layout** — viewport breakpoints drive the chrome (`lg`: icon rail + fixed right sidebar and no top bar; `xl`: sidebar 420px; `3xl`: 460px; `xs`: small-phone type steps), while feed components (`PostCard`, `FeaturedPostCard`) adapt via container queries (`@container` on the feed column / lists), so cards respond to their column width rather than the viewport.
 - **Custom session auth** — scrypt password hashing (`src/lib/password.ts`), opaque session tokens hashed in the `sessions` table, `httpOnly` cookies (`src/lib/auth.ts`). No third-party auth service or API keys required.
 - **Ingestion worker** — TypeScript scripts under `scripts/` and `src/lib/ingest/`.
 - **No ORM** — typed query helpers in `src/lib/queries.ts`; all feed/filter queries are parameterized SQL.

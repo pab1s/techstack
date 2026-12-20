@@ -1,19 +1,14 @@
 import Link from "next/link";
-import { ChevronLeft, ChevronRight, SearchX, Sparkles } from "lucide-react";
+import { ChevronLeft, ChevronRight, SearchX, TrendingUp } from "lucide-react";
 import { getFeed, getPublications, getTopics } from "@/lib/queries";
-import type {
-  FeedSort,
-  PopularWindow,
-  Topic,
-  User,
-} from "@/lib/types";
+import type { FeedSort, PopularWindow, User } from "@/lib/types";
 import { cn } from "@/lib/format";
 import { PostCard } from "@/components/PostCard";
 import { buttonClasses } from "@/components/ui/button";
-import { FeedTabs } from "./FeedTabs";
 import { FeedFilters } from "./FeedFilters";
 import { RightRail } from "./RightRail";
 import { HomeHero } from "./HomeHero";
+import { FeedTabs } from "./FeedTabs";
 import {
   EmptyFavorites,
   EmptyFollowing,
@@ -45,7 +40,7 @@ const HEADINGS: Record<Exclude<FeedTab, "home">, { eyebrow: string; title: strin
     eyebrow: "Most Discussed",
     title: "What engineers are talking about.",
     description:
-      "Ranked by real Hacker News discussion — points plus twice the comments. No mystery score, no pay-to-rank.",
+      "Ranked by real Hacker News discussion: points plus twice the comments. No mystery score, no pay-to-rank.",
   },
   following: {
     eyebrow: "Your Publications",
@@ -100,15 +95,15 @@ function buildPageHref(
 
 function EmptyFiltered({ clearHref }: { clearHref: string }) {
   return (
-    <div className="flex flex-col items-center rounded-[26px] border border-dashed border-line-strong bg-card/55 px-6 py-14 text-center">
-      <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-paper-deep text-muted">
+    <div className="flex flex-col items-center rounded-lg border border-dashed border-line-strong bg-card/55 px-6 py-14 text-center">
+      <span className="flex h-12 w-12 items-center justify-center rounded-lg bg-paper-deep text-muted">
         <SearchX className="h-5 w-5" />
       </span>
       <h3 className="mt-4 font-serif text-[27px] font-medium leading-tight tracking-[-0.03em] text-ink">
         No stories match this mix.
       </h3>
       <p className="mt-2 max-w-[420px] text-[13.5px] leading-relaxed text-ink-soft">
-        Try a different topic or publication — or clear the filters to see the whole reading room.
+        Try a different topic or publication, or clear the filters to see the whole reading room.
       </p>
       <Link href={clearHref} className={buttonClasses("secondary", "sm", "mt-5")}>
         Clear filters
@@ -199,13 +194,18 @@ export function FeedPage({
   const showAuthGate = !gate && requiresAuth && total === 0 && !hasFilters;
 
   return (
-    <div className="mx-auto w-full max-w-[1340px] px-4 pb-4 pt-5 sm:px-6 sm:pt-6 lg:px-8 lg:pt-8">
+    <div className="w-full px-4 pb-4 pt-5 sm:px-6 lg:px-8 lg:pt-5 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
+      <div>
+        <div className="@container mx-auto w-full max-w-[690px]">
+          <FeedTabs active={tab} isSignedIn={isAuthenticated} topics={topics} />
+
+          <div className="mt-5">
+
       {tab === "home" ? (
-        <HomeHero viewerId={viewerId} />
+        activeTopic ? null : <HomeHero viewerId={viewerId} />
       ) : (
         <header className="border-b border-line pb-6">
-          <p className="eyebrow flex items-center gap-2 text-ember-dark">
-            <span className="h-1.5 w-1.5 rounded-full bg-ember" />
+          <p className="eyebrow flex items-center gap-2 text-ink">
             {HEADINGS[tab].eyebrow}
           </p>
           <div className="mt-2.5 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
@@ -219,9 +219,29 @@ export function FeedPage({
         </header>
       )}
 
-      <div className="mt-6 grid gap-8 xl:grid-cols-[minmax(0,1fr)_304px] xl:gap-9">
-        <div className="min-w-0">
-          <FeedTabs active={tab} isSignedIn={isAuthenticated} />
+
+          {activeTopic ? (
+            <nav aria-label="Category sort" className="mb-5 flex border-b border-line">
+              {[
+                { label: "Top", href: `/popular?topic=${activeTopic}${activePublication ? `&publication=${activePublication}` : ""}`, isActive: tab === "popular" },
+                { label: "Recent", href: `/latest?topic=${activeTopic}${activePublication ? `&publication=${activePublication}` : ""}`, isActive: tab !== "popular" },
+              ].map((item) => (
+                <Link
+                  key={item.label}
+                  href={item.href}
+                  aria-current={item.isActive ? "true" : undefined}
+                  className={`relative flex-1 py-3 text-center text-[14px] font-semibold transition-colors ${
+                    item.isActive ? "text-ink" : "text-muted hover:text-ink"
+                  }`}
+                >
+                  {item.label}
+                  {item.isActive ? (
+                    <span className="absolute inset-x-0 -bottom-px h-[2px] bg-ink" aria-hidden="true" />
+                  ) : null}
+                </Link>
+              ))}
+            </nav>
+          ) : null}
 
           {gate ? (
             <div className="mt-6">
@@ -231,9 +251,7 @@ export function FeedPage({
             <>
               <div className="mt-5">
                 <FeedFilters
-                  topics={topics as Topic[]}
                   publications={publicationOptions}
-                  activeTopic={activeTopic}
                   activePublication={activePublication}
                   activeWindow={tab === "popular" ? activeWindow : undefined}
                   showWindow={tab === "popular"}
@@ -251,14 +269,13 @@ export function FeedPage({
                     {sort === "favorites" ? "saved posts" : "posts"}
                   </span>
                   <span className="inline-flex items-center gap-1.5">
-                    {sort === "foryou" ? <Sparkles className="h-3 w-3 text-ember" /> : null}
                     {summaryCaption}
                   </span>
                 </div>
               ) : null}
 
               {posts.length > 0 ? (
-                <div className="rounded-[26px] border border-line bg-card/75 px-4 shadow-[0_26px_54px_-46px_rgba(27,26,23,0.5)] sm:px-6">
+                <div className="border-t border-line">
                   {posts.map((post, index) => (
                     <PostCard
                       key={post.id}
@@ -276,9 +293,9 @@ export function FeedPage({
               ) : showAuthGate && tab === "favorites" ? (
                 <EmptyFavorites />
               ) : tab === "popular" && !hasFilters ? (
-                <div className="flex flex-col items-center rounded-[26px] border border-dashed border-line-strong bg-card/55 px-6 py-14 text-center">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-ember-soft text-ember-dark">
-                    <Sparkles className="h-5 w-5" />
+                <div className="flex flex-col items-center rounded-lg border border-dashed border-line-strong bg-card/55 px-6 py-14 text-center">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-lg border border-line bg-paper text-ink-soft">
+                    <TrendingUp className="h-5 w-5" />
                   </span>
                   <h3 className="mt-4 font-serif text-[28px] font-medium leading-tight tracking-[-0.03em] text-ink">
                     The chart is quiet {WINDOW_LABEL[activeWindow]}.
@@ -325,7 +342,7 @@ export function FeedPage({
                       Previous
                     </span>
                   )}
-                  <span className="font-mono text-[10px] uppercase tracking-[0.13em] text-muted">
+                  <span className="font-sans text-[10px] text-muted">
                     Page {page} of {totalPages}
                   </span>
                   {hasMore ? (
@@ -349,10 +366,18 @@ export function FeedPage({
               ) : null}
             </>
           )}
+          </div>
         </div>
 
-        <aside className="hidden xl:block" aria-label="Discover more">
-          <RightRail viewerId={viewerId} />
+        <aside
+          className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:block xl:w-[420px] 3xl:w-[460px]"
+          aria-label="Discover more"
+        >
+          <RightRail
+            viewerId={viewerId}
+            activeTopicSlug={activeTopic ?? null}
+            activeTopicName={topics.find((topic) => topic.slug === activeTopic)?.name ?? null}
+          />
         </aside>
       </div>
     </div>

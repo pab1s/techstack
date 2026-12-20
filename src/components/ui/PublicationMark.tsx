@@ -7,8 +7,8 @@ const SIZES: Record<string, { box: string; text: string }> = {
   xs: { box: "h-6 w-6 rounded-[7px]", text: "text-[9px]" },
   sm: { box: "h-8 w-8 rounded-[9px]", text: "text-[11px]" },
   md: { box: "h-11 w-11 rounded-[12px]", text: "text-sm" },
-  lg: { box: "h-16 w-16 rounded-[18px]", text: "text-xl" },
-  xl: { box: "h-24 w-24 rounded-[26px]", text: "text-3xl" },
+  lg: { box: "h-16 w-16 rounded-lg", text: "text-xl" },
+  xl: { box: "h-24 w-24 rounded-lg", text: "text-3xl" },
 };
 
 function readableTextColor(hex: string): string {
@@ -23,7 +23,6 @@ function readableTextColor(hex: string): string {
 }
 
 export function PublicationMark({
-  name,
   logoText,
   accent,
   faviconUrl,
@@ -49,21 +48,17 @@ export function PublicationMark({
 
   return (
     <span
-      title={name}
       aria-hidden="true"
       className={cn(
-        "relative inline-flex shrink-0 select-none items-center justify-center overflow-hidden font-sans font-bold leading-none tracking-[-0.04em] shadow-[inset_0_0_0_1px_rgba(27,26,23,0.08),0_1px_2px_rgba(27,26,23,0.10)]",
+        "relative inline-flex shrink-0 select-none items-center justify-center overflow-hidden font-sans font-bold leading-none tracking-[-0.04em] ",
         dims.box,
         dims.text,
         className,
       )}
       style={
         showIcon
-          ? { backgroundColor: "#fffdf8" }
-          : {
-              background: `linear-gradient(145deg, color-mix(in srgb, ${accent} 88%, white 12%) 0%, ${accent} 48%, color-mix(in srgb, ${accent} 82%, black 18%) 100%)`,
-              color: fg,
-            }
+          ? { backgroundColor: "#ffffff" }
+          : { backgroundColor: accent, color: fg }
       }
     >
       {showIcon ? (
@@ -82,7 +77,6 @@ export function PublicationMark({
       ) : (
         <>
           <span className="relative z-10">{logoText}</span>
-          <span className="pointer-events-none absolute inset-x-0 top-0 h-1/2 bg-gradient-to-b from-white/15 to-transparent" />
         </>
       )}
     </span>

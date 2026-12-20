@@ -121,6 +121,12 @@ export type PublicationDirectoryItem = Publication & {
   topTopics: PostTopic[];
 };
 
+export type RisingPublication = PublicationRef & {
+  topicPostCount: number;
+  hnScore: number;
+  isFollowing: boolean;
+};
+
 export type SiteStats = {
   publications: number;
   companies: number;

@@ -16,7 +16,7 @@ export function PostList({
   return (
     <div
       className={cn(
-        "rounded-[28px] border border-line bg-card px-4 shadow-[0_1px_0_rgba(255,255,255,0.7)_inset] sm:px-7",
+        "@container border-t border-line",
         className,
       )}
     >
@@ -48,11 +48,11 @@ export function EmptyState({
   return (
     <div
       className={cn(
-        "flex flex-col items-center rounded-[28px] border border-dashed border-line-strong bg-card/60 px-6 py-12 text-center sm:py-14",
+        "flex flex-col items-center rounded-lg border border-dashed border-line-strong bg-card/60 px-6 py-12 text-center sm:py-14",
         className,
       )}
     >
-      <div className="flex h-12 w-12 items-center justify-center rounded-full border border-line bg-paper text-muted">
+      <div className="flex h-12 w-12 items-center justify-center rounded-md border border-line bg-paper text-muted">
         {icon}
       </div>
       <h2 className="mt-4 font-serif text-[24px] font-medium leading-tight tracking-[-0.025em] text-ink">
@@ -78,7 +78,7 @@ export function SectionHeading({
   return (
     <div className={cn("mb-4 flex flex-wrap items-end justify-between gap-3", className)}>
       <div>
-        {eyebrow ? <p className="eyebrow text-ember">{eyebrow}</p> : null}
+        {eyebrow ? <p className="eyebrow text-ink">{eyebrow}</p> : null}
         <h2 className="mt-1.5 font-serif text-[26px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[30px]">
           {title}
         </h2>

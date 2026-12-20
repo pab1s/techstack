@@ -20,7 +20,7 @@ export async function generateMetadata({ params }: CompanyPageProps): Promise<Me
   const company = getCompanyBySlug(slug, null);
   if (!company) return { title: "Company not found" };
   return {
-    title: `${company.name} — Engineering publications`,
+    title: `${company.name} | Engineering publications`,
     description: company.description,
   };
 }
@@ -57,27 +57,17 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
         All publications
       </Link>
 
-      <header className="relative mt-4 overflow-hidden rounded-[28px] border border-line bg-card p-5 shadow-[0_1px_0_rgba(255,255,255,0.7)_inset] sm:p-8 lg:p-10">
-        <div
-          className="pointer-events-none absolute -right-24 -top-24 h-64 w-64 rounded-full opacity-[0.07]"
-          style={{ backgroundColor: company.accent }}
-          aria-hidden="true"
-        />
+      <header className="relative mt-4 overflow-hidden rounded-2xl border border-line bg-card p-5 sm:p-8 lg:p-10">
         <div className="relative flex flex-col gap-6 sm:flex-row sm:items-start sm:gap-7">
           <div
-            className="flex h-20 w-20 shrink-0 items-center justify-center rounded-[24px] border font-serif text-[42px] font-medium leading-none shadow-[0_16px_28px_-20px_rgba(27,26,23,0.55)] sm:h-24 sm:w-24 sm:rounded-[28px] sm:text-[52px]"
-            style={{
-              backgroundColor: `color-mix(in srgb, ${company.accent} 13%, #fbf9f4)`,
-              borderColor: `color-mix(in srgb, ${company.accent} 26%, #e2dbce)`,
-              color: company.accent,
-            }}
+            className="flex h-20 w-20 shrink-0 items-center justify-center rounded-2xl border border-line bg-paper font-serif text-[42px] font-medium leading-none text-ink sm:h-24 sm:w-24 sm:text-[52px]"
             aria-hidden="true"
           >
             {monogram(company.name)}
           </div>
 
           <div className="min-w-0 flex-1">
-            <p className="eyebrow text-ember">Company</p>
+            <p className="eyebrow text-ink">Company</p>
             <h1 className="mt-2 font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[48px] lg:text-[56px]">
               {company.name}
             </h1>
@@ -93,7 +83,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
                   href={company.websiteUrl}
                   target="_blank"
                   rel="noopener noreferrer"
-                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-ink transition-colors hover:text-ember"
+                  className="inline-flex items-center gap-1.5 text-[13px] font-semibold text-ink transition-colors hover:text-ink"
                 >
                   <Globe className="h-3.5 w-3.5 text-muted" aria-hidden="true" />
                   Visit {company.name} online
@@ -106,7 +96,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
 
         <dl className="relative mt-7 grid max-w-md grid-cols-2 gap-x-4 border-t border-line pt-5">
           <div>
-            <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+            <dt className="font-sans text-[10px] text-faint">
               Publications
             </dt>
             <dd className="mt-1 font-serif text-[26px] font-medium leading-none tracking-[-0.02em] text-ink">
@@ -114,7 +104,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
             </dd>
           </div>
           <div>
-            <dt className="font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+            <dt className="font-sans text-[10px] text-faint">
               Posts indexed
             </dt>
             <dd className="mt-1 font-serif text-[26px] font-medium leading-none tracking-[-0.02em] text-ink">
@@ -135,7 +125,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
         />
 
         {publicationCount === 0 ? (
-          <div className="rounded-[24px] border border-dashed border-line-strong bg-card/60 p-6 text-[13.5px] leading-relaxed text-muted">
+          <div className="rounded-2xl border border-dashed border-line-strong bg-card/60 p-6 text-[13.5px] leading-relaxed text-muted">
             No active publications are indexed for {company.name} yet.
           </div>
         ) : (
@@ -143,7 +133,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
             {company.publications.map((publication) => (
               <article
                 key={publication.id}
-                className="group relative flex h-full flex-col rounded-[24px] border border-line bg-card p-5 transition-all duration-200 hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_26px_48px_-34px_rgba(27,26,23,0.45)] sm:p-6"
+                className="group relative flex h-full flex-col rounded-2xl border border-line bg-card p-5 transition-colors duration-200 hover:border-ink/25 sm:p-6"
               >
                 <div className="flex items-start gap-4">
                   <PublicationMark
@@ -158,7 +148,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
                     <h3 className="font-serif text-[23px] font-medium leading-[1.1] tracking-[-0.028em] text-ink">
                       <Link
                         href={`/publications/${publication.slug}`}
-                        className="decoration-ember/50 underline-offset-[5px] transition-colors group-hover:text-ember-dark group-hover:underline"
+                        className="decoration-ink/40 underline-offset-[5px] transition-colors group-hover:text-ink group-hover:underline"
                       >
                         {publication.name}
                       </Link>
@@ -183,7 +173,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
                       <Link
                         key={topic.slug}
                         href={`/topics/${topic.slug}`}
-                        className="inline-flex h-6 items-center rounded-full border border-line bg-paper/60 px-2.5 text-[10.5px] font-semibold text-ink-soft transition-colors hover:border-ink/25 hover:bg-white hover:text-ink"
+                        className="inline-flex h-6 items-center rounded-md border border-line bg-paper/60 px-2.5 text-[10.5px] font-semibold text-ink-soft transition-colors hover:border-ink/25 hover:bg-paper-deep hover:text-ink"
                       >
                         {topic.name}
                       </Link>
@@ -206,11 +196,11 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
                     </p>
                     <Link
                       href={`/publications/${publication.slug}`}
-                      className="mt-1.5 inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ember"
+                      className="mt-1.5 inline-flex items-center gap-1 text-[12.5px] font-semibold text-ink transition-colors hover:text-ink"
                     >
                       View publication
                       <ArrowUpRight
-                        className="h-3.5 w-3.5 transition-transform duration-200 group-hover:translate-x-0.5 group-hover:-translate-y-0.5"
+                        className="h-3.5 w-3.5 transition-transform duration-200 "
                         aria-hidden="true"
                       />
                     </Link>
@@ -233,7 +223,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
           eyebrow="Recent"
           title={`Latest from ${company.name}`}
           action={
-            <span className="font-mono text-[10.5px] uppercase tracking-[0.14em] text-muted">
+            <span className="font-sans text-[10.5px] text-muted">
               {feed.total} {feed.total === 1 ? "brief" : "briefs"}
             </span>
           }

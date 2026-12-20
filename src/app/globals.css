@@ -1,40 +1,90 @@
 @import "tailwindcss";
 
+/*
+ * Responsive system (Tailwind breakpoints + container queries):
+ *   <lg (1024px)  mobile chrome: top bar, bottom nav, drawer; feed is fluid
+ *   lg            icon rail (80px) + fixed right sidebar 340px; top bar hidden
+ *   xl (1280px)   right sidebar 420px
+ *   3xl (1760px)  right sidebar 460px
+ * Feed components (PostCard, FeaturedPostCard) adapt via container queries
+ * (@sm/@md on the feed column), not the viewport, so they behave the same
+ * in the feed, search results, and related-posts lists.
+ */
+@theme {
+  --breakpoint-xs: 26.25rem;
+  --breakpoint-3xl: 110rem;
+}
+
 @theme inline {
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
+  /* Display type is the sans itself in this design system. */
+  --font-serif: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
 
-  --color-paper: #f6f2ea;
-  --color-paper-deep: #eee8dc;
-  --color-card: #fbf9f4;
-  --color-ink: #1b1a17;
-  --color-ink-soft: #4f4a42;
-  --color-muted: #7c756a;
-  --color-faint: #a69e91;
-  --color-line: #e2dbce;
-  --color-line-strong: #cbc2b2;
-  --color-ember: #d9582b;
-  --color-ember-dark: #b5411c;
-  --color-ember-soft: #f7e2d7;
-  --color-pine: #2f6b5c;
-  --color-pine-soft: #dfece6;
-  --color-night: #1c1b18;
-  --color-night-soft: #2a2824;
+  --color-paper: var(--ds-bg);
+  --color-paper-deep: var(--ds-surface-2);
+  --color-card: var(--ds-surface);
+  --color-ink: var(--ds-text);
+  --color-ink-soft: var(--ds-text-soft);
+  --color-muted: var(--ds-text-muted);
+  --color-faint: var(--ds-text-faint);
+  --color-line: var(--ds-border);
+  --color-line-strong: var(--ds-border-strong);
+  --color-ember: var(--ds-accent);
+  --color-ember-dark: var(--ds-accent-dark);
+  --color-ember-soft: var(--ds-accent-soft);
+  --color-pine: var(--ds-success);
+  --color-pine-soft: var(--ds-success-soft);
+  --color-night: #141412;
+  --color-night-soft: #2b2b28;
   --color-cream: #f8f4ec;
 }
 
 :root {
-  --background: #f6f2ea;
-  --foreground: #1b1a17;
-  --accent: #d9582b;
+  --background: var(--ds-bg);
+  --foreground: var(--ds-text);
+  --accent: var(--ds-accent);
   --font-sans: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
-  --font-serif: var(--font-newsreader), "Iowan Old Style", Georgia, serif;
-  --font-mono: var(--font-jetbrains-mono), ui-monospace, "SFMono-Regular", monospace;
+  --font-serif: var(--font-dm-sans), ui-sans-serif, system-ui, -apple-system, sans-serif;
+
+  /* Light theme */
+  --ds-bg: #ffffff;
+  --ds-surface: #ffffff;
+  --ds-surface-2: #f2f2f0;
+  --ds-text: #171717;
+  --ds-text-soft: #3f3f3c;
+  --ds-text-muted: #6f6f6a;
+  --ds-text-faint: #a3a39c;
+  --ds-border: #e7e7e3;
+  --ds-border-strong: #d6d6d0;
+  --ds-accent: #ff6719;
+  --ds-accent-dark: #e05300;
+  --ds-accent-soft: #ffe8d9;
+  --ds-success: #1e7a46;
+  --ds-success-soft: #e2f1e7;
+  color-scheme: light;
+}
+
+/* Dark theme */
+.dark {
+  --ds-bg: #161718;
+  --ds-surface: #1e1f20;
+  --ds-surface-2: #262728;
+  --ds-text: #f5f5f5;
+  --ds-text-soft: #d6d6d6;
+  --ds-text-muted: #a3a3a3;
+  --ds-text-faint: #737373;
+  --ds-border: #2b2c2d;
+  --ds-border-strong: #3d3d3d;
+  --ds-accent: #ff6719;
+  --ds-accent-dark: #ff7d33;
+  --ds-accent-soft: rgba(255, 103, 25, 0.18);
+  --ds-success: #4ade80;
+  --ds-success-soft: rgba(74, 222, 128, 0.14);
+  color-scheme: dark;
 }
 
 * {
-  border-color: var(--color-line);
+  border-color: var(--ds-border);
 }
 
 html {
@@ -43,26 +93,16 @@ html {
 }
 
 body {
-  background-color: var(--color-paper);
-  color: var(--color-ink);
+  background-color: var(--ds-bg);
+  color: var(--ds-text);
   font-family: var(--font-sans);
   -webkit-font-smoothing: antialiased;
   text-rendering: optimizeLegibility;
   overflow-x: hidden;
 }
 
-body::before {
-  content: "";
-  position: fixed;
-  inset: 0;
-  z-index: 9999;
-  pointer-events: none;
-  opacity: 0.028;
-  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.82' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
-}
-
 ::selection {
-  background: #d9582b;
+  background: var(--ds-accent);
   color: #fffaf4;
 }
 
@@ -75,7 +115,7 @@ textarea {
 }
 
 :focus-visible {
-  outline: 2px solid var(--color-ember);
+  outline: 2px solid var(--ds-accent);
   outline-offset: 2px;
 }
 
@@ -103,20 +143,17 @@ p {
   font-optical-sizing: auto;
 }
 
-.font-mono {
-  font-family: var(--font-mono);
-}
-
 .font-sans {
   font-family: var(--font-sans);
 }
 
+/* Section heading label: plain sentence-case sans, like a newspaper
+   section header. No mono, no tracking, no shouting caps. */
 .eyebrow {
-  font-family: var(--font-mono);
-  font-size: 0.6875rem;
-  font-weight: 500;
-  letter-spacing: 0.14em;
-  text-transform: uppercase;
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--ds-text-muted);
 }
 
 .no-scrollbar {
@@ -129,7 +166,7 @@ p {
 
 .thin-scrollbar {
   scrollbar-width: thin;
-  scrollbar-color: var(--color-line-strong) transparent;
+  scrollbar-color: var(--ds-border-strong) transparent;
 }
 
 .text-balance {
@@ -157,17 +194,6 @@ p {
   overflow: hidden;
 }
 
-@keyframes fade-up {
-  from {
-    opacity: 0;
-    transform: translateY(10px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-
 @keyframes fade-in {
   from {
     opacity: 0;
@@ -177,20 +203,25 @@ p {
   }
 }
 
-.animate-fade-up {
-  animation: fade-up 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
-}
-
 .animate-fade-in {
   animation: fade-in 0.3s ease both;
 }
 
-/* Feed card hover lift */
-.feed-card {
-  transition:
-    background-color 180ms ease,
-    border-color 180ms ease,
-    transform 180ms ease;
+/* Right-rail compaction on short viewports: the fixed sidebar should fit
+   without internal scrolling at common laptop heights. */
+@media (max-height: 850px) {
+  .rail-hide-short {
+    display: none !important;
+  }
+  .rail-shell {
+    padding: 12px !important;
+    gap: 8px !important;
+  }
+}
+@media (max-height: 760px) {
+  .rail-hide-shorter {
+    display: none !important;
+  }
 }
 
 @media (prefers-reduced-motion: reduce) {
@@ -207,20 +238,20 @@ p {
 /* Editorial link underline */
 .link-underline {
   text-decoration-line: underline;
-  text-decoration-color: color-mix(in srgb, var(--color-ember) 55%, transparent);
+  text-decoration-color: color-mix(in srgb, var(--ds-accent) 55%, transparent);
   text-decoration-thickness: 1px;
   text-underline-offset: 4px;
   transition: text-decoration-color 160ms ease;
 }
 .link-underline:hover {
-  text-decoration-color: var(--color-ember);
+  text-decoration-color: var(--ds-accent);
 }
 
 /* Article body (used by explainer pages) */
 .reading-prose p {
   margin-top: 1.1rem;
   line-height: 1.8;
-  color: var(--color-ink-soft);
+  color: var(--ds-text-soft);
 }
 .reading-prose h2 {
   margin-top: 2.25rem;
@@ -229,17 +260,17 @@ p {
   line-height: 1.2;
   font-weight: 600;
   letter-spacing: -0.02em;
-  color: var(--color-ink);
+  color: var(--ds-text);
 }
 .reading-prose a {
   text-decoration: underline;
-  text-decoration-color: var(--color-ember);
+  text-decoration-color: var(--ds-accent);
   text-underline-offset: 3px;
 }
 .reading-prose ul {
   margin-top: 1rem;
   padding-left: 1.2rem;
   list-style: disc;
-  color: var(--color-ink-soft);
+  color: var(--ds-text-soft);
   line-height: 1.8;
 }

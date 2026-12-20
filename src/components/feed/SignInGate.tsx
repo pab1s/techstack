@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { ArrowUpRight, Bookmark, Check, Sparkles, UsersRound } from "lucide-react";
+import { ArrowUpRight, Bookmark, Check, UsersRound } from "lucide-react";
 import { buttonClasses } from "@/components/ui/button";
 import { FollowButton } from "@/components/FollowButton";
 import { PublicationMark } from "@/components/ui/PublicationMark";
@@ -21,22 +21,9 @@ export function SignInGate({ kind }: { kind: "following" | "favorites" }) {
       ];
 
   return (
-    <div className="relative isolate overflow-hidden rounded-[28px] bg-ink px-6 py-8 text-cream shadow-[0_30px_60px_-40px_rgba(27,26,23,0.9)] sm:px-10 sm:py-11">
-      <div className="pointer-events-none absolute -right-24 -top-28 h-80 w-80 rounded-full bg-ember/25 blur-3xl" />
-      <div className="pointer-events-none absolute -bottom-36 -left-20 h-72 w-72 rounded-full bg-pine/30 blur-3xl" />
-      <div
-        className="pointer-events-none absolute inset-0 opacity-[0.09]"
-        style={{
-          backgroundImage:
-            "linear-gradient(to right, #f8f4ec 1px, transparent 1px), linear-gradient(to bottom, #f8f4ec 1px, transparent 1px)",
-          backgroundSize: "36px 36px",
-          maskImage: "linear-gradient(to right, black, transparent 70%)",
-          WebkitMaskImage: "linear-gradient(to right, black, transparent 70%)",
-        }}
-        aria-hidden="true"
-      />
+    <div className="relative isolate overflow-hidden rounded-xl border border-line bg-night px-6 py-8 text-cream sm:px-10 sm:py-11">
       <div className="relative max-w-[560px]">
-        <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl border border-cream/10 bg-cream/[0.07] text-ember">
+        <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-cream/10 bg-cream/[0.07] text-cream">
           <Icon className="h-5 w-5" strokeWidth={1.9} />
         </span>
         <p className="eyebrow mt-6 text-cream/45">
@@ -45,18 +32,18 @@ export function SignInGate({ kind }: { kind: "following" | "favorites" }) {
         <h2 className="mt-2 font-serif text-[32px] font-medium leading-[1.05] tracking-[-0.035em] sm:text-[40px]">
           {isFollowing ? (
             <>
-              Your own corner of the <em className="italic text-ember">reading room.</em>
+              Your own corner of the <em className="italic">reading room.</em>
             </>
           ) : (
             <>
-              Keep the good ones <em className="italic text-ember">close.</em>
+              Keep the good ones <em className="italic">close.</em>
             </>
           )}
         </h2>
         <ul className="mt-6 space-y-2.5">
           {points.map((point) => (
             <li key={point} className="flex items-start gap-2.5 text-[13.5px] leading-relaxed text-cream/75">
-              <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-full bg-ember/20 text-ember">
+              <span className="mt-0.5 flex h-4 w-4 shrink-0 items-center justify-center rounded-md bg-cream/10 text-cream">
                 <Check className="h-2.5 w-2.5" strokeWidth={3} />
               </span>
               {point}
@@ -70,12 +57,12 @@ export function SignInGate({ kind }: { kind: "following" | "favorites" }) {
           </Link>
           <Link
             href="/signup"
-            className="inline-flex h-11 items-center gap-2 rounded-full border border-cream/15 bg-cream/[0.05] px-5 text-[13.5px] font-semibold text-cream transition-colors hover:border-cream/30 hover:bg-cream/10"
+            className="inline-flex h-11 items-center gap-2 rounded-md border border-cream/15 bg-cream/[0.05] px-5 text-[13.5px] font-semibold text-cream transition-colors hover:border-cream/30 hover:bg-cream/10"
           >
             Create a free account
           </Link>
         </div>
-        <p className="mt-4 font-mono text-[10px] uppercase tracking-[0.12em] text-cream/35">
+        <p className="mt-4 text-[12px] text-cream/50">
           Just looking? Try the one-click demo on the sign-in page.
         </p>
       </div>
@@ -85,8 +72,8 @@ export function SignInGate({ kind }: { kind: "following" | "favorites" }) {
 
 export function EmptyFollowing() {
   return (
-    <div className="rounded-[28px] border border-line bg-card/80 px-6 py-9 sm:px-9">
-      <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-ember-soft text-ember-dark">
+    <div className="rounded-lg border border-line bg-card/80 px-6 py-9 sm:px-9">
+      <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-paper text-ink-soft">
         <UsersRound className="h-5 w-5" />
       </span>
       <h2 className="mt-5 font-serif text-[28px] font-medium leading-tight tracking-[-0.03em] text-ink">
@@ -106,12 +93,12 @@ export function EmptyFollowing() {
 
 export function EmptyFavorites() {
   return (
-    <div className="rounded-[28px] border border-line bg-card/80 px-6 py-9 sm:px-9">
-      <span className="inline-flex h-11 w-11 items-center justify-center rounded-2xl bg-ember-soft text-ember-dark">
+    <div className="rounded-lg border border-line bg-card/80 px-6 py-9 sm:px-9">
+      <span className="inline-flex h-11 w-11 items-center justify-center rounded-lg border border-line bg-paper text-ink-soft">
         <Bookmark className="h-5 w-5" />
       </span>
       <h2 className="mt-5 font-serif text-[28px] font-medium leading-tight tracking-[-0.03em] text-ink">
-        Nothing saved yet — only good intentions.
+        Nothing saved yet, only good intentions.
       </h2>
       <p className="mt-2 max-w-[520px] text-[13.5px] leading-relaxed text-ink-soft">
         Tap the bookmark on any post and it will wait for you here. Your favorites are private and
@@ -119,7 +106,6 @@ export function EmptyFavorites() {
       </p>
       <div className="mt-5 flex flex-wrap gap-2.5">
         <Link href="/popular" className={buttonClasses("primary", "sm")}>
-          <Sparkles className="h-3.5 w-3.5" />
           Find something popular
         </Link>
         <Link href="/latest" className={buttonClasses("secondary", "sm")}>
@@ -139,13 +125,13 @@ export function FollowSuggestions({
 }) {
   if (publications.length === 0) return null;
   return (
-    <div className="rounded-[24px] border border-line bg-card/60 p-5 sm:p-6">
+    <div className="rounded-lg border border-line bg-card/60 p-5 sm:p-6">
       <p className="eyebrow text-muted">Good places to start</p>
       <div className="mt-4 grid gap-4 sm:grid-cols-3">
         {publications.map((publication) => (
           <div
             key={publication.id}
-            className="flex flex-col rounded-2xl border border-line bg-card p-4"
+            className="flex flex-col rounded-lg border border-line bg-card p-4"
           >
             <div className="flex items-center gap-2.5">
               <PublicationMark
@@ -159,7 +145,7 @@ export function FollowSuggestions({
               <div className="min-w-0">
                 <Link
                   href={`/publications/${publication.slug}`}
-                  className="block truncate text-[13px] font-semibold leading-tight text-ink hover:text-ember-dark"
+                  className="block truncate text-[13px] font-semibold leading-tight text-ink hover:text-ink"
                 >
                   {publication.name}
                 </Link>

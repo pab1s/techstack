@@ -1,17 +1,44 @@
 import Link from "next/link";
-import { ArrowRight, ChevronRight } from "lucide-react";
-import {
-  getPopularPosts,
-  getPublications,
-  getSiteStats,
-  getTopics,
-} from "@/lib/queries";
-import { formatCompactNumber } from "@/lib/format";
+import { getPopularPosts, getPublications, getRisingPublications } from "@/lib/queries";
+import { cn, formatCompactNumber } from "@/lib/format";
 import { PublicationMark } from "@/components/ui/PublicationMark";
-import { TopicIcon } from "@/components/ui/TopicIcon";
 import { FollowButton } from "@/components/FollowButton";
+import { SearchBox } from "@/components/layout/SearchBox";
+import { LogoMark } from "@/components/Logo";
+import { buttonClasses } from "@/components/ui/button";
 
-export function RightRail({ viewerId }: { viewerId: number | null }) {
+function GuestCard() {
+  return (
+    <section className="rail-hide-shorter rounded-2xl bg-card p-4 xl:p-5 text-center">
+      <div className="rail-hide-short flex justify-center">
+        <LogoMark size={24} />
+      </div>
+      <h2 className="mt-3 text-[17px] font-semibold text-ink">Log in or sign up</h2>
+      <p className="rail-hide-short mx-auto mt-1 line-clamp-2 max-w-[280px] text-[12.5px] leading-relaxed text-muted">
+        Follow the publications you care about and save the posts worth revisiting.
+      </p>
+      <Link href="/signup" className={buttonClasses("primary", "md", "mt-4 h-9 w-full")}>
+        Create your account
+      </Link>
+      <Link
+        href="/login"
+        className="mt-2 flex h-9 w-full items-center justify-center rounded-lg bg-paper-deep text-[13.5px] font-semibold text-ink transition-colors hover:bg-line"
+      >
+        Sign in
+      </Link>
+    </section>
+  );
+}
+
+export function RightRail({
+  viewerId,
+  activeTopicSlug = null,
+  activeTopicName = null,
+}: {
+  viewerId: number | null;
+  activeTopicSlug?: string | null;
+  activeTopicName?: string | null;
+}) {
   const isAuthenticated = Boolean(viewerId);
   const ranked = getPopularPosts(10, "all", viewerId);
   const popular = [] as typeof ranked;
@@ -20,181 +47,188 @@ export function RightRail({ viewerId }: { viewerId: number | null }) {
     if (seenPublications.has(post.publication.id)) continue;
     seenPublications.add(post.publication.id);
     popular.push(post);
-    if (popular.length === 3) break;
+    if (popular.length === 5) break;
   }
   for (const post of ranked) {
-    if (popular.length >= 3) break;
+    if (popular.length >= 5) break;
     if (!popular.some((item) => item.id === post.id)) popular.push(post);
   }
 
-  const topics = getTopics()
-    .filter((topic) => topic.postCount > 0)
-    .sort((a, b) => b.postCount - a.postCount)
-    .slice(0, 5);
-
   const allPublications = getPublications(viewerId);
+  const followingById = new Map(allPublications.map((publication) => [publication.id, publication.isFollowing]));
   const suggestions = [
     ...allPublications.filter((publication) => !publication.isFollowing),
     ...allPublications.filter((publication) => publication.isFollowing),
-  ].slice(0, 3);
-  const stats = getSiteStats();
+  ].slice(0, 8);
 
-  return (
-    <div className="space-y-5">
-      {/* The Stack */}
-      <section className="overflow-hidden rounded-[24px] border border-line bg-card/80 shadow-[0_18px_40px_-34px_rgba(27,26,23,0.45)]">
-        <div className="flex items-center justify-between border-b border-line px-5 pb-3.5 pt-5">
-          <div>
-            <p className="eyebrow text-ember">The Stack</p>
-            <h2 className="mt-1 font-serif text-[22px] font-medium leading-tight tracking-[-0.025em] text-ink">
-              Most discussed, ever.
-            </h2>
-          </div>
-          <span className="flex h-9 w-9 items-center justify-center rounded-full border border-line bg-paper text-[11px] font-bold text-[#ff6600]">
-            Y
-          </span>
-        </div>
-        <ol className="px-5">
-          {popular.map((post, index) => (
-            <li
-              key={post.id}
-              className="group border-b border-line/80 py-3.5 last:border-b-0 last:pb-4"
-            >
-              <Link href={`/posts/${post.slug}`} className="flex gap-3">
-                <span className="mt-0.5 w-5 shrink-0 font-mono text-[10px] font-medium tabular-nums text-faint">
-                  {String(index + 1).padStart(2, "0")}
-                </span>
-                <span className="min-w-0 flex-1">
-                  <span className="flex items-center gap-1.5 text-[10.5px] font-medium text-muted">
-                    <PublicationMark
-                      logoText={post.publication.logoText}
-                      accent={post.publication.accent}
-                      faviconUrl={post.publication.faviconUrl}
-                      faviconFallbackUrl={post.publication.faviconFallbackUrl}
-                      size="xs"
-                      className="!h-4 !w-4 !rounded-[5px] !text-[7px]"
-                    />
-                    <span className="truncate">{post.publication.name}</span>
-                  </span>
-                  <span className="mt-1.5 block font-serif text-[15.5px] font-medium leading-[1.22] tracking-[-0.015em] text-ink decoration-ember/50 underline-offset-[3px] group-hover:underline">
-                    {post.title}
-                  </span>
-                  <span className="mt-1.5 flex items-center gap-1.5 text-[10.5px] text-muted">
-                    <span className="font-semibold text-ember-dark">
-                      {formatCompactNumber(post.hnPoints)} points
-                    </span>
-                    <span className="text-faint">·</span>
-                    <span>{formatCompactNumber(post.hnComments)} comments</span>
-                  </span>
-                </span>
-              </Link>
-            </li>
-          ))}
-        </ol>
-        <Link
-          href="/popular?window=all"
-          className="flex items-center justify-between border-t border-line bg-paper/60 px-5 py-3 text-[11.5px] font-semibold text-ink-soft transition-colors hover:bg-paper hover:text-ember-dark"
-        >
-          See the full ranking
-          <ArrowRight className="h-3.5 w-3.5" />
-        </Link>
-      </section>
+  // Orange dot = published within the last 7 days of the newest post in the set.
+  const newestMs = Math.max(
+    0,
+    ...suggestions.map((publication) => Date.parse(publication.latestPostAt ?? "") || 0),
+  );
+  const isRecentlyActive = (latestPostAt: string | null) =>
+    Boolean(latestPostAt) && newestMs - Date.parse(latestPostAt as string) <= 7 * 24 * 60 * 60 * 1000;
 
-      {/* Topics */}
-      <section className="rounded-[24px] border border-line bg-card/70 p-5">
+  if (activeTopicSlug && activeTopicName) {
+    const rising = getRisingPublications(activeTopicSlug, viewerId, 5);
+    return (
+      <div className="rail-shell flex flex-col gap-3 p-4 xl:p-5">
+        <SearchBox />
+        {!isAuthenticated ? <GuestCard /> : null}
+        <section className="rounded-2xl bg-card p-4 xl:p-5">
         <div className="mb-2 flex items-center justify-between">
-          <h2 className="eyebrow text-muted">Browse by thread</h2>
+          <h2 className="whitespace-nowrap text-[19px] font-semibold text-ink xl:text-[20px]">Rising in {activeTopicName}</h2>
           <Link
-            href="/topics"
-            className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-muted transition-colors hover:text-ember-dark"
+            href={`/topics/${activeTopicSlug}`}
+            className="text-[13px] font-medium text-muted transition-colors hover:text-ink"
           >
-            All topics
-            <ChevronRight className="h-3 w-3" />
+            See all
           </Link>
         </div>
-        <div className="space-y-0.5">
-          {topics.map((topic) => (
-            <Link
-              key={topic.slug}
-              href={`/topics/${topic.slug}`}
-              className="group -mx-2 flex items-center gap-3 rounded-xl px-2 py-2 transition-colors hover:bg-paper"
+        <ol>
+          {rising.map((publication, index) => (
+            <li
+              key={publication.id}
+              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-2 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
             >
-              <span
-                className="flex h-8 w-8 shrink-0 items-center justify-center rounded-[10px]"
-                style={{
-                  backgroundColor: `color-mix(in srgb, ${topic.accent} 13%, transparent)`,
-                  color: topic.accent,
-                }}
-              >
-                <TopicIcon icon={topic.icon} className="h-[15px] w-[15px]" />
+              <span className="w-3.5 shrink-0 text-center text-[11px] font-medium tabular-nums text-faint">
+                {index + 1}
               </span>
-              <span className="min-w-0 flex-1">
-                <span className="block truncate text-[13px] font-semibold tracking-[-0.01em] text-ink">
-                  {topic.name}
-                </span>
-                <span className="block text-[10.5px] text-muted">
-                  {topic.postCount} {topic.postCount === 1 ? "post" : "posts"}
-                </span>
-              </span>
-              <ChevronRight className="h-3.5 w-3.5 text-faint transition-transform group-hover:translate-x-0.5 group-hover:text-ink-soft" />
-            </Link>
-          ))}
-        </div>
-      </section>
-
-      {/* Publications */}
-      <section className="rounded-[24px] border border-line bg-card/70 p-5">
-        <div className="mb-3 flex items-center justify-between">
-          <h2 className="eyebrow text-muted">Publications to follow</h2>
-          <Link
-            href="/publications"
-            className="inline-flex items-center gap-0.5 text-[11px] font-semibold text-muted transition-colors hover:text-ember-dark"
-          >
-            {stats.publications} sources
-            <ChevronRight className="h-3 w-3" />
-          </Link>
-        </div>
-        <div className="space-y-3.5">
-          {suggestions.map((publication) => (
-            <div key={publication.id} className="flex items-start gap-2.5">
               <PublicationMark
                 name={publication.name}
                 logoText={publication.logoText}
                 accent={publication.accent}
                 faviconUrl={publication.faviconUrl}
                 faviconFallbackUrl={publication.faviconFallbackUrl}
-                size="sm"
+                size="md"
+                className="h-10 w-10"
               />
-              <div className="min-w-0 flex-1">
+              <span className="min-w-0 flex-1">
                 <Link
                   href={`/publications/${publication.slug}`}
-                  className="block truncate text-[12.5px] font-semibold leading-tight tracking-[-0.01em] text-ink transition-colors hover:text-ember-dark"
+                  className="block truncate text-[15px] font-semibold leading-snug tracking-[-0.01em] text-ink decoration-ink/40 underline-offset-[3px] group-hover:underline"
                 >
                   {publication.name}
                 </Link>
-                <p className="mt-0.5 line-clamp-1 text-[11px] leading-snug text-muted">
-                  {publication.tagline}
-                </p>
-                <div className="mt-2">
-                  <FollowButton
-                    publicationId={publication.id}
-                    initialFollowing={publication.isFollowing}
-                    isAuthenticated={isAuthenticated}
+                <span className="mt-0.5 block truncate text-[12.5px] text-muted">
+                  {publication.companyName} · {publication.topicPostCount}{" "}
+                  {publication.topicPostCount === 1 ? "post" : "posts"}
+                </span>
+              </span>
+              <FollowButton
+                publicationId={publication.id}
+                initialFollowing={publication.isFollowing}
+                isAuthenticated={isAuthenticated}
+                size="sm"
+                className="h-8 shrink-0 rounded-lg bg-ember-soft px-2.5 text-[12px] text-ember-dark hover:bg-ember hover:text-white"
+              />
+            </li>
+          ))}
+        </ol>
+        </section>
+      </div>
+    );
+  }
+
+  return (
+    <div className="rail-shell flex flex-col gap-3 p-4 xl:p-5">
+      <SearchBox />
+      {!isAuthenticated ? <GuestCard /> : null}
+      {/* Publications */}
+      <section className="rounded-2xl bg-card p-4 xl:p-5">
+        <div className="mb-4 flex items-center justify-between">
+          <h2 className="whitespace-nowrap text-[19px] font-semibold text-ink xl:text-[20px]">Publications</h2>
+          <Link
+            href="/publications"
+            className="text-[13px] font-medium text-muted transition-colors hover:text-ink"
+          >
+            See all
+          </Link>
+        </div>
+        <div className="grid grid-cols-4 gap-3">
+          {suggestions.map((publication) => (
+            <Link
+              key={publication.id}
+              href={`/publications/${publication.slug}`}
+              aria-label={publication.name}
+              className="group flex min-w-0 flex-col items-center gap-1.5 text-center"
+            >
+              <span className="relative">
+                <PublicationMark
+                  name={publication.name}
+                  logoText={publication.logoText}
+                  accent={publication.accent}
+                  faviconUrl={publication.faviconUrl}
+                  faviconFallbackUrl={publication.faviconFallbackUrl}
+                  size="md"
+                  className="h-9 w-9 ring-1 ring-line"
+                />
+                {isRecentlyActive(publication.latestPostAt) ? (
+                  <span
+                    className="absolute -right-0.5 -top-0.5 h-2.5 w-2.5 rounded-full bg-ember ring-2 ring-card"
+                    aria-hidden="true"
                   />
-                </div>
-              </div>
-            </div>
+                ) : null}
+              </span>
+              <span className="w-full truncate text-[12px] leading-tight text-ink-soft transition-colors group-hover:text-ink">
+                {publication.name}
+              </span>
+            </Link>
           ))}
         </div>
       </section>
 
-      <p className="px-2 text-[11px] leading-relaxed text-muted">
-        <span className="font-semibold text-ink-soft">Ranked by people, not clicks.</span> Popular
-        uses real Hacker News points and comments.{" "}
-        <Link href="/about" className="link-underline font-medium text-ink-soft">
-          How it works
-        </Link>
-      </p>
+      {/* Most discussed */}
+      <section className="rounded-2xl bg-card p-4 xl:p-5">
+        <div className="mb-2 flex items-center justify-between">
+          <h2 className="whitespace-nowrap text-[19px] font-semibold text-ink xl:text-[20px]">Most discussed, ever.</h2>
+          <Link
+            href="/popular?window=all"
+            className="text-[13px] font-medium text-muted transition-colors hover:text-ink"
+          >
+            See all
+          </Link>
+        </div>
+        <ol>
+          {popular.map((post, index) => (
+            <li
+              key={post.id}
+              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-2 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
+            >
+              <span className="w-3.5 shrink-0 text-center text-[11px] font-medium tabular-nums text-faint">
+                {index + 1}
+              </span>
+              <PublicationMark
+                name={post.publication.name}
+                logoText={post.publication.logoText}
+                accent={post.publication.accent}
+                faviconUrl={post.publication.faviconUrl}
+                faviconFallbackUrl={post.publication.faviconFallbackUrl}
+                size="md"
+                className="h-10 w-10"
+              />
+              <span className="min-w-0 flex-1">
+                <Link
+                  href={`/posts/${post.slug}`}
+                  className="block truncate text-[13.5px] font-semibold leading-snug tracking-[-0.01em] text-ink decoration-ink/40 underline-offset-[3px] group-hover:underline"
+                >
+                  {post.title}
+                </Link>
+                <span className="mt-0.5 block truncate text-[11px] text-muted">
+                  {post.publication.name} · {formatCompactNumber(post.hnPoints)} pts
+                </span>
+              </span>
+              <FollowButton
+                publicationId={post.publication.id}
+                initialFollowing={followingById.get(post.publication.id) ?? false}
+                isAuthenticated={isAuthenticated}
+                size="sm"
+                className="h-8 shrink-0 rounded-lg bg-ember-soft px-2.5 text-[12px] text-ember-dark hover:bg-ember hover:text-white"
+              />
+            </li>
+          ))}
+        </ol>
+      </section>
     </div>
   );
 }

@@ -2,11 +2,9 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import {
   ArrowRight,
-  ArrowUpRight,
   Clock3,
   Flame,
   SearchX,
-  Sparkles,
 } from "lucide-react";
 import { getCurrentUser } from "@/lib/auth";
 import { getFeed, getTopics } from "@/lib/queries";
@@ -116,10 +114,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
 
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-8 sm:px-6 sm:py-10 lg:px-10">
-      <header className="animate-fade-up">
+      <header className="">
         <div className="flex items-center gap-3">
-          <span className="h-[3px] w-9 rounded-full bg-ember" aria-hidden="true" />
-          <p className="eyebrow text-ember">Search the stack</p>
+          <p className="eyebrow text-ink">Search the stack</p>
         </div>
         <h1 className="mt-3 font-serif text-[34px] font-medium leading-[1] tracking-[-0.04em] text-ink sm:text-[42px]">
           Search
@@ -134,7 +131,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
       </header>
 
       {/* Sort + filters */}
-      <div className="mt-7 rounded-[24px] border border-line bg-card/70 p-4 sm:p-5">
+      <div className="mt-7 rounded-lg border border-line bg-card/70 p-4 sm:p-5">
         <div className="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
           <p className="text-[13.5px] text-muted" aria-live="polite">
             <span className="font-semibold text-ink">{feed.total}</span>{" "}
@@ -153,9 +150,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
               href={latestHref}
               aria-current={sort === "latest" ? "page" : undefined}
               className={cn(
-                "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-[12.5px] font-semibold transition-colors",
+                "inline-flex h-9 items-center gap-1.5 rounded-md border px-4 text-[12.5px] font-semibold transition-colors",
                 sort === "latest"
-                  ? "border-ink bg-ink text-cream"
+                  ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
               )}
             >
@@ -166,9 +163,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
               href={popularHref}
               aria-current={sort === "popular" ? "page" : undefined}
               className={cn(
-                "inline-flex h-9 items-center gap-1.5 rounded-full border px-4 text-[12.5px] font-semibold transition-colors",
+                "inline-flex h-9 items-center gap-1.5 rounded-md border px-4 text-[12.5px] font-semibold transition-colors",
                 sort === "popular"
-                  ? "border-ink bg-ink text-cream"
+                  ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
               )}
             >
@@ -184,7 +181,7 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             role="group"
             aria-label="Time window"
           >
-            <span className="mr-1 shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+            <span className="mr-1 shrink-0 font-sans text-[10px] text-faint">
               Window
             </span>
             {WINDOWS.map((item) => {
@@ -200,9 +197,9 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                   })}
                   aria-current={active ? "true" : undefined}
                   className={cn(
-                    "inline-flex h-7 shrink-0 items-center whitespace-nowrap rounded-full border px-3 text-[11.5px] font-semibold transition-colors",
+                    "inline-flex h-7 shrink-0 items-center whitespace-nowrap rounded-md border px-3 text-[11.5px] font-semibold transition-colors",
                     active
-                      ? "border-ember bg-ember-soft text-ember-dark"
+                      ? "border-ink bg-ink text-paper"
                       : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
                   )}
                 >
@@ -218,16 +215,16 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
           role="group"
           aria-label="Filter results by topic"
         >
-          <span className="mr-1 shrink-0 font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+          <span className="mr-1 shrink-0 font-sans text-[10px] text-faint">
             Topic
           </span>
           <Link
             href={buildHref("/search", { q, sort: filterParams.sort, window: filterParams.window })}
             aria-current={!topic ? "true" : undefined}
             className={cn(
-              "inline-flex h-7 shrink-0 items-center whitespace-nowrap rounded-full border px-3 text-[11.5px] font-semibold transition-colors",
+              "inline-flex h-7 shrink-0 items-center whitespace-nowrap rounded-md border px-3 text-[11.5px] font-semibold transition-colors",
               !topic
-                ? "border-ink bg-ink text-cream"
+                ? "border-ink bg-ink text-paper"
                 : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
             )}
           >
@@ -246,17 +243,12 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                 })}
                 aria-current={active ? "true" : undefined}
                 className={cn(
-                  "inline-flex h-7 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-full border px-3 text-[11.5px] font-semibold transition-colors",
+                  "inline-flex h-7 shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md border px-3 text-[11.5px] font-semibold transition-colors",
                   active
-                    ? "border-ink bg-ink text-cream"
+                    ? "border-ink bg-ink text-paper"
                     : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
                 )}
               >
-                <span
-                  className="h-1.5 w-1.5 rounded-full"
-                  style={{ backgroundColor: item.accent }}
-                  aria-hidden="true"
-                />
                 {item.name}
               </Link>
             );
@@ -287,14 +279,14 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
                   {hasExtraFilter ? (
                     <Link
                       href={buildHref("/search", { q })}
-                      className="inline-flex h-10 items-center gap-2 rounded-full bg-ink px-4 text-[13px] font-semibold text-cream transition-colors hover:bg-night-soft"
+                      className="inline-flex h-10 items-center gap-2 rounded-md bg-ink px-4 text-[13px] font-semibold text-paper transition-colors hover:opacity-85"
                     >
                       Clear filters
                     </Link>
                   ) : null}
                   <Link
                     href="/search"
-                    className="inline-flex h-10 items-center gap-2 rounded-full border border-line-strong bg-card px-4 text-[13px] font-semibold text-ink transition-colors hover:border-ink/35 hover:bg-white"
+                    className="inline-flex h-10 items-center gap-2 rounded-md border border-line-strong bg-card px-4 text-[13px] font-semibold text-ink transition-colors hover:border-ink/35 hover:bg-paper-deep"
                   >
                     Start a new search
                   </Link>
@@ -306,14 +298,14 @@ export default async function SearchPage({ searchParams }: SearchPageProps) {
             </EmptyState>
 
             <div className="mt-6 flex flex-wrap items-center justify-center gap-2">
-              <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+              <span className="font-sans text-[10px] text-faint">
                 Try instead
               </span>
               {SUGGESTED_QUERIES.slice(0, 5).map((suggestion) => (
                 <Link
                   key={suggestion}
                   href={buildHref("/search", { q: suggestion })}
-                  className="inline-flex h-8 items-center rounded-full border border-line bg-card px-3.5 text-[12px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-white hover:text-ink"
+                  className="inline-flex h-8 items-center rounded-md border border-line bg-card px-3.5 text-[12px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-paper-deep hover:text-ink"
                 >
                   {suggestion}
                 </Link>
@@ -331,11 +323,9 @@ function SearchLanding() {
 
   return (
     <div className="mx-auto max-w-[1100px] px-4 py-10 sm:px-6 sm:py-14 lg:px-10">
-      <div className="mx-auto max-w-3xl text-center animate-fade-up">
+      <div className="mx-auto max-w-3xl text-center ">
         <div className="flex items-center justify-center gap-3">
-          <span className="h-[3px] w-9 rounded-full bg-ember" aria-hidden="true" />
-          <p className="eyebrow text-ember">Search the stack</p>
-          <span className="h-[3px] w-9 rounded-full bg-ember" aria-hidden="true" />
+          <p className="eyebrow text-ink">Search the stack</p>
         </div>
         <h1 className="mt-5 font-serif text-[40px] font-medium leading-[0.96] tracking-[-0.045em] text-ink sm:text-[56px] lg:text-[66px]">
           What are you curious about?
@@ -352,17 +342,16 @@ function SearchLanding() {
         />
 
         <div className="mt-5 flex flex-wrap items-center justify-center gap-2">
-          <span className="font-mono text-[10px] uppercase tracking-[0.14em] text-faint">
+          <span className="font-sans text-[10px] text-faint">
             Try
           </span>
           {SUGGESTED_QUERIES.map((suggestion) => (
             <Link
               key={suggestion}
               href={buildHref("/search", { q: suggestion })}
-              className="inline-flex h-8 items-center gap-1.5 rounded-full border border-line bg-card px-3.5 text-[12px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-white hover:text-ink"
+              className="inline-flex h-8 items-center gap-1.5 rounded-md border border-line bg-card px-3.5 text-[12px] font-semibold text-ink-soft transition-colors hover:border-ink/30 hover:bg-paper-deep hover:text-ink"
             >
               {suggestion}
-              <ArrowUpRight className="h-3 w-3 text-faint" aria-hidden="true" />
             </Link>
           ))}
         </div>
@@ -372,8 +361,7 @@ function SearchLanding() {
         <div className="flex flex-wrap items-end justify-between gap-3">
           <div>
             <div className="flex items-center gap-2">
-              <Sparkles className="h-3.5 w-3.5 text-ember" aria-hidden="true" />
-              <p className="eyebrow text-ember">Or pull a thread</p>
+              <p className="eyebrow text-ink">Or pull a thread</p>
             </div>
             <h2
               id="browse-subjects"
@@ -384,7 +372,7 @@ function SearchLanding() {
           </div>
           <Link
             href="/topics"
-            className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-ink transition-colors hover:text-ember"
+            className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-ink transition-colors hover:text-ink"
           >
             All topics
             <ArrowRight className="h-3.5 w-3.5" aria-hidden="true" />
@@ -396,33 +384,24 @@ function SearchLanding() {
             <Link
               key={topic.id}
               href={buildHref("/search", { q: topic.name })}
-              className="group flex items-start gap-3.5 rounded-[20px] border border-line bg-card p-4 transition-all duration-200 hover:-translate-y-0.5 hover:border-ink/25 hover:shadow-[0_22px_40px_-32px_rgba(27,26,23,0.45)]"
+              className="group flex items-start gap-3.5 rounded-lg border border-line bg-card p-4 transition-colors duration-200 hover:border-ink/25"
             >
               <span
-                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-[13px] border"
-                style={{
-                  backgroundColor: `color-mix(in srgb, ${topic.accent} 12%, #fbf9f4)`,
-                  borderColor: `color-mix(in srgb, ${topic.accent} 24%, #e2dbce)`,
-                  color: topic.accent,
-                }}
+                className="flex h-10 w-10 shrink-0 items-center justify-center rounded-md border border-line bg-paper text-ink-soft"
                 aria-hidden="true"
               >
                 <TopicIcon icon={topic.icon} className="h-[18px] w-[18px]" />
               </span>
               <span className="min-w-0 flex-1">
                 <span className="flex items-center justify-between gap-2">
-                  <span className="font-serif text-[19px] font-medium leading-tight tracking-[-0.02em] text-ink transition-colors group-hover:text-ember-dark">
+                  <span className="font-serif text-[19px] font-medium leading-tight tracking-[-0.02em] text-ink transition-colors group-hover:text-ink">
                     {topic.name}
                   </span>
-                  <ArrowUpRight
-                    className="h-3.5 w-3.5 shrink-0 text-faint transition-all duration-200 group-hover:-translate-y-0.5 group-hover:translate-x-0.5 group-hover:text-ember"
-                    aria-hidden="true"
-                  />
                 </span>
                 <span className="mt-1 block line-clamp-2 text-[12.5px] leading-[1.55] text-muted">
                   {topic.description}
                 </span>
-                <span className="mt-2 block font-mono text-[10px] uppercase tracking-[0.12em] text-faint">
+                <span className="mt-2 block font-sans text-[10px] text-faint">
                   {topic.postCount} {topic.postCount === 1 ? "post" : "posts"}
                 </span>
               </span>

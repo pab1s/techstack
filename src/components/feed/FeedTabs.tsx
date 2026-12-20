@@ -1,31 +1,84 @@
+"use client";
+
+import { useCallback, useEffect, useRef, useState } from "react";
 import Link from "next/link";
-import { Bookmark, Clock3, Flame, Sparkles, UsersRound, type LucideIcon } from "lucide-react";
+import { usePathname, useSearchParams } from "next/navigation";
+import { ChevronLeft, ChevronRight } from "lucide-react";
+import type { Topic } from "@/lib/types";
 import { cn } from "@/lib/format";
 
-type TabKey = "home" | "latest" | "popular" | "following" | "favorites";
+export type TabKey = "home" | "latest" | "popular" | "following" | "favorites";
 
 type TabItem = {
   key: string;
   label: string;
   href: string;
-  icon: LucideIcon;
 };
 
-const TAB_META: Record<string, { label: string; href: string; icon: LucideIcon }> = {
-  foryou: { label: "For You", href: "/", icon: Sparkles },
-  latest: { label: "Latest", href: "/latest", icon: Clock3 },
-  popular: { label: "Popular", href: "/popular", icon: Flame },
-  following: { label: "Following", href: "/following", icon: UsersRound },
-  favorites: { label: "Favorites", href: "/favorites", icon: Bookmark },
+const TAB_META: Record<string, { label: string; href: string }> = {
+  foryou: { label: "For You", href: "/" },
+  latest: { label: "Latest", href: "/latest" },
+  popular: { label: "Popular", href: "/popular" },
+  following: { label: "Following", href: "/following" },
+  favorites: { label: "Favorites", href: "/favorites" },
 };
 
+const FEED_ROUTES = new Set(["/", "/latest", "/popular", "/following", "/favorites"]);
+
+const PILL =
+  "inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-lg px-3 text-[13px] font-semibold transition-colors";
+
+/**
+ * Flattened filter row: feed tabs + topic categories in one scrollable
+ * pill list with single selection (a topic or a tab, never both). Edge
+ * chevron buttons scroll the row when it overflows.
+ */
 export function FeedTabs({
   active,
   isSignedIn,
+  topics = [],
 }: {
   active: TabKey;
   isSignedIn: boolean;
+  topics?: Topic[];
 }) {
+  const pathname = usePathname();
+  const searchParams = useSearchParams();
+  const activeTopic = searchParams.get("topic") ?? undefined;
+  const navRef = useRef<HTMLElement | null>(null);
+  const [canScrollLeft, setCanScrollLeft] = useState(false);
+  const [canScrollRight, setCanScrollRight] = useState(false);
+
+  const measureScroll = useCallback(() => {
+    const el = navRef.current;
+    if (!el) return;
+    setCanScrollLeft(el.scrollLeft > 4);
+    setCanScrollRight(el.scrollLeft + el.clientWidth < el.scrollWidth - 4);
+  }, []);
+
+  useEffect(() => {
+    const el = navRef.current;
+    if (!el) return;
+    const observer = new ResizeObserver(measureScroll);
+    observer.observe(el);
+    return () => observer.disconnect();
+  }, [measureScroll]);
+
+  function scrollBy(delta: number) {
+    navRef.current?.scrollBy({ left: delta, behavior: "smooth" });
+  }
+
+  function topicHref(slug: string | null): string {
+    const onFeedRoute = FEED_ROUTES.has(pathname);
+    const base = onFeedRoute ? pathname : "/";
+    const params = new URLSearchParams(onFeedRoute ? searchParams.toString() : "");
+    if (slug) params.set("topic", slug);
+    else params.delete("topic");
+    params.delete("page");
+    const query = params.toString();
+    return query ? `${base}?${query}` : base;
+  }
+
   const items: TabItem[] = [];
   const activeKey: string = active;
 
@@ -41,42 +94,82 @@ export function FeedTabs({
   items.push({ key: "following", ...TAB_META.following });
   items.push({ key: "favorites", ...TAB_META.favorites });
 
+  const scrollButtonClass =
+    "grid h-10 w-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:text-ink disabled:pointer-events-none disabled:opacity-30";
+
   return (
-    <div className="border-b border-line">
+    <div className="flex min-w-0 flex-1 items-center gap-1">
+      <button
+        type="button"
+        aria-label="Scroll filters left"
+        onClick={() => scrollBy(-260)}
+        disabled={!canScrollLeft}
+        className={scrollButtonClass}
+      >
+        <ChevronLeft className="h-4 w-4" aria-hidden="true" />
+      </button>
+
+      <div className="relative min-w-0 flex-1">
       <nav
+        ref={navRef}
         aria-label="Feed views"
-        className="no-scrollbar -mb-px flex items-center gap-0.5 overflow-x-auto sm:gap-2"
+        className="no-scrollbar flex items-center gap-2 overflow-x-auto"
+        onScroll={measureScroll}
       >
         {items.map((item) => {
-          const isActive = item.key === activeKey;
-          const Icon = item.icon;
+          const isActive =
+            !activeTopic && (item.key === activeKey || (active === "home" && item.key === "latest"));
           return (
             <Link
               key={item.key}
               href={item.href}
               aria-current={isActive ? "page" : undefined}
               className={cn(
-                "relative inline-flex h-11 shrink-0 items-center gap-1.5 whitespace-nowrap border-b-2 px-2.5 text-[13px] font-semibold tracking-[-0.01em] transition-colors first:pl-0 sm:gap-2 sm:px-3.5 sm:text-[13.5px]",
-                isActive
-                  ? "border-ember text-ink"
-                  : "border-transparent text-muted hover:border-line-strong hover:text-ink",
+                PILL,
+                isActive ? "bg-ink text-paper" : "bg-paper-deep text-ink-soft hover:text-ink",
               )}
             >
-              <Icon
-                className={cn(
-                  "hidden h-4 w-4 sm:block",
-                  isActive ? "text-ember" : "text-faint",
-                )}
-                strokeWidth={isActive ? 2.3 : 1.8}
-              />
               {item.label}
-              {isActive ? (
-                <span className="absolute -bottom-[2px] left-1/2 h-1 w-1 -translate-x-1/2 rounded-full bg-ember sm:hidden" />
-              ) : null}
+            </Link>
+          );
+        })}
+        {topics.map((topic) => {
+          const isActiveTopic = activeTopic === topic.slug;
+          return (
+            <Link
+              key={topic.slug}
+              href={topicHref(isActiveTopic ? null : topic.slug)}
+              scroll={false}
+              aria-current={isActiveTopic ? "true" : undefined}
+              className={cn(
+                PILL,
+                isActiveTopic ? "bg-ink text-paper" : "bg-paper-deep text-ink-soft hover:text-ink",
+              )}
+            >
+              {topic.name}
             </Link>
           );
         })}
       </nav>
+      <span
+        className={`pointer-events-none absolute inset-y-0 left-0 w-10 bg-gradient-to-r from-paper to-transparent transition-opacity duration-200 ${canScrollLeft ? "opacity-100" : "opacity-0"}`}
+        aria-hidden="true"
+      />
+      <span
+        className={`pointer-events-none absolute inset-y-0 right-0 w-10 bg-gradient-to-l from-paper to-transparent transition-opacity duration-200 ${canScrollRight ? "opacity-100" : "opacity-0"}`}
+        aria-hidden="true"
+      />
+      </div>
+
+      <button
+        type="button"
+        aria-label="Scroll filters right"
+        onClick={() => scrollBy(260)}
+        disabled={!canScrollRight}
+        className={scrollButtonClass}
+      >
+        <ChevronRight className="h-4 w-4" aria-hidden="true" />
+      </button>
     </div>
   );
 }

@@ -66,11 +66,11 @@ export function FollowButton({
       disabled={pending}
       aria-pressed={following}
       className={cn(
-        "inline-flex shrink-0 select-none items-center justify-center gap-1.5 whitespace-nowrap rounded-full font-sans font-semibold tracking-[-0.01em] transition-all active:scale-[0.98]",
+        "inline-flex shrink-0 select-none items-center justify-center gap-1.5 whitespace-nowrap rounded-md font-sans font-semibold tracking-[-0.01em] transition-colors ",
         sizes[size],
         following
-          ? "border border-line-strong bg-card text-ink hover:border-ink/30 hover:bg-white"
-          : "bg-ink text-cream shadow-[0_8px_18px_-12px_rgba(27,26,23,0.8)] hover:bg-night-soft",
+          ? "border border-line-strong bg-card text-ink hover:border-ink/30 hover:bg-paper-deep"
+          : "bg-ember-soft text-ember-dark hover:bg-ember hover:text-white",
         className,
       )}
     >
@@ -79,7 +79,7 @@ export function FollowButton({
       ) : following ? (
         <Check className="h-3.5 w-3.5 text-pine" strokeWidth={2.5} />
       ) : (
-        <Plus className="h-3.5 w-3.5 text-ember" strokeWidth={2.4} />
+        <Plus className="h-3.5 w-3.5" strokeWidth={2.4} />
       )}
       {following ? "Following" : "Follow"}
     </button>

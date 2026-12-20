@@ -15,6 +15,28 @@ test.describe("Guest discovery", () => {
     expect(firstTitle.length).toBeGreaterThan(6);
   });
 
+  test("feed preview images fill their thumbnail boxes instead of collapsing", async ({ page }) => {
+    await page.goto("/latest");
+    const firstArticle = page.locator("main article").first();
+    await expect(firstArticle).toBeVisible();
+
+    // The PostImage container (and the <img> or generated cover art inside
+    // it) must occupy the thumbnail link's box. Regression: conflicting
+    // `relative`/`absolute` classes used to collapse it to height 0, so
+    // preview images were fetched but rendered invisibly.
+    const heights = await firstArticle.evaluate((article) => {
+      const link = article.querySelector('a[href^="/posts/"] > div');
+      if (!link) return null;
+      const linkRect = (link.parentElement as HTMLElement).getBoundingClientRect();
+      const inner = link.querySelector("img") ?? link;
+      const innerRect = inner.getBoundingClientRect();
+      return { box: linkRect.height, inner: innerRect.height };
+    });
+    expect(heights).not.toBeNull();
+    expect(heights!.box).toBeGreaterThan(40);
+    expect(Math.abs(heights!.inner - heights!.box)).toBeLessThanOrEqual(2);
+  });
+
   test("feed tabs navigate to Latest and Popular, with real HN signals", async ({ page }) => {
     await page.goto("/");
 
@@ -177,7 +199,7 @@ test.describe("Accounts and personal library", () => {
     await expect(page.getByRole("heading", { name: "Sign in to TechStack." })).toBeVisible();
     await page.getByRole("button", { name: /Continue with the demo account/i }).click();
     await expect(page).toHaveURL(/\/$/, { timeout: 15_000 });
-    await expect(page.getByRole("link", { name: /Maya's library/i })).toBeVisible();
+    await expect(page.getByRole("button", { name: /Your profile/i })).toBeVisible();
     await page.goto("/following");
     await expect(page.locator("main article").first()).toBeVisible();
   });

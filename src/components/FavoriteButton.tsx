@@ -62,10 +62,10 @@ export function FavoriteButton({
         aria-pressed={favorited}
         aria-label={favorited ? "Remove from favorites" : "Save to favorites"}
         className={cn(
-          "inline-flex h-10 items-center justify-center gap-2 rounded-full border px-4 text-[13px] font-semibold tracking-[-0.01em] transition-all active:scale-[0.98]",
+          "inline-flex h-10 items-center justify-center gap-2 rounded-md border px-4 text-[13px] font-semibold tracking-[-0.01em] transition-colors ",
           favorited
-            ? "border-ember/25 bg-ember-soft text-ember-dark hover:bg-[#f2d5c6]"
-            : "border-line-strong bg-card text-ink hover:border-ink/35 hover:bg-white",
+            ? "border-ink bg-ink text-paper hover:opacity-85"
+            : "border-line-strong bg-card text-ink hover:border-ink/35 hover:bg-paper-deep",
           className,
         )}
       >
@@ -90,9 +90,9 @@ export function FavoriteButton({
       aria-label={favorited ? "Remove from favorites" : "Save to favorites"}
       title={favorited ? "Saved to favorites" : "Save to favorites"}
       className={cn(
-        "relative z-10 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-full border transition-all active:scale-95",
+        "relative z-10 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md border transition-colors ",
         favorited
-          ? "border-ember/25 bg-ember text-white shadow-[0_6px_12px_-8px_rgba(181,65,28,0.8)]"
+          ? "border-ink bg-ink text-paper"
           : "border-line bg-card/90 text-muted hover:border-ink/25 hover:text-ink",
         className,
       )}

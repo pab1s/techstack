@@ -49,7 +49,7 @@ export function SearchForm({
         autoComplete="off"
         enterKeyHint="search"
         className={cn(
-          "w-full rounded-2xl border border-line-strong bg-card text-ink shadow-[0_1px_0_rgba(255,255,255,0.8)_inset,0_1px_2px_rgba(27,26,23,0.04)] outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-white",
+          "w-full rounded-lg border border-line-strong bg-card text-ink outline-none transition-colors placeholder:text-faint focus:border-ink/40 focus:bg-card",
           size === "lg"
             ? "h-14 pl-12 pr-[104px] text-[16px] sm:pr-[116px]"
             : "h-12 pl-10 pr-[92px] text-[14px]",

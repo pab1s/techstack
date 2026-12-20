@@ -13,6 +13,7 @@ import type {
   Publication,
   PublicationDirectoryItem,
   PublicationRef,
+  RisingPublication,
   SiteStats,
   Topic,
 } from "./types";
@@ -591,6 +592,61 @@ export function getTopics(): Topic[] {
     accent: row.accent,
     icon: row.icon,
     postCount: row.post_count,
+  }));
+}
+
+export function getRisingPublications(
+  topicSlug: string,
+  viewerId: number | null | undefined,
+  limit = 5,
+): RisingPublication[] {
+  const db = getDb();
+  const rows = db
+    .prepare(
+      `SELECT
+         pub.id, pub.slug, pub.name, pub.logo_text, pub.accent, pub.homepage_url,
+         c.name AS company_name, c.slug AS company_slug,
+         COUNT(DISTINCT p.id) AS topic_post_count,
+         COALESCE(SUM(p.score), 0) AS hn_score,
+         EXISTS(
+           SELECT 1 FROM follows f WHERE f.publication_id = pub.id AND f.user_id = ?
+         ) AS is_following
+       FROM publications pub
+       JOIN companies c ON c.id = pub.company_id
+       JOIN posts p ON p.publication_id = pub.id
+       JOIN post_topics pt ON pt.post_id = p.id
+       JOIN topics t ON t.id = pt.topic_id AND t.slug = ?
+       WHERE pub.active = 1
+       GROUP BY pub.id
+       ORDER BY hn_score DESC, topic_post_count DESC, pub.name COLLATE NOCASE ASC
+       LIMIT ?`,
+    )
+    .all(viewerId ?? -1, topicSlug, limit) as Array<{
+    id: number;
+    slug: string;
+    name: string;
+    logo_text: string;
+    accent: string;
+    homepage_url: string;
+    company_name: string;
+    company_slug: string;
+    topic_post_count: number;
+    hn_score: number;
+    is_following: number;
+  }>;
+  return rows.map((row) => ({
+    id: row.id,
+    slug: row.slug,
+    name: row.name,
+    logoText: row.logo_text,
+    accent: row.accent,
+    companyName: row.company_name,
+    companySlug: row.company_slug,
+    faviconUrl: getFaviconUrl(row.slug, row.homepage_url),
+    faviconFallbackUrl: getFaviconFallbackForPublication(row.slug, row.homepage_url),
+    topicPostCount: row.topic_post_count,
+    hnScore: row.hn_score,
+    isFollowing: row.is_following === 1,
   }));
 }
 

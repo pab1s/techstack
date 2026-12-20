@@ -8,7 +8,6 @@ import {
   Eye,
   EyeOff,
   LoaderCircle,
-  Sparkles,
 } from "lucide-react";
 import { buttonClasses } from "@/components/ui/button";
 import { cn } from "@/lib/format";
@@ -124,15 +123,15 @@ export function AuthForm({ mode }: { mode: Mode }) {
   }
 
   const inputClasses =
-    "h-11 w-full rounded-xl border border-line bg-white/70 px-3.5 text-[14px] text-ink placeholder:text-faint transition-colors focus:border-ember focus:ring-2 focus:ring-ember/15 outline-none disabled:opacity-60";
+    "h-11 w-full rounded-md border border-line bg-card px-3.5 text-[14px] text-ink placeholder:text-faint transition-colors focus:border-ink/40 outline-none disabled:opacity-60";
 
   return (
     <section
       aria-label={isSignup ? "Create an account" : "Sign in"}
-      className="rounded-3xl border border-line bg-card p-6 shadow-[0_28px_70px_-46px_rgba(27,26,23,0.45)] sm:p-8"
+      className="rounded-lg border border-line bg-card p-6 sm:p-8"
     >
       <div className="mb-6">
-        <p className="eyebrow text-ember">{isSignup ? "Create your account" : "Welcome back"}</p>
+        <p className="eyebrow text-ink">{isSignup ? "Create your account" : "Welcome back"}</p>
         <h1 className="mt-2.5 font-serif text-[30px] font-medium leading-[1.08] tracking-[-0.03em] text-ink sm:text-[34px]">
           {isSignup ? "Join the reading room." : "Sign in to TechStack."}
         </h1>
@@ -146,7 +145,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
       {error ? (
         <div
           role="alert"
-          className="mb-5 flex items-start gap-2.5 rounded-xl border border-ember/25 bg-ember-soft/70 px-3.5 py-2.5 text-[13px] leading-snug text-ember-dark animate-fade-in"
+          className="mb-5 flex items-start gap-2.5 rounded-md border border-ink/25 bg-ink/[0.04] px-3.5 py-2.5 text-[13px] leading-snug text-ink animate-fade-in"
         >
           <CircleAlert className="mt-0.5 h-4 w-4 shrink-0" aria-hidden="true" />
           <span>{error}</span>
@@ -253,7 +252,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
 
       <div className="my-5 flex items-center gap-3" aria-hidden="true">
         <span className="h-px flex-1 bg-line" />
-        <span className="font-mono text-[10px] uppercase tracking-[0.16em] text-faint">or</span>
+        <span className="font-sans text-[10px] text-faint">or</span>
         <span className="h-px flex-1 bg-line" />
       </div>
 
@@ -271,12 +270,11 @@ export function AuthForm({ mode }: { mode: Mode }) {
             </>
           ) : (
             <>
-              <Sparkles className="h-4 w-4 text-ember" aria-hidden="true" />
               Continue with the demo account
             </>
           )}
         </button>
-        <p className="mt-2 text-center font-mono text-[10.5px] tracking-[0.02em] text-muted">
+        <p className="mt-2 text-center font-sans text-[10.5px] text-muted">
           demo@techstack.dev · demo1234
         </p>
       </div>
@@ -285,14 +283,14 @@ export function AuthForm({ mode }: { mode: Mode }) {
         {isSignup ? (
           <>
             Already have an account?{" "}
-            <Link href="/login" className="link-underline font-semibold text-ink hover:text-ember-dark">
+            <Link href="/login" className="link-underline font-semibold text-ink hover:text-ink">
               Sign in
             </Link>
           </>
         ) : (
           <>
             New to TechStack?{" "}
-            <Link href="/signup" className="link-underline font-semibold text-ink hover:text-ember-dark">
+            <Link href="/signup" className="link-underline font-semibold text-ink hover:text-ink">
               Create an account
             </Link>
           </>
