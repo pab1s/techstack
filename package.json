@@ -10,6 +10,8 @@
     "typecheck": "tsc --noEmit",
     "db:reset": "tsx scripts/seed.ts",
     "ingest": "tsx scripts/ingest.ts",
+    "backfill:images": "tsx scripts/backfill-images.ts",
+    "backfill:archive": "tsx scripts/backfill-archive.ts",
     "test:e2e": "playwright test",
     "test:e2e:ui": "playwright test --ui"
   },

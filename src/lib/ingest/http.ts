@@ -11,7 +11,7 @@ export function browserHeaders(extra?: Record<string, string>): Record<string, s
     "User-Agent": BROWSER_UA,
     Accept: "text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
-    // Note: no Cache-Control header — some publisher edges (DoorDash) treat
+    // Note: no Cache-Control header, because some publisher edges (DoorDash) treat
     // `Cache-Control: no-cache` from a non-browser client as a bot signal.
     "Sec-Fetch-Dest": "document",
     "Sec-Fetch-Mode": "navigate",

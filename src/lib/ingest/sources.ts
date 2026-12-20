@@ -99,6 +99,30 @@ async function fetchRssPublication(
     .slice()
     .sort((a, b) => Date.parse(b.publishedAt as string) - Date.parse(a.publishedAt as string))
     .slice(0, MAX_FEED_ITEMS);
+
+  // Many feeds carry no image at all (or only an inline body image), while
+  // the article page itself declares og:image / twitter:image. Fetch those
+  // pages so preview cards get the publisher's real preview image instead
+  // of falling back to generated art.
+  const missingImage = sorted.filter((entry) => !entry.imageUrl);
+  if (missingImage.length > 0) {
+    const enriched = await mapLimit(missingImage, 3, async (entry) => {
+      try {
+        const pageRes = await pageLimiter.run(() =>
+          fetchText(entry.link, { timeoutMs: 20_000, retries: 1 }),
+        );
+        const page = extractPageData(pageRes.text, pageRes.finalUrl || entry.link);
+        return { entry, imageUrl: page?.imageUrl ?? null };
+      } catch (error) {
+        warnings.push(`could not fetch article page for imageless entry ${entry.link}: ${(error as Error).message}`);
+        return { entry, imageUrl: null };
+      }
+    });
+    for (const { entry, imageUrl } of enriched) {
+      if (imageUrl) entry.imageUrl = imageUrl;
+    }
+  }
+
   const posts = candidatesFromEntries(pub, sorted);
   if (posts.length === 0) {
     errors.push("feed returned 0 valid entries after date/title/link filtering");

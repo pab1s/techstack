@@ -246,8 +246,8 @@ export const HISTORICAL_RULES: Record<string, HistoricalRule> = {
   "github-engineering": {
     queries: ["github.blog", "githubengineering.com"],
     allow: [
-      { host: "github.blog" },
-      { host: "blog.github.com" },
+      { host: "github.blog", prefix: "/engineering/" },
+      { host: "blog.github.com", prefix: "/engineering/" },
       { host: "githubengineering.com" },
     ],
   },
@@ -445,7 +445,7 @@ function isJunkHistoricalUrl(canonicalUrl: string): boolean {
   return false;
 }
 
-function matchesRule(canonicalUrl: string, rule: HistoricalRule): boolean {
+export function matchesRule(canonicalUrl: string, rule: HistoricalRule): boolean {
   let u: URL;
   try {
     u = new URL(canonicalUrl);
@@ -463,7 +463,7 @@ function matchesRule(canonicalUrl: string, rule: HistoricalRule): boolean {
   });
 }
 
-function ruleForPublication(pub: PublicationSeed): HistoricalRule {
+export function ruleForPublication(pub: PublicationSeed): HistoricalRule {
   const existing = HISTORICAL_RULES[pub.slug];
   if (existing) return existing;
   try {
@@ -485,7 +485,7 @@ export type HistoricalStats = {
   failedFetch: number;
 };
 
-const GENERIC_PAGE_TITLE_RE =
+export const GENERIC_PAGE_TITLE_RE =
   /^(blog|engineering|news|home|careers?|discord blog|engineering blog|pinterest engineering|stripe blog|uber blog|tech blog|research|writing|articles?|page not found|not found)$/i;
 
 function lastPathSegment(pathname: string): string {
@@ -498,7 +498,7 @@ function lastPathSegment(pathname: string): string {
  * or a different article. Skip those instead of storing the destination page's
  * generic metadata under the old URL.
  */
-function isRedirectToDifferentPage(candidateCanonical: string, finalUrl: string, rule: HistoricalRule): boolean {
+export function isRedirectToDifferentPage(candidateCanonical: string, finalUrl: string, rule: HistoricalRule): boolean {
   let candidateUrl: URL;
   let finalParsed: URL;
   try {
@@ -702,4 +702,83 @@ export async function discoverHistoricalPosts(
 
 export function publicationSeedForSlug(slug: string): PublicationSeed | undefined {
   return PUBLICATION_BY_SLUG.get(slug);
+}
+
+/* ------------------------------------------------------------------ */
+/* Exhaustive HN enumeration (fallback when a publication has no      */
+/* usable sitemap: Uber, Slack, LinkedIn, Discord, AWS, …).           */
+/* ------------------------------------------------------------------ */
+
+export type HnEnumeratedCandidate = {
+  canonicalUrl: string;
+  /** Submission date of the best thread (ordering hint only). */
+  lastmod: string | null;
+  score: number;
+};
+
+const HN_ENUM_HITS_PER_PAGE = 1000;
+const HN_ENUM_MAX_PAGES_PER_WINDOW = 20;
+const HN_ENUM_WINDOW_YEARS = 2;
+const HN_ENUM_START_YEAR = 2007;
+
+/**
+ * Enumerate every HN story whose URL passes this publication's allowlist,
+ * by scanning Algolia in two-year windows (each window paged until
+ * exhausted). Unlike historical discovery there is no points threshold:
+ * completeness matters here, and the caller dedupes against the index.
+ * Results are ordered by thread score (points + 2×comments) descending so
+ * the most-discussed posts are processed first.
+ */
+export async function enumerateHnCandidates(
+  pub: PublicationSeed,
+  limiter: Limiter,
+): Promise<HnEnumeratedCandidate[]> {
+  const rule = ruleForPublication(pub);
+  if (rule.queries.length === 0) return [];
+
+  const byCanonical = new Map<string, HnEnumeratedCandidate>();
+  const nowYear = new Date().getUTCFullYear();
+
+  for (let year = HN_ENUM_START_YEAR; year <= nowYear; year += HN_ENUM_WINDOW_YEARS) {
+    const start = Math.floor(Date.UTC(year, 0, 1) / 1000);
+    const end = Math.floor(Date.UTC(year + HN_ENUM_WINDOW_YEARS, 0, 1) / 1000);
+    for (const query of rule.queries) {
+      for (let page = 0; page < HN_ENUM_MAX_PAGES_PER_WINDOW; page += 1) {
+        let hits: AlgoliaHit[];
+        try {
+          hits = await algoliaSearch(
+            {
+              query,
+              restrictSearchableAttributes: "url",
+              tags: "story",
+              numericFilters: `created_at_i>${start},created_at_i<${end}`,
+              hitsPerPage: String(HN_ENUM_HITS_PER_PAGE),
+              page: String(page),
+            },
+            limiter,
+          );
+        } catch {
+          break;
+        }
+        for (const hit of hits) {
+          if (!hit.url) continue;
+          const canonical = normalizeCanonicalUrl(hit.url);
+          if (!canonical || !matchesRule(canonical, rule)) continue;
+          const thread = hitToThread(hit);
+          if (!thread) continue;
+          const existing = byCanonical.get(canonical);
+          if (!existing || thread.score > existing.score) {
+            byCanonical.set(canonical, {
+              canonicalUrl: canonical,
+              lastmod: thread.submittedAt,
+              score: thread.score,
+            });
+          }
+        }
+        if (hits.length < HN_ENUM_HITS_PER_PAGE) break;
+      }
+    }
+  }
+
+  return Array.from(byCanonical.values()).sort((a, b) => b.score - a.score);
 }
