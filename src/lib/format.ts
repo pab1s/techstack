@@ -1,3 +1,6 @@
+import { clsx } from "clsx";
+import { twMerge } from "tailwind-merge";
+
 export function formatDate(iso: string, style: "short" | "long" = "short"): string {
   const date = new Date(iso);
   if (Number.isNaN(date.getTime())) return "";
@@ -52,6 +55,13 @@ export function getPopularWindowStart(window: string | undefined): string | null
   return start.toISOString();
 }
 
+/**
+ * Merge class names, resolving conflicting Tailwind utilities in favour of
+ * the last one passed (e.g. a caller's `absolute` overrides a component's
+ * base `relative`). Plain concatenation left both classes in place and let
+ * stylesheet order pick the winner, which collapsed image containers to
+ * height 0 (see PostImage).
+ */
 export function cn(...classes: Array<string | false | null | undefined>): string {
-  return classes.filter(Boolean).join(" ");
+  return twMerge(clsx(classes));
 }
