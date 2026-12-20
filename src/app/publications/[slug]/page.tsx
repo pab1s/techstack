@@ -63,7 +63,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
     <>
               <SearchBox />
               {popular.posts.length > 0 ? (
-                <section className="rounded-2xl border border-line bg-card p-5">
+                <section className="rounded-2xl border border-line bg-card p-4 xl:p-5">
                   <p className="eyebrow text-ink">Most discussed</p>
                   <h2 className="mt-1.5 font-serif text-[22px] font-medium leading-[1.1] tracking-[-0.028em] text-ink">
                     Talked about most
@@ -72,7 +72,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                     {popular.posts.map((post, index) => (
                       <li
                         key={post.id}
-                        className={cn("border-t border-line py-2.5 first:border-t-0 first:pt-0 last:pb-0", index === 4 && "rail-hide-short")}
+                        className={cn("border-t border-line py-2 first:border-t-0 first:pt-0 last:pb-0", index === 4 && "rail-hide-short")}
                       >
                         <div className="flex gap-3">
                           <span className="mt-0.5 font-sans text-[10.5px] tabular-nums text-faint">
@@ -81,7 +81,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                           <div className="min-w-0">
                             <Link
                               href={`/posts/${post.slug}`}
-                              className="font-serif text-[16.5px] font-medium leading-[1.25] tracking-[-0.015em] text-ink decoration-ink/40 underline-offset-4 transition-colors hover:text-ink hover:underline"
+                              className="font-serif text-[15px] font-medium leading-snug tracking-[-0.015em] text-ink decoration-ink/40 underline-offset-4 transition-colors hover:text-ink hover:underline"
                             >
                               {post.title}
                             </Link>
@@ -102,7 +102,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
               ) : null}
 
               {publication.topTopics.length > 0 ? (
-                <section className="rounded-2xl border border-line bg-card p-5">
+                <section className="rounded-2xl border border-line bg-card p-4 xl:p-5">
                   <p className="eyebrow text-muted">Topics in this feed</p>
                   <div className="mt-3 flex flex-wrap gap-1.5">
                     {publication.topTopics.map((topic) => (
@@ -118,7 +118,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                 </section>
               ) : null}
 
-              <section className="rounded-2xl border border-line bg-paper-deep/60 p-5">
+              <section className="rail-hide-short rounded-2xl border border-line bg-paper-deep/60 p-4 xl:p-5">
                 <div className="flex items-center gap-2 text-muted">
                   <MessageCircle className="h-4 w-4" aria-hidden="true" />
                   <p className="eyebrow">About this source</p>
@@ -139,7 +139,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
   );
 
   return (
-    <div className="mx-auto max-w-[1180px] px-4 py-6 sm:px-6 sm:py-8 lg:px-10 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
+    <div className="mx-auto max-w-[1020px] px-4 py-6 sm:px-6 sm:py-8 lg:px-10 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
       <Link
         href="/publications"
         className="inline-flex items-center gap-1.5 text-[12.5px] font-semibold text-muted transition-colors hover:text-ink"
@@ -159,7 +159,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
               faviconUrl={publication.faviconUrl}
               faviconFallbackUrl={publication.faviconFallbackUrl}
               size="xl"
-              className=""
+              className="h-20 w-28 sm:h-24 sm:w-36"
             />
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-x-2.5 gap-y-1">
@@ -172,7 +172,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                 </Link>
               </div>
 
-              <h1 className="mt-2 font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[48px] lg:text-[56px]">
+              <h1 className="mt-2 break-words font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[44px] lg:text-[48px]">
                 {publication.name}
               </h1>
 
@@ -270,11 +270,11 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
         <>
           {/* Latest brief feature */}
           <section aria-label="Latest brief" className="mt-8 sm:mt-10">
-            <article className="group grid overflow-hidden rounded-2xl border border-line bg-card lg:grid-cols-[minmax(0,1.08fr)_minmax(0,1fr)]">
+            <article className="group overflow-hidden rounded-2xl border border-line bg-card">
               <Link
                 href={`/posts/${featured.slug}`}
                 aria-label={featured.title}
-                className="relative block aspect-[16/10] overflow-hidden bg-night lg:aspect-auto lg:min-h-[360px]"
+                className="relative block aspect-[16/10] overflow-hidden bg-night sm:aspect-[21/9]"
               >
                 <PostImage
                   imageUrl={featured.imageUrl}
@@ -383,7 +383,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
             </section>
 
             <aside
-              className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:block xl:w-[420px] 3xl:w-[460px]"
+              className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-hidden lg:block xl:w-[420px] 3xl:w-[460px]"
               aria-label="Publication sidebar"
             >
               <div className="rail-shell flex flex-col gap-3 p-4 xl:p-5">{asideCards}</div>

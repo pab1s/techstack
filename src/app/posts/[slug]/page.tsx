@@ -78,6 +78,7 @@ export default async function PostPage({ params }: PostPageProps) {
                 faviconUrl={publication.faviconUrl}
                 faviconFallbackUrl={publication.faviconFallbackUrl}
                 size="lg"
+                className="h-16 w-24"
               />
               <div className="min-w-0">
                 <p className="font-sans text-[10px] text-muted">
@@ -497,7 +498,7 @@ export default async function PostPage({ params }: PostPageProps) {
 
         {/* Sidebar */}
         <aside
-          className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:block xl:w-[420px] 3xl:w-[460px]"
+          className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-hidden lg:block xl:w-[420px] 3xl:w-[460px]"
           aria-label="Post sidebar"
         >
           <div className="rail-shell flex flex-col gap-3 p-4 xl:p-5">

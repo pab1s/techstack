@@ -370,7 +370,7 @@ export function FeedPage({
         </div>
 
         <aside
-          className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-y-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden lg:block xl:w-[420px] 3xl:w-[460px]"
+          className="fixed bottom-3 right-3 top-3 z-30 hidden w-[340px] overflow-hidden lg:block xl:w-[420px] 3xl:w-[460px]"
           aria-label="Discover more"
         >
           <RightRail

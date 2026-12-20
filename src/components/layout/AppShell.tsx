@@ -19,7 +19,7 @@ export function AppShell({ user, children }: { user: User | null; children: Reac
           <TopBar onOpenMenu={() => setMenuOpen(true)} />
         </Suspense>
         <main className="pb-24 lg:pb-10">{children}</main>
-        <footer className="border-t border-line px-4 pb-24 pt-6 sm:px-6 lg:px-8 lg:pb-6">
+        <footer className="border-t border-line px-4 pb-24 pt-6 sm:px-6 lg:px-8 lg:pb-6 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
           <p className="text-center text-[12px] leading-relaxed text-muted">
             <span className="font-semibold text-ink-soft">Ranked by people, not clicks.</span>{" "}
             Popular uses real Hacker News points and comments.{" "}

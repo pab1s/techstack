@@ -17,7 +17,7 @@ function GuestCard() {
       <p className="rail-hide-short mx-auto mt-1 line-clamp-2 max-w-[280px] text-[12.5px] leading-relaxed text-muted">
         Follow the publications you care about and save the posts worth revisiting.
       </p>
-      <Link href="/signup" className={buttonClasses("primary", "md", "mt-4 h-9 w-full")}>
+      <Link href="/signup" className={buttonClasses("primary", "md", "mt-3 h-9 w-full")}>
         Create your account
       </Link>
       <Link
@@ -89,7 +89,7 @@ export function RightRail({
           {rising.map((publication, index) => (
             <li
               key={publication.id}
-              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-2 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
+              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-1.5 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
             >
               <span className="w-3.5 shrink-0 text-center text-[11px] font-medium tabular-nums text-faint">
                 {index + 1}
@@ -193,7 +193,7 @@ export function RightRail({
           {popular.map((post, index) => (
             <li
               key={post.id}
-              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-2 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
+              className={cn("group flex items-center gap-2.5 border-b border-line/70 py-1.5 last:border-b-0 last:pb-1", index === 4 && "rail-hide-short")}
             >
               <span className="w-3.5 shrink-0 text-center text-[11px] font-medium tabular-nums text-faint">
                 {index + 1}

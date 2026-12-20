@@ -68,7 +68,7 @@ export default async function CompanyPage({ params }: CompanyPageProps) {
 
           <div className="min-w-0 flex-1">
             <p className="eyebrow text-ink">Company</p>
-            <h1 className="mt-2 font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[48px] lg:text-[56px]">
+            <h1 className="mt-2 break-words font-serif text-[38px] font-medium leading-[0.96] tracking-[-0.04em] text-ink sm:text-[44px] lg:text-[48px]">
               {company.name}
             </h1>
             {company.description ? (
