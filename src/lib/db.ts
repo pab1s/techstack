@@ -19,6 +19,10 @@ export function getDb(): Database.Database {
     db.pragma("foreign_keys = ON");
     db.pragma("busy_timeout = 5000");
     db.exec(SCHEMA_SQL);
+    const postColumns = db.prepare("PRAGMA table_info(posts)").all() as Array<{ name: string }>;
+    if (!postColumns.some((column) => column.name === "hn_checked_at")) {
+      db.exec("ALTER TABLE posts ADD COLUMN hn_checked_at TEXT");
+    }
     g.__techstackDb = db;
   }
   return g.__techstackDb;

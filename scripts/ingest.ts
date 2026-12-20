@@ -124,10 +124,64 @@ async function main(): Promise<void> {
   );
 
   const posts = dedupePosts([...nativePosts, ...historical.posts]);
-  console.log(`[ingest] Refreshing Hacker News threads for ${posts.length} posts via Algolia...`);
-  const hnResult = await enrichPostsWithHn(posts, algoliaLimiter);
+
+  // Incremental HN refresh: only re-check Algolia for posts that are new
+  // or whose last HN check is older than 48h (posts.hn_checked_at).
+  // Everything else keeps its stored HN data, so a routine run costs a
+  // few dozen Algolia calls rather than one per post.
+  const HN_REFRESH_TTL_MS = 48 * 60 * 60 * 1000;
+  const hnCheckedAtIso = new Date().toISOString();
+  const hnCheckedAtMs = Date.parse(hnCheckedAtIso);
+  type ExistingHnRow = {
+    canonical_url: string;
+    hn_points: number;
+    hn_comments: number;
+    hn_story_id: string | null;
+    hn_story_url: string | null;
+    hn_submitted_at: string | null;
+    score: number;
+    hn_checked_at: string | null;
+  };
+  const existingHnByCanonical = new Map<string, ExistingHnRow>();
+  for (const row of db.prepare(
+    "SELECT canonical_url, hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score, hn_checked_at FROM posts",
+  ).all() as ExistingHnRow[]) {
+    existingHnByCanonical.set(row.canonical_url, row);
+  }
+  const hnCheckedAtByCanonical = new Map<string, string>();
+  const needsHnCheck: CandidatePost[] = [];
+  for (const post of posts) {
+    const existing = existingHnByCanonical.get(post.canonicalUrl);
+    if (existing && !post.hnStoryId) {
+      post.hnPoints = existing.hn_points;
+      post.hnComments = existing.hn_comments;
+      post.hnStoryId = existing.hn_story_id;
+      post.hnStoryUrl = existing.hn_story_url;
+      post.hnSubmittedAt = existing.hn_submitted_at;
+      post.score = existing.score;
+    }
+    if (post.hnStoryId) {
+      // Fresh thread from historical discovery in this very run.
+      hnCheckedAtByCanonical.set(post.canonicalUrl, hnCheckedAtIso);
+      continue;
+    }
+    const checkedAt = existing?.hn_checked_at ?? null;
+    const checkedMs = checkedAt ? Date.parse(checkedAt) : NaN;
+    if (!existing || Number.isNaN(checkedMs) || hnCheckedAtMs - checkedMs > HN_REFRESH_TTL_MS) {
+      needsHnCheck.push(post);
+    } else if (checkedAt) {
+      hnCheckedAtByCanonical.set(post.canonicalUrl, checkedAt);
+    }
+  }
+  console.log(
+    `[ingest] Refreshing Hacker News threads for ${needsHnCheck.length} of ${posts.length} posts via Algolia (48h cache)...`,
+  );
+  const hnResult = await enrichPostsWithHn(needsHnCheck, algoliaLimiter);
+  for (const post of needsHnCheck) hnCheckedAtByCanonical.set(post.canonicalUrl, hnCheckedAtIso);
   allErrors.push(...hnResult.errors);
-  console.log(`[ingest] HN matched: ${hnResult.matched}/${posts.length}`);
+  console.log(
+    `[ingest] HN matched: ${hnResult.matched}/${needsHnCheck.length} checked (${posts.length - needsHnCheck.length} served from cache)`,
+  );
 
   // Topic classification
   for (const post of posts) {
@@ -167,8 +221,8 @@ async function main(): Promise<void> {
     INSERT INTO posts (
       publication_id, slug, title, excerpt, author, source_url, canonical_url, url_hash,
       image_url, published_at, reading_minutes, word_count,
-      hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score, hn_checked_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT(url_hash) DO UPDATE SET
       publication_id = excluded.publication_id,
       slug = excluded.slug,
@@ -186,7 +240,8 @@ async function main(): Promise<void> {
       hn_story_id = excluded.hn_story_id,
       hn_story_url = excluded.hn_story_url,
       hn_submitted_at = excluded.hn_submitted_at,
-      score = excluded.score
+      score = excluded.score,
+      hn_checked_at = excluded.hn_checked_at
   `);
   const getPostId = db.prepare("SELECT id FROM posts WHERE url_hash = ?");
   const deletePostTopics = db.prepare("DELETE FROM post_topics WHERE post_id = ?");
@@ -235,6 +290,7 @@ async function main(): Promise<void> {
         post.hnStoryUrl,
         post.hnSubmittedAt,
         post.score,
+        hnCheckedAtByCanonical.get(canonical) ?? hnCheckedAtIso,
       );
       if (wasExisting) postsUpdated += 1;
       else {
@@ -271,7 +327,28 @@ async function main(): Promise<void> {
 
   // --- Snapshot file ----------------------------------------------------
   const finishedAt = new Date().toISOString();
-  const snapshot: SnapshotFile = { generatedAt: finishedAt, posts: snapshotPosts };
+  let mergedPosts = snapshotPosts;
+  try {
+    const existingSnapshot = JSON.parse(fs.readFileSync(SNAPSHOT_PATH, "utf8")) as SnapshotFile;
+    const freshCanonicals = new Set(
+      snapshotPosts.map((post) => normalizeCanonicalUrl(post.canonicalUrl) ?? post.canonicalUrl),
+    );
+    const archived = existingSnapshot.posts.filter(
+      (post) => !freshCanonicals.has(normalizeCanonicalUrl(post.canonicalUrl) ?? post.canonicalUrl),
+    );
+    if (archived.length > 0) {
+      mergedPosts = [...snapshotPosts, ...archived].sort(
+        (a, b) =>
+          a.publicationSlug.localeCompare(b.publicationSlug) ||
+          Date.parse(b.publishedAt) - Date.parse(a.publishedAt) ||
+          a.canonicalUrl.localeCompare(b.canonicalUrl),
+      );
+      console.log(`[ingest] Merged ${archived.length} archived posts into snapshot (${mergedPosts.length} total)`);
+    }
+  } catch {
+    // No existing snapshot yet; the fresh window becomes the snapshot.
+  }
+  const snapshot: SnapshotFile = { generatedAt: finishedAt, posts: mergedPosts };
   fs.mkdirSync(path.dirname(SNAPSHOT_PATH), { recursive: true });
   fs.writeFileSync(SNAPSHOT_PATH, `${JSON.stringify(snapshot, null, 2)}\n`, "utf8");
 
@@ -289,17 +366,17 @@ async function main(): Promise<void> {
 
   // --- Summary ----------------------------------------------------------
   const finalCountByPub = new Map<string, number>();
-  for (const post of snapshotPosts) {
+  for (const post of mergedPosts) {
     finalCountByPub.set(post.publicationSlug, (finalCountByPub.get(post.publicationSlug) ?? 0) + 1);
   }
-  const discussed = snapshotPosts.filter((p) => p.hnPoints + p.hnComments > 0);
+  const discussed = mergedPosts.filter((p) => p.hnPoints + p.hnComments > 0);
   const pubsWithPosts = PUBLICATION_SEEDS.filter((pub) => (finalCountByPub.get(pub.slug) ?? 0) > 0).length;
 
   console.log("\n=== Ingest summary ===");
   console.log(`Duration: ${((Date.now() - startedMs) / 1000).toFixed(1)}s`);
   console.log(`Publications checked: ${sourceResults.length}; with posts: ${pubsWithPosts}/${PUBLICATION_SEEDS.length}`);
-  console.log(`Posts total: ${snapshotPosts.length} (added ${postsAdded}, updated ${postsUpdated})`);
-  console.log(`HN-discussed posts: ${discussed.length}; top score: ${Math.max(0, ...snapshotPosts.map((p) => p.score))}`);
+  console.log(`Posts total: ${mergedPosts.length} (added ${postsAdded}, updated ${postsUpdated})`);
+  console.log(`HN-discussed posts: ${discussed.length}; top score: ${Math.max(0, ...mergedPosts.map((p) => p.score))}`);
   console.log("\nPosts by publication:");
   for (const pub of PUBLICATION_SEEDS) {
     const total = finalCountByPub.get(pub.slug) ?? 0;
@@ -311,7 +388,7 @@ async function main(): Promise<void> {
     );
   }
   console.log("\nTop 5 popular:");
-  const top5 = snapshotPosts
+  const top5 = mergedPosts
     .filter((p) => p.hnPoints + p.hnComments > 0)
     .slice()
     .sort((a, b) => b.score - a.score || b.hnPoints - a.hnPoints)

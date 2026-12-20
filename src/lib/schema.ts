@@ -56,6 +56,7 @@ CREATE TABLE IF NOT EXISTS posts (
   hn_story_id TEXT,
   hn_story_url TEXT,
   hn_submitted_at TEXT,
+  hn_checked_at TEXT,
   score REAL NOT NULL DEFAULT 0,
   featured INTEGER NOT NULL DEFAULT 0,
   created_at TEXT NOT NULL DEFAULT (datetime('now'))

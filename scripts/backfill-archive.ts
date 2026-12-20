@@ -133,8 +133,8 @@ async function main(): Promise<void> {
     INSERT INTO posts (
       publication_id, slug, title, excerpt, author, source_url, canonical_url, url_hash,
       image_url, published_at, reading_minutes, word_count,
-      hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score
-    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
+      hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score, hn_checked_at
+    ) VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)
     ON CONFLICT(url_hash) DO UPDATE SET
       publication_id = excluded.publication_id, slug = excluded.slug, title = excluded.title,
       excerpt = excluded.excerpt, author = excluded.author, source_url = excluded.source_url,
@@ -143,11 +143,13 @@ async function main(): Promise<void> {
       word_count = excluded.word_count, hn_points = excluded.hn_points,
       hn_comments = excluded.hn_comments, hn_story_id = excluded.hn_story_id,
       hn_story_url = excluded.hn_story_url, hn_submitted_at = excluded.hn_submitted_at,
-      score = excluded.score
+      score = excluded.score, hn_checked_at = excluded.hn_checked_at
   `);
   const getPostId = db.prepare("SELECT id FROM posts WHERE url_hash = ?");
   const deletePostTopics = db.prepare("DELETE FROM post_topics WHERE post_id = ?");
   const insertPostTopic = db.prepare("INSERT OR IGNORE INTO post_topics (post_id, topic_id) VALUES (?, ?)");
+
+  const hnCheckedAtIso = new Date().toISOString();
 
   const persistPosts = db.transaction((posts: SnapshotPost[]) => {
     let inserted = 0;
@@ -170,6 +172,7 @@ async function main(): Promise<void> {
         publicationId, slug, post.title, post.excerpt, post.author, post.sourceUrl, canonical, urlHash,
         post.imageUrl, post.publishedAt, post.readingMinutes, post.wordCount,
         post.hnPoints, post.hnComments, post.hnStoryId, post.hnStoryUrl, post.hnSubmittedAt, post.score,
+        hnCheckedAtIso,
       );
       inserted += 1;
       const row = getPostId.get(urlHash) as { id: number } | undefined;

@@ -48,7 +48,7 @@ npm run db:reset      # rebuild DB from the refreshed snapshot (optional)
 - **Custom HTML adapters** for sources without working feeds (Uber Engineering, DoorDash Engineering, LinkedIn Engineering).
 - **Hacker News via the public Algolia API** for real discussion metrics. Recent feed entries and historical, highly discussed posts are matched to publications; only the strongest HN thread per post is stored.
 
-Network availability and publisher markup change, so a run may skip a source that is temporarily blocking requests. Existing data is never deleted by a partial run. Note: as of the bundled snapshot, DoorDash's edge rejects automated requests from the build machine's IP (HTTP 403), so that one publication currently has no indexed posts; its adapter works when the publisher allows the request, and the next successful ingest will populate it.
+Network availability and publisher markup change, so a run may skip a source that is temporarily blocking requests. Existing data is never deleted by a partial run. HN discussion is refreshed incrementally: only new posts and posts whose `hn_checked_at` is older than 48h are re-checked against Algolia, and the snapshot merges the fresh window into the existing archive instead of replacing it. Note: as of the bundled snapshot, DoorDash's edge rejects automated requests from the build machine's IP (HTTP 403), so that one publication currently has no indexed posts; its adapter works when the publisher allows the request, and the next successful ingest will populate it.
 
 ## Scripts
 
