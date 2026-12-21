@@ -271,6 +271,26 @@ test.describe("Mobile layout", () => {
     expect(budgets.firstArticleTop).toBeLessThanOrEqual(300);
     expect(budgets.minChromeTarget).toBeGreaterThanOrEqual(40);
   });
+
+  // Chrome only offers installation when the manifest meets its
+  // criteria (name, standalone display, icons >= 144px); guard it.
+  test("serves an installable web app manifest", async ({ page }) => {
+    const response = await page.request.get("/manifest.webmanifest");
+    expect(response.ok()).toBeTruthy();
+
+    const manifest = await response.json();
+    expect(manifest.name).toBe("TechStack");
+    expect(manifest.short_name).toBe("TechStack");
+    expect(manifest.start_url).toBe("/");
+    expect(manifest.display).toBe("standalone");
+    expect(manifest.icons.length).toBeGreaterThanOrEqual(2);
+
+    for (const icon of manifest.icons) {
+      expect(Number(icon.sizes.split("x")[0])).toBeGreaterThanOrEqual(144);
+      const iconResponse = await page.request.get(icon.src);
+      expect(iconResponse.ok()).toBeTruthy();
+    }
+  });
 });
 
 test.describe("Mobile layout (small phone)", () => {
