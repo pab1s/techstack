@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:08:25.126Z",
+  "generatedAt": "2026-12-21T19:51:01.492Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -109,7 +109,8 @@
       "score": 0,
       "topics": [
         "culture",
-        "backend"
+        "backend",
+        "systems"
       ]
     },
     {
@@ -152,9 +153,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
+        "ai-ml",
         "data",
-        "ai-ml"
+        "backend"
       ]
     },
     {
@@ -176,6 +177,7 @@
       "score": 0,
       "topics": [
         "data",
+        "systems",
         "backend"
       ]
     },
@@ -219,6 +221,7 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "ai-ml",
         "product-design",
         "security"
       ]
@@ -242,7 +245,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "culture"
       ]
     },
     {
@@ -264,7 +267,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "data"
       ]
     },
     {
@@ -309,7 +312,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "data"
       ]
     },
     {
@@ -376,7 +379,7 @@
       "score": 0,
       "topics": [
         "security",
-        "ai-ml"
+        "systems"
       ]
     },
     {
@@ -442,8 +445,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
-        "ai-ml"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -663,8 +666,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "systems",
         "data",
+        "systems",
         "product-design"
       ]
     },
@@ -80734,7 +80737,7 @@
       "topics": [
         "data",
         "systems",
-        "backend"
+        "product-design"
       ]
     },
     {
@@ -80779,7 +80782,7 @@
       "score": 0,
       "topics": [
         "systems",
-        "backend"
+        "product-design"
       ]
     },
     {
@@ -80845,7 +80848,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "product-design"
       ]
     },
     {
@@ -80867,7 +80870,8 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "frontend"
+        "product-design",
+        "systems"
       ]
     },
     {
@@ -80889,7 +80893,8 @@
       "score": 0,
       "topics": [
         "backend",
-        "systems"
+        "systems",
+        "product-design"
       ]
     },
     {
@@ -81022,7 +81027,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "product-design"
       ]
     },
     {
@@ -81111,6 +81116,7 @@
       "score": 0,
       "topics": [
         "mobile",
+        "product-design",
         "systems"
       ]
     },
@@ -135236,7 +135242,7 @@
       "score": 0,
       "topics": [
         "backend",
-        "frontend"
+        "systems"
       ]
     },
     {
@@ -135258,7 +135264,8 @@
       "score": 5,
       "topics": [
         "systems",
-        "frontend"
+        "security",
+        "backend"
       ]
     },
     {
@@ -135323,8 +135330,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "systems",
-        "frontend"
+        "data",
+        "systems"
       ]
     },
     {
@@ -135389,8 +135396,9 @@
       "hnSubmittedAt": "2025-01-28T00:19:16.000Z",
       "score": 5,
       "topics": [
+        "ai-ml",
         "backend",
-        "ai-ml"
+        "frontend"
       ]
     },
     {
@@ -146275,6 +146283,29 @@
     },
     {
       "publicationSlug": "cloudflare-blog",
+      "title": "Introducing global rate limiting",
+      "excerpt": "Cloudflare's new global rate limiting protects origin servers from highly distributed attacks. Learn how we built a tiered, push-based replication system to synchronize counters across our edge network without sacrificing performance.",
+      "author": "Andrew Jeffery",
+      "sourceUrl": "https://blog.cloudflare.com/global-rate-limiting/",
+      "canonicalUrl": "https://blog.cloudflare.com/global-rate-limiting",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MA5RPWYA9WAV7ZK7EX43MSGN.png",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "readingMinutes": 9,
+      "wordCount": 1927,
+      "hnPoints": 3,
+      "hnComments": 0,
+      "hnStoryId": "50990844",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50990844",
+      "hnSubmittedAt": "2026-12-21T14:11:48.000Z",
+      "score": 3,
+      "topics": [
+        "systems",
+        "security",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "cloudflare-blog",
       "title": "Observing BGP during an RPKI outage",
       "excerpt": "On November 18, 2026, the RIPE NCC published a renewed RPKI Trust Anchor certificate that caused an RPKI outage for some networks. Here we take a look at how this RPKI outage impacted BGP, and suggest mitigations for the future.",
       "author": "Bryton Herdes",
@@ -146313,8 +146344,8 @@
       "hnSubmittedAt": "2026-12-16T18:31:43.000Z",
       "score": 3,
       "topics": [
-        "culture",
-        "systems"
+        "security",
+        "ai-ml"
       ]
     },
     {
@@ -146335,8 +146366,8 @@
       "hnSubmittedAt": "2026-12-16T14:31:46.000Z",
       "score": 5,
       "topics": [
-        "systems",
-        "security"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -146357,8 +146388,9 @@
       "hnSubmittedAt": "2026-12-17T09:25:25.000Z",
       "score": 4,
       "topics": [
+        "security",
         "systems",
-        "security"
+        "product-design"
       ]
     },
     {
@@ -146490,7 +146522,7 @@
       "score": 1,
       "topics": [
         "security",
-        "systems"
+        "ai-ml"
       ]
     },
     {
@@ -146555,9 +146587,9 @@
       "hnSubmittedAt": "2026-12-11T16:07:35.000Z",
       "score": 4,
       "topics": [
-        "backend",
+        "culture",
         "ai-ml",
-        "culture"
+        "backend"
       ]
     },
     {
@@ -146821,7 +146853,8 @@
       "score": 2,
       "topics": [
         "systems",
-        "security"
+        "security",
+        "data"
       ]
     },
     {
@@ -146908,8 +146941,8 @@
       "hnSubmittedAt": "2026-12-10T10:10:33.000Z",
       "score": 2686,
       "topics": [
-        "systems",
-        "security"
+        "security",
+        "systems"
       ]
     },
     {
@@ -146931,7 +146964,8 @@
       "score": 4,
       "topics": [
         "security",
-        "culture"
+        "culture",
+        "ai-ml"
       ]
     },
     {
@@ -146953,7 +146987,8 @@
       "score": 0,
       "topics": [
         "systems",
-        "security"
+        "culture",
+        "data"
       ]
     },
     {
@@ -147018,8 +147053,9 @@
       "hnSubmittedAt": "2026-12-08T20:26:36.000Z",
       "score": 6,
       "topics": [
-        "systems",
-        "security"
+        "ai-ml",
+        "backend",
+        "product-design"
       ]
     },
     {
@@ -231421,6 +231457,74 @@
     },
     {
       "publicationSlug": "databricks-engineering",
+      "title": "AI for insurance underwriting, built on your own data",
+      "excerpt": "It's renewal planning week. The head of underwriting needs a straight answer: which...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "canonicalUrl": "https://databricks.com/blog/ai-insurance-underwriting-built-your-own-data",
+      "imageUrl": "https://www.databricks.com/sites/default/files/blog_images/ai-for-insurance-underwriting-built-on-your-blog-img-og.png",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "Multi-AI on Databricks: the 2026 models and how to choose",
+      "excerpt": "Multi-AI means using the best model for each job, regardless of which provider builds...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "canonicalUrl": "https://databricks.com/blog/multi-ai-databricks-2026-models-and-how-choose",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/2026-12-HolidAIs-Recap-Every-Model-on-Databricks-in-2026-OG-1200x628-2x-4.png",
+      "publishedAt": "2026-12-21T17:25:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "Production ML for the agentic era: 2026 in review",
+      "excerpt": "As frontier models become more capable and widely available, one of the most durable...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/production-ml-agentic-era-2026-review",
+      "canonicalUrl": "https://databricks.com/blog/production-ml-agentic-era-2026-review",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/2026-12-HolidAIs-Year-in-ML-Recap-OG-1200x628-2x.png",
+      "publishedAt": "2026-12-21T16:45:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
       "title": "Using Lakebase to make Lakebase more reliable",
       "excerpt": "Increasingly, code is written by factories of agents that run autonomously. When...",
       "author": null,
@@ -231437,8 +231541,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "ai-ml",
-        "data"
+        "data",
+        "ai-ml"
       ]
     },
     {
@@ -231460,7 +231564,8 @@
       "score": 0,
       "topics": [
         "backend",
-        "data"
+        "data",
+        "systems"
       ]
     },
     {
@@ -231527,7 +231632,8 @@
       "score": 0,
       "topics": [
         "data",
-        "ai-ml"
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -231549,7 +231655,7 @@
       "score": 0,
       "topics": [
         "data",
-        "ai-ml"
+        "culture"
       ]
     },
     {
@@ -231571,7 +231677,7 @@
       "score": 0,
       "topics": [
         "data",
-        "ai-ml"
+        "culture"
       ]
     },
     {
@@ -312100,7 +312206,7 @@
       "sourceUrl": "https://discord.com/blog/safer-for-teens-same-discord-for-adults",
       "canonicalUrl": "https://discord.com/blog/safer-for-teens-same-discord-for-adults",
       "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67d0c4e0932bb59c7f6271e5_2024_10_DiscordBlog_UsingDiscord-1.png",
-      "publishedAt": "2026-11-05T23:00:00.000Z",
+      "publishedAt": "2026-11-06T00:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 794,
       "hnPoints": 123,
@@ -312364,7 +312470,7 @@
       "sourceUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
       "canonicalUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
       "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/640658a746a8ce16d18f27ac_027_Header.png",
-      "publishedAt": "2026-06-02T22:00:00.000Z",
+      "publishedAt": "2026-06-03T00:00:00.000Z",
       "readingMinutes": 2,
       "wordCount": 495,
       "hnPoints": 435,
@@ -312496,7 +312602,7 @@
       "sourceUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
       "canonicalUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
       "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/612414349957074a5778efc4_1_8eA5bgAG9NmCJshhccMhZQ.png",
-      "publishedAt": "2026-01-20T23:00:00.000Z",
+      "publishedAt": "2026-01-21T00:00:00.000Z",
       "readingMinutes": 8,
       "wordCount": 1756,
       "hnPoints": 204,
@@ -312689,6 +312795,160 @@
     },
     {
       "publicationSlug": "discord-engineering",
+      "title": "Connect the Conversation with Threads on Discord",
+      "excerpt": "Today, we’re excited to introduce a new home for all those winding discussions happening in your communities: Threads!",
+      "author": "Clyde",
+      "sourceUrl": "https://blog.discord.com/connect-the-conversation-with-threads-on-discord-3f5fa8b0f6b",
+      "canonicalUrl": "https://blog.discord.com/connect-the-conversation-with-threads-on-discord-3f5fa8b0f6b",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611581e42d97c066e19a71bf_0_HYed_1mRELDpUACo.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 5,
+      "wordCount": 1138,
+      "hnPoints": 441,
+      "hnComments": 225,
+      "hnStoryId": "27973689",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=27973689",
+      "hnSubmittedAt": "2021-07-27T15:35:36.000Z",
+      "score": 891,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "An Exciting Update to Discord for Android",
+      "excerpt": "Starting today, Discord for Android is getting a major overhaul that brings significant improvements in the quality of the mobile experience.",
+      "author": "Clyde",
+      "sourceUrl": "https://discord.com/blog/android-react-native-framework-update",
+      "canonicalUrl": "https://discord.com/blog/android-react-native-framework-update",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/627c1b4c6ee1e643be45d12d_image1.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 530,
+      "hnPoints": 60,
+      "hnComments": 78,
+      "hnStoryId": "32310392",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32310392",
+      "hnSubmittedAt": "2022-08-01T18:41:57.000Z",
+      "score": 216,
+      "topics": [
+        "mobile",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "Forum Channels: A Space for Organized Conversations",
+      "excerpt": "We’re excited to roll out a new way to help your community server hold organized, meaningful conversations without drowning each other out: Forum Channels.",
+      "author": "Clyde",
+      "sourceUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
+      "canonicalUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/631bbb77ff041e9b9bcd8505_UZEzk_N4.jpeg",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": 602,
+      "hnPoints": 249,
+      "hnComments": 230,
+      "hnStoryId": "32839626",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32839626",
+      "hnSubmittedAt": "2022-09-14T16:36:24.000Z",
+      "score": 709,
+      "topics": [
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Reduced Websocket Traffic by 40%",
+      "excerpt": "How we rolled out zstandard and other improvements across our gateway cluster to reduce the amount of bandwidth that’s used by our clients.",
+      "author": "Austin Whyte",
+      "sourceUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
+      "canonicalUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66eb613c599add632ab1fbcb_image1.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 7,
+      "wordCount": 1506,
+      "hnPoints": 174,
+      "hnComments": 115,
+      "hnStoryId": "41604267",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=41604267",
+      "hnSubmittedAt": "2024-09-20T18:09:15.000Z",
+      "score": 404,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Rolled Out Yubikeys for All Employees",
+      "excerpt": "We had a number of challenges to overcome in pushing for Discord to adopt WebAuthn internally.",
+      "author": "Alex Toombs",
+      "sourceUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
+      "canonicalUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64c41f102044065060fc0610_Engineering%20-%201.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 534,
+      "hnPoints": 84,
+      "hnComments": 89,
+      "hnStoryId": "37021769",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=37021769",
+      "hnSubmittedAt": "2023-08-06T13:36:35.000Z",
+      "score": 262,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Supercharges Network Disks for Extreme Low Latency",
+      "excerpt": "Learn how Discord optimizes its platform to respond to the high frequency of queries for all types of content and data as quickly as possible.",
+      "author": "Glen Oakley",
+      "sourceUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
+      "canonicalUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/62fa96e012a1658e5e213eb5_Untitled.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 8,
+      "wordCount": 1799,
+      "hnPoints": 551,
+      "hnComments": 215,
+      "hnStoryId": "32474093",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32474093",
+      "hnSubmittedAt": "2022-08-15T19:24:21.000Z",
+      "score": 981,
+      "topics": [
+        "systems",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "Why Discord is switching from Go to Rust",
+      "excerpt": "This post explains why Rust made sense for Discord to reimplement: how it was done, and the resulting performance improvements.",
+      "author": "Jesse Howarth",
+      "sourceUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
+      "canonicalUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611ed6b3ff0df3e75a6b3c28_1_BYeVEgTVQia4MD5LSLoUlA.png",
+      "publishedAt": "2025-02-27T00:00:00.000Z",
+      "readingMinutes": 9,
+      "wordCount": 2031,
+      "hnPoints": 77,
+      "hnComments": 59,
+      "hnStoryId": "31019234",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=31019234",
+      "hnSubmittedAt": "2022-04-13T19:38:40.000Z",
+      "score": 195,
+      "topics": [
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
       "title": "Captivate Your Community with Stage Channels",
       "excerpt": "Stage channels are a new type of channel available for Community servers that allow you to share a focused conversation with select individuals to an audience of listeners. Now it’s easier to understand who’s the focus of the conversation and who’s waiting for their turn to speak.",
       "author": "Nelly",
@@ -312707,28 +312967,6 @@
       "topics": [
         "culture",
         "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "Connect the Conversation with Threads on Discord",
-      "excerpt": "Today, we’re excited to introduce a new home for all those winding discussions happening in your communities: Threads!",
-      "author": "Clyde",
-      "sourceUrl": "https://blog.discord.com/connect-the-conversation-with-threads-on-discord-3f5fa8b0f6b",
-      "canonicalUrl": "https://blog.discord.com/connect-the-conversation-with-threads-on-discord-3f5fa8b0f6b",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611581e42d97c066e19a71bf_0_HYed_1mRELDpUACo.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1138,
-      "hnPoints": 441,
-      "hnComments": 225,
-      "hnStoryId": "27973689",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=27973689",
-      "hnSubmittedAt": "2021-07-27T15:35:36.000Z",
-      "score": 891,
-      "topics": [
-        "systems",
-        "backend"
       ]
     },
     {
@@ -312755,50 +312993,6 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "An Exciting Update to Discord for Android",
-      "excerpt": "Starting today, Discord for Android is getting a major overhaul that brings significant improvements in the quality of the mobile experience.",
-      "author": "Clyde",
-      "sourceUrl": "https://discord.com/blog/android-react-native-framework-update",
-      "canonicalUrl": "https://discord.com/blog/android-react-native-framework-update",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/627c1b4c6ee1e643be45d12d_image1.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 2,
-      "wordCount": 530,
-      "hnPoints": 60,
-      "hnComments": 78,
-      "hnStoryId": "32310392",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32310392",
-      "hnSubmittedAt": "2022-08-01T18:41:57.000Z",
-      "score": 216,
-      "topics": [
-        "mobile",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "Forum Channels: A Space for Organized Conversations",
-      "excerpt": "We’re excited to roll out a new way to help your community server hold organized, meaningful conversations without drowning each other out: Forum Channels.",
-      "author": "Clyde",
-      "sourceUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
-      "canonicalUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/631bbb77ff041e9b9bcd8505_UZEzk_N4.jpeg",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": 602,
-      "hnPoints": 249,
-      "hnComments": 230,
-      "hnStoryId": "32839626",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32839626",
-      "hnSubmittedAt": "2022-09-14T16:36:24.000Z",
-      "score": 709,
-      "topics": [
-        "backend",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
       "title": "How Discord Creates Insights from Trillions of Data Points",
       "excerpt": "This is the story of how we turned petabytes of raw data into a structured data warehouse and the system we built to maintain it, internally referred to as Derived.",
       "author": "Daniel Meas",
@@ -312821,72 +313015,6 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "How Discord Reduced Websocket Traffic by 40%",
-      "excerpt": "How we rolled out zstandard and other improvements across our gateway cluster to reduce the amount of bandwidth that’s used by our clients.",
-      "author": "Austin Whyte",
-      "sourceUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
-      "canonicalUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66eb613c599add632ab1fbcb_image1.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 7,
-      "wordCount": 1506,
-      "hnPoints": 174,
-      "hnComments": 115,
-      "hnStoryId": "41604267",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=41604267",
-      "hnSubmittedAt": "2024-09-20T18:09:15.000Z",
-      "score": 404,
-      "topics": [
-        "systems",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "How Discord Rolled Out Yubikeys for All Employees",
-      "excerpt": "We had a number of challenges to overcome in pushing for Discord to adopt WebAuthn internally.",
-      "author": "Alex Toombs",
-      "sourceUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
-      "canonicalUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64c41f102044065060fc0610_Engineering%20-%201.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 2,
-      "wordCount": 534,
-      "hnPoints": 84,
-      "hnComments": 89,
-      "hnStoryId": "37021769",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=37021769",
-      "hnSubmittedAt": "2023-08-06T13:36:35.000Z",
-      "score": 262,
-      "topics": [
-        "systems",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "How Discord Supercharges Network Disks for Extreme Low Latency",
-      "excerpt": "Learn how Discord optimizes its platform to respond to the high frequency of queries for all types of content and data as quickly as possible.",
-      "author": "Glen Oakley",
-      "sourceUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
-      "canonicalUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/62fa96e012a1658e5e213eb5_Untitled.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 8,
-      "wordCount": 1799,
-      "hnPoints": 551,
-      "hnComments": 215,
-      "hnStoryId": "32474093",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32474093",
-      "hnSubmittedAt": "2022-08-15T19:24:21.000Z",
-      "score": 981,
-      "topics": [
-        "systems",
-        "data"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
       "title": "Learning From Structure: Discord’s Entity-Relationship Embeddings",
       "excerpt": "Discover how DERE is pre-trained on the underlying structure of the Discord social graph and enables ML to quickly ship and iterate on AI-powered products without extensive feature engineering.",
       "author": "August Karlstedt",
@@ -312904,28 +313032,6 @@
       "score": 1,
       "topics": [
         "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "Why Discord is switching from Go to Rust",
-      "excerpt": "This post explains why Rust made sense for Discord to reimplement: how it was done, and the resulting performance improvements.",
-      "author": "Jesse Howarth",
-      "sourceUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
-      "canonicalUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611ed6b3ff0df3e75a6b3c28_1_BYeVEgTVQia4MD5LSLoUlA.png",
-      "publishedAt": "2025-02-26T23:00:00.000Z",
-      "readingMinutes": 9,
-      "wordCount": 2031,
-      "hnPoints": 77,
-      "hnComments": 59,
-      "hnStoryId": "31019234",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=31019234",
-      "hnSubmittedAt": "2022-04-13T19:38:40.000Z",
-      "score": 195,
-      "topics": [
-        "backend",
         "systems"
       ]
     },
@@ -324076,7 +324182,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "systems"
       ]
     },
     {
@@ -324098,7 +324204,8 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "backend",
+        "culture"
       ]
     },
     {
@@ -324120,7 +324227,8 @@
       "score": 5,
       "topics": [
         "ai-ml",
-        "systems"
+        "culture",
+        "backend"
       ]
     },
     {
@@ -324164,6 +324272,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
+        "culture",
         "systems"
       ]
     },
@@ -324230,7 +324339,8 @@
       "score": 0,
       "topics": [
         "systems",
-        "ai-ml"
+        "ai-ml",
+        "data"
       ]
     },
     {
@@ -324251,9 +324361,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
         "systems",
-        "ai-ml"
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -333166,8 +333276,8 @@
       "hnSubmittedAt": "2026-10-13T18:11:46.000Z",
       "score": 261,
       "topics": [
-        "systems",
-        "backend"
+        "backend",
+        "systems"
       ]
     },
     {
@@ -339280,12 +339390,12 @@
       "publishedAt": "2013-12-03T12:00:00.000Z",
       "readingMinutes": 2,
       "wordCount": 449,
-      "hnPoints": 83,
-      "hnComments": 40,
-      "hnStoryId": "15935283",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=15935283",
-      "hnSubmittedAt": "2017-12-15T21:23:39.000Z",
-      "score": 163,
+      "hnPoints": 168,
+      "hnComments": 61,
+      "hnStoryId": "6842338",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=6842338",
+      "hnSubmittedAt": "2013-12-03T19:05:43.000Z",
+      "score": 290,
       "topics": [
         "systems",
         "backend"
@@ -341701,12 +341811,12 @@
       "publishedAt": "2009-08-29T12:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 953,
-      "hnPoints": 1,
-      "hnComments": 0,
-      "hnStoryId": "18137505",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=18137505",
-      "hnSubmittedAt": "2018-10-04T05:54:17.000Z",
-      "score": 1,
+      "hnPoints": 131,
+      "hnComments": 69,
+      "hnStoryId": "7676691",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=7676691",
+      "hnSubmittedAt": "2014-04-30T21:46:29.000Z",
+      "score": 269,
       "topics": [
         "data",
         "systems"
@@ -342062,6 +342172,28 @@
       "topics": [
         "culture",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "ethan-mollick",
+      "title": "Machines I Built in My Sleep",
+      "excerpt": "Led by Opus 5.6, things are changing fast",
+      "author": "Ethan Mollick",
+      "sourceUrl": "https://www.oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "canonicalUrl": "https://oneusefulthing.org/p/machines-i-built-in-my-sleep",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
+      "publishedAt": "2026-12-21T19:38:51.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2811,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -350000,15 +350132,15 @@
     },
     {
       "publicationSlug": "exponential-view",
-      "title": "📈 How long would last year take today?",
-      "excerpt": "An exponential quiz for the shortest day of the year",
-      "author": "Hannah Petrovic",
-      "sourceUrl": "https://exponentialview.co/p/monday-data-exponential-quiz",
-      "canonicalUrl": "https://exponentialview.co/p/monday-data-exponential-quiz",
-      "imageUrl": "https://substackcdn.com/image/fetch/$s_!r02e!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d728ad9-26d4-472a-8203-0549779bf6ab_1374x914.jpeg",
-      "publishedAt": "2026-12-21T12:12:22.224Z",
-      "readingMinutes": 1,
-      "wordCount": 270,
+      "title": "Archive - Exponential View",
+      "excerpt": "Full archive of all the posts from Exponential View.",
+      "author": "Azeem Azhar",
+      "sourceUrl": "https://exponentialview.co/archive",
+      "canonicalUrl": "https://exponentialview.co/archive",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!v0nk!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F46fc2cf0-7745-4c27-8875-94a97cb1fc9f_900x900.png",
+      "publishedAt": "2026-12-21T12:06:04.233Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -350022,15 +350154,15 @@
     },
     {
       "publicationSlug": "exponential-view",
-      "title": "Archive - Exponential View",
-      "excerpt": "Full archive of all the posts from Exponential View.",
-      "author": "Azeem Azhar",
-      "sourceUrl": "https://exponentialview.co/archive",
-      "canonicalUrl": "https://exponentialview.co/archive",
-      "imageUrl": "https://substackcdn.com/image/fetch/$s_!v0nk!,w_400,h_400,c_fill,f_auto,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F46fc2cf0-7745-4c27-8875-94a97cb1fc9f_900x900.png",
-      "publishedAt": "2026-12-21T12:06:04.233Z",
-      "readingMinutes": 3,
-      "wordCount": null,
+      "title": "📈 How long would last year take today?",
+      "excerpt": "An exponential quiz for the shortest day of the year",
+      "author": "Hannah Petrovic",
+      "sourceUrl": "https://www.exponentialview.co/p/monday-data-exponential-quiz",
+      "canonicalUrl": "https://exponentialview.co/p/monday-data-exponential-quiz",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!r02e!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4d728ad9-26d4-472a-8203-0549779bf6ab_1374x914.jpeg",
+      "publishedAt": "2026-12-21T12:06:04.000Z",
+      "readingMinutes": 2,
+      "wordCount": 352,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -360446,12 +360578,12 @@
       "publishedAt": "2025-09-08T17:28:31.609Z",
       "readingMinutes": 3,
       "wordCount": null,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 100,
+      "hnComments": 123,
+      "hnStoryId": "22251388",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=22251388",
+      "hnSubmittedAt": "2020-02-05T21:58:33.000Z",
+      "score": 346,
       "topics": [
         "ai-ml",
         "product-design"
@@ -395782,6 +395914,50 @@
     },
     {
       "publicationSlug": "github-engineering",
+      "title": "Highlights from Git 2.98",
+      "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
+      "author": "Elijah Newren",
+      "sourceUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "canonicalUrl": "https://blog.github.com/open-source/git/highlights-from-git-2-98",
+      "imageUrl": "https://blog.github.com/media/blog/highlights-from-git-2-98/header.png",
+      "publishedAt": "2026-12-21T17:30:16.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2831,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "culture",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "github-engineering",
+      "title": "These are the Copilot skills GitHub employees use every day",
+      "excerpt": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own.",
+      "author": "Ashley Wolf",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "canonicalUrl": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day",
+      "imageUrl": "https://blog.github.com/media/blog/these-are-the-copilot-skills-github-employees-use-every-day/header.png",
+      "publishedAt": "2026-12-21T16:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1247,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "github-engineering",
       "title": "Adding custom CodeQL queries to Code Scanning",
       "excerpt": "Learn how to configure options in the advanced setup and add custom CodeQL queries.",
       "author": "Sylwia Budzynska",
@@ -395799,7 +395975,7 @@
       "score": 0,
       "topics": [
         "data",
-        "backend"
+        "security"
       ]
     },
     {
@@ -395842,8 +396018,8 @@
       "hnSubmittedAt": "2026-12-17T15:54:35.000Z",
       "score": 1,
       "topics": [
-        "backend",
-        "ai-ml"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -395886,8 +396062,8 @@
       "hnSubmittedAt": "2026-12-10T23:54:16.000Z",
       "score": 3,
       "topics": [
-        "systems",
-        "security"
+        "security",
+        "systems"
       ]
     },
     {
@@ -395930,8 +396106,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
-        "ai-ml"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -395953,7 +396129,7 @@
       "score": 0,
       "topics": [
         "security",
-        "backend"
+        "product-design"
       ]
     },
     {
@@ -401973,6 +402149,51 @@
     },
     {
       "publicationSlug": "google-cloud",
+      "title": "Cloud CISO Perspectives: 3 cloud security lessons from 2026",
+      "excerpt": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">Welcome to the second Cloud CISO Perspectives for December 2026. Today, Chris Betz looks back at how 2026 changed cybersecurity, and what that means for the year ahead.</span></p> <p><span style=\"vertical-align: baseline;\">As with all Cloud CISO Perspectives, the contents of…",
+      "author": "Chris Betz",
+      "sourceUrl": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026/",
+      "canonicalUrl": "https://cloud.google.com/blog/products/identity-security/cloud-ciso-perspectives-3-cloud-security-lessons-from-2026",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Cloud_CISO_Perspectives_header_4_Blue.max-600x600.png",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "readingMinutes": 22,
+      "wordCount": 4780,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "security",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "google-cloud",
+      "title": "What’s new in AI infrastructure and orchestration in December",
+      "excerpt": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">In the final weeks of the year, the pace of Google Cloud’s AI infrastructure and orchestration news didn’t slow down one bit. Whether it was launching a million reinforcement learning sandboxes in under 28 seconds, scaling GKE clusters to 5,000 nodes on demand, or tightening…",
+      "author": "Alex Barrett",
+      "sourceUrl": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month/",
+      "canonicalUrl": "https://cloud.google.com/blog/topics/ai-infrastructure/whats-new-in-ai-infrastructure-this-month",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/Whats_new_in_AI_infrastructure.max-600x600.jpg",
+      "publishedAt": "2026-12-21T17:00:00.000Z",
+      "readingMinutes": 67,
+      "wordCount": 14728,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "google-cloud",
       "title": "Reduce your AI spend and accelerate coding agent development with Spanner Graph",
       "excerpt": "<div class=\"block-paragraph_advanced\"><p><span style=\"vertical-align: baseline;\">As AI coding agents become more central to software development, enterprise teams scaling them across large codebases face rising token costs. AI agents aren’t always spending tokens to do valuable work. Too often, agents spend tokens on inefficient, multi-turn file scanning…",
       "author": "Charlie Qian",
@@ -402011,8 +402232,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "systems"
+        "security",
+        "product-design"
       ]
     },
     {
@@ -402166,7 +402387,8 @@
       "score": 5,
       "topics": [
         "ai-ml",
-        "systems"
+        "systems",
+        "culture"
       ]
     },
     {
@@ -402188,7 +402410,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "product-design"
       ]
     },
     {
@@ -410947,6 +411169,28 @@
     },
     {
       "publicationSlug": "google-developers",
+      "title": "Using decision models with A2UI",
+      "excerpt": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
+      "author": "Greg Spencer",
+      "sourceUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui/",
+      "canonicalUrl": "https://developers.googleblog.com/using-decision-models-with-a2ui",
+      "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/01-banner_1.2e16d0ba.fill-1200x600.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "google-developers",
       "title": "Go agentic across robotics domains with Gemini Helium and Google Antigravity",
       "excerpt": "We expand Google Antigravity's robotics support across domains, from planning and control, simulation, hardware design and human-robot interaction to help developers build faster with Gemini Helium.",
       "author": "Alvin Zhou",
@@ -413062,7 +413306,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Go_Logo_-_Blue.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2026-08-11T00:00:00.000Z",
       "readingMinutes": 10,
-      "wordCount": 2240,
+      "wordCount": 2228,
       "hnPoints": 444,
       "hnComments": 542,
       "hnStoryId": "49261133",
@@ -416206,7 +416450,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Rev21Flash_16x9_RD2-V01.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-09-25T00:00:00.000Z",
       "readingMinutes": 2,
-      "wordCount": 431,
+      "wordCount": 409,
       "hnPoints": 540,
       "hnComments": 279,
       "hnStoryId": "45375845",
@@ -416562,7 +416806,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini2.5Flash-16x9-Alt_RD1-V01.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-08-26T00:00:00.000Z",
       "readingMinutes": 4,
-      "wordCount": 898,
+      "wordCount": 876,
       "hnPoints": 1093,
       "hnComments": 475,
       "hnStoryId": "45026719",
@@ -416671,8 +416915,8 @@
       "canonicalUrl": "https://developers.googleblog.com/en/introducing-gemma-3-270m",
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma3-270M_Metadata_RD2-V02.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-08-14T00:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": 565,
+      "readingMinutes": 2,
+      "wordCount": 543,
       "hnPoints": 824,
       "hnComments": 317,
       "hnStoryId": "44902148",
@@ -417994,7 +418238,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemini_2-5_pro_claybrook__dev_her.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-05-06T00:00:00.000Z",
       "readingMinutes": 3,
-      "wordCount": 646,
+      "wordCount": 624,
       "hnPoints": 708,
       "hnComments": 686,
       "hnStoryId": "43906018",
@@ -418174,8 +418418,8 @@
       "canonicalUrl": "https://developers.googleblog.com/en/gemma-3-quantized-aware-trained-state-of-the-art-ai-to-consumer-gpus",
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma3_Quantized-meta.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-18T00:00:00.000Z",
-      "readingMinutes": 4,
-      "wordCount": 777,
+      "readingMinutes": 3,
+      "wordCount": 755,
       "hnPoints": 602,
       "hnComments": 276,
       "hnStoryId": "43743337",
@@ -418219,7 +418463,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini-2-5-Flash-ai.dev.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-17T00:00:00.000Z",
       "readingMinutes": 3,
-      "wordCount": 710,
+      "wordCount": 688,
       "hnPoints": 1076,
       "hnComments": 560,
       "hnStoryId": "43720845",
@@ -418395,7 +418639,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Agent2Agent-Interoperability.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-09T00:00:00.000Z",
       "readingMinutes": 4,
-      "wordCount": 856,
+      "wordCount": 846,
       "hnPoints": 450,
       "hnComments": 280,
       "hnStoryId": "43631381",
@@ -428932,7 +429176,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/image10_LyFSgmd.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2021-03-03T00:00:00.000Z",
       "readingMinutes": 8,
-      "wordCount": 1684,
+      "wordCount": 1674,
       "hnPoints": 791,
       "hnComments": 754,
       "hnStoryId": "26332944",
@@ -470529,9 +470773,9 @@
       "hnSubmittedAt": "2026-12-19T10:59:06.000Z",
       "score": 9,
       "topics": [
+        "security",
         "backend",
-        "data",
-        "security"
+        "data"
       ]
     },
     {
@@ -470619,8 +470863,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "ai-ml"
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -470664,7 +470908,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "culture"
       ]
     },
     {
@@ -470883,8 +471127,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "ai-ml",
-        "systems"
+        "culture",
+        "ai-ml"
       ]
     },
     {
@@ -507018,8 +507262,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
-        "mobile"
+        "mobile",
+        "backend"
       ]
     },
     {
@@ -507129,7 +507373,8 @@
       "score": 0,
       "topics": [
         "data",
-        "systems"
+        "systems",
+        "backend"
       ]
     },
     {
@@ -507150,9 +507395,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "mobile",
         "systems",
-        "ai-ml",
-        "mobile"
+        "ai-ml"
       ]
     },
     {
@@ -507174,7 +507419,7 @@
       "score": 0,
       "topics": [
         "data",
-        "systems"
+        "ai-ml"
       ]
     },
     {
@@ -507195,8 +507440,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "data",
         "product-design",
-        "data"
+        "ai-ml"
       ]
     },
     {
@@ -541762,6 +542008,50 @@
     },
     {
       "publicationSlug": "hugging-face",
+      "title": "Up to 4.5x faster LFM3 on laptops and phones with DFlash2 drafters",
+      "excerpt": "",
+      "author": null,
+      "sourceUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "canonicalUrl": "https://huggingface.co/blog/LiquidAI/lfm3-dflash2",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/644249b08443bce4c9890a0f/zL80fmYMJe1WkOzclSjco.gif",
+      "publishedAt": "2026-12-21T18:12:39.000Z",
+      "readingMinutes": null,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "hugging-face",
+      "title": "From Prompt to Action: Agentic Control of Microduck in Isaac Sim and Jetson Orin Nano",
+      "excerpt": "",
+      "author": null,
+      "sourceUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "canonicalUrl": "https://huggingface.co/blog/nvidia/from-prompt-to-action-agentic-control-of-microduck",
+      "imageUrl": "https://cdn-uploads.huggingface.co/production/uploads/6847ab8c06094fa4afb6ee38/7fdlWO5mq3dQ8OxnoVmNu.png",
+      "publishedAt": "2026-12-21T17:08:49.000Z",
+      "readingMinutes": null,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "hugging-face",
       "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
       "excerpt": "",
       "author": null,
@@ -556117,8 +556407,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "systems",
-        "ai-ml"
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -556162,7 +556452,8 @@
       "score": 0,
       "topics": [
         "product-design",
-        "ai-ml"
+        "ai-ml",
+        "data"
       ]
     },
     {
@@ -556184,7 +556475,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "product-design"
       ]
     },
     {
@@ -556206,7 +556497,8 @@
       "score": 0,
       "topics": [
         "product-design",
-        "systems"
+        "systems",
+        "ai-ml"
       ]
     },
     {
@@ -556294,8 +556586,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "ai-ml"
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -561265,7 +561557,7 @@
       "sourceUrl": "https://jvns.ca/blog/2023/11/01/confusing-git-terminology",
       "canonicalUrl": "https://jvns.ca/blog/2023/11/01/confusing-git-terminology",
       "imageUrl": null,
-      "publishedAt": "2023-11-01T07:45:26.000Z",
+      "publishedAt": "2023-11-01T08:45:26.000Z",
       "readingMinutes": 10,
       "wordCount": 2126,
       "hnPoints": 602,
@@ -561331,7 +561623,7 @@
       "sourceUrl": "https://jvns.ca/blog/2023/10/06/new-talk--making-hard-things-easy",
       "canonicalUrl": "https://jvns.ca/blog/2023/10/06/new-talk--making-hard-things-easy",
       "imageUrl": null,
-      "publishedAt": "2023-10-06T06:43:54.000Z",
+      "publishedAt": "2023-10-06T08:43:54.000Z",
       "readingMinutes": 26,
       "wordCount": 5775,
       "hnPoints": 1134,
@@ -561441,7 +561733,7 @@
       "sourceUrl": "https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public",
       "canonicalUrl": "https://jvns.ca/blog/2023/08/07/tactics-for-writing-in-public",
       "imageUrl": null,
-      "publishedAt": "2023-08-07T03:48:45.000Z",
+      "publishedAt": "2023-08-07T05:48:45.000Z",
       "readingMinutes": 9,
       "wordCount": 1872,
       "hnPoints": 566,
@@ -561485,7 +561777,7 @@
       "sourceUrl": "https://jvns.ca/blog/2023/07/28/why-is-dns-still-hard-to-learn",
       "canonicalUrl": "https://jvns.ca/blog/2023/07/28/why-is-dns-still-hard-to-learn",
       "imageUrl": null,
-      "publishedAt": "2023-07-28T07:40:04.000Z",
+      "publishedAt": "2023-07-28T09:40:04.000Z",
       "readingMinutes": 4,
       "wordCount": 985,
       "hnPoints": 507,
@@ -562366,7 +562658,7 @@
       "sourceUrl": "https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools",
       "canonicalUrl": "https://jvns.ca/blog/2022/04/12/a-list-of-new-ish--command-line-tools",
       "imageUrl": null,
-      "publishedAt": "2022-04-12T13:30:07.000Z",
+      "publishedAt": "2022-04-12T15:30:07.000Z",
       "readingMinutes": 1,
       "wordCount": 127,
       "hnPoints": 760,
@@ -562476,7 +562768,7 @@
       "sourceUrl": "https://jvns.ca/blog/2022/03/08/tiny-programs",
       "canonicalUrl": "https://jvns.ca/blog/2022/03/08/tiny-programs",
       "imageUrl": null,
-      "publishedAt": "2022-03-08T07:35:56.000Z",
+      "publishedAt": "2022-03-08T08:35:56.000Z",
       "readingMinutes": 4,
       "wordCount": 917,
       "hnPoints": 873,
@@ -562718,7 +563010,7 @@
       "sourceUrl": "https://jvns.ca/blog/2021/12/15/mess-with-dns",
       "canonicalUrl": "https://jvns.ca/blog/2021/12/15/mess-with-dns",
       "imageUrl": null,
-      "publishedAt": "2021-12-15T08:41:36.000Z",
+      "publishedAt": "2021-12-15T09:41:36.000Z",
       "readingMinutes": 11,
       "wordCount": 2359,
       "hnPoints": 958,
@@ -564720,7 +565012,7 @@
       "sourceUrl": "https://jvns.ca/blog/2020/07/14/when-your-coworker-does-great-work-tell-their-manager",
       "canonicalUrl": "https://jvns.ca/blog/2020/07/14/when-your-coworker-does-great-work-tell-their-manager",
       "imageUrl": null,
-      "publishedAt": "2020-07-14T12:33:42.000Z",
+      "publishedAt": "2020-07-14T14:33:42.000Z",
       "readingMinutes": 4,
       "wordCount": 918,
       "hnPoints": 1074,
@@ -565380,7 +565672,7 @@
       "sourceUrl": "https://jvns.ca/blog/2019/10/03/sql-queries-don-t-start-with-select",
       "canonicalUrl": "https://jvns.ca/blog/2019/10/03/sql-queries-don-t-start-with-select",
       "imageUrl": null,
-      "publishedAt": "2019-10-03T08:24:53.000Z",
+      "publishedAt": "2019-10-03T10:24:53.000Z",
       "readingMinutes": 3,
       "wordCount": 724,
       "hnPoints": 905,
@@ -567008,7 +567300,7 @@
       "sourceUrl": "https://jvns.ca/blog/2018/01/13/rust-in-2018--way-easier-to-use",
       "canonicalUrl": "https://jvns.ca/blog/2018/01/13/rust-in-2018--way-easier-to-use",
       "imageUrl": null,
-      "publishedAt": "2018-01-13T18:05:08.000Z",
+      "publishedAt": "2018-01-13T19:05:08.000Z",
       "readingMinutes": 10,
       "wordCount": 2258,
       "hnPoints": 462,
@@ -577330,12 +577622,12 @@
       "publishedAt": "2017-04-15T00:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 838,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 50,
+      "hnComments": 4,
+      "hnStoryId": "14156079",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=14156079",
+      "hnSubmittedAt": "2017-04-20T12:39:03.000Z",
+      "score": 58,
       "topics": [
         "data",
         "ai-ml"
@@ -581962,6 +582254,7 @@
       "score": 0,
       "topics": [
         "data",
+        "systems",
         "backend"
       ]
     },
@@ -581983,9 +582276,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "frontend",
         "ai-ml",
-        "culture"
+        "frontend"
       ]
     },
     {
@@ -584997,7 +585289,8 @@
       "score": 0,
       "topics": [
         "culture",
-        "systems"
+        "data",
+        "product-design"
       ]
     },
     {
@@ -585019,7 +585312,7 @@
       "score": 0,
       "topics": [
         "data",
-        "systems"
+        "culture"
       ]
     },
     {
@@ -585040,8 +585333,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "systems",
-        "ai-ml"
+        "data",
+        "systems"
       ]
     },
     {
@@ -585085,7 +585378,7 @@
       "score": 0,
       "topics": [
         "culture",
-        "systems"
+        "ai-ml"
       ]
     },
     {
@@ -588248,6 +588541,28 @@
     },
     {
       "publicationSlug": "meta-engineering",
+      "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
+      "excerpt": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long…",
+      "author": null,
+      "sourceUrl": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography/",
+      "canonicalUrl": "https://engineering.fb.com/2026/12/21/security/accelerating-metas-migration-to-post-quantum-cryptography",
+      "imageUrl": "https://engineering.fb.com/wp-content/uploads/2026/12/Acclerating-Post-Quantum-Cryptography-Migration-1.png",
+      "publishedAt": "2026-12-21T17:00:08.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1311,
+      "hnPoints": 1,
+      "hnComments": 0,
+      "hnStoryId": "50995630",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50995630",
+      "hnSubmittedAt": "2026-12-21T19:31:35.000Z",
+      "score": 1,
+      "topics": [
+        "security",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "meta-engineering",
       "title": "A Framework for Anonymizing Unstructured Data",
       "excerpt": "Anonymization of unstructured data is a hard problem for the industry to solve. At Meta, we’ve developed a set of data transformation techniques that reduce identifiability rates of unstructured text so that the possibility of re-identification, whether by an external intruder or through internal attempts to reverse the process, is very low. This blog post…",
       "author": null,
@@ -588264,8 +588579,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "security",
         "data",
-        "systems"
+        "ai-ml"
       ]
     },
     {
@@ -588354,7 +588670,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems"
+        "culture"
       ]
     },
     {
@@ -588375,8 +588691,9 @@
       "hnSubmittedAt": "2026-12-08T03:29:56.000Z",
       "score": 5,
       "topics": [
+        "culture",
         "systems",
-        "culture"
+        "data"
       ]
     },
     {
@@ -588420,8 +588737,8 @@
       "score": 1,
       "topics": [
         "ai-ml",
-        "product-design",
-        "backend"
+        "systems",
+        "product-design"
       ]
     },
     {
@@ -653879,8 +654196,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
-        "ai-ml"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -653924,6 +654241,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
+        "culture",
         "product-design"
       ]
     },
@@ -653968,8 +654286,8 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "systems",
-        "backend"
+        "culture",
+        "systems"
       ]
     },
     {
@@ -665628,6 +665946,28 @@
     },
     {
       "publicationSlug": "netflix-techblog",
+      "title": "Building a Real-Time Ads Entity Graph",
+      "excerpt": "By: Gerard Taylor , George Pesmazoglou , Alejandro Quesada and Nathaniel Navarro Everything in Netflix Ads today hangs off a chain of ~100M relationships between 245 entity types and ~65M entity instances. An advertiser buys through one or more ad accounts, each account holds campaigns (the contracts that say what the advertiser has bought), and each…",
+      "author": "Netflix Technology Blog",
+      "sourceUrl": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371?source=rss----2615bd06b42e---4",
+      "canonicalUrl": "https://netflixtechblog.com/building-a-real-time-ads-entity-graph-68e747e53371",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*nYYOGO6f_et4tF7_Q3IQ4g.png",
+      "publishedAt": "2026-12-21T18:20:37.000Z",
+      "readingMinutes": 15,
+      "wordCount": 3222,
+      "hnPoints": 1,
+      "hnComments": 1,
+      "hnStoryId": "50995886",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50995886",
+      "hnSubmittedAt": "2026-12-21T19:44:14.000Z",
+      "score": 3,
+      "topics": [
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "netflix-techblog",
       "title": "Generative Recommendation at Netflix with Semantic IDs",
       "excerpt": "By Sejoon Oh, Fernando Amat Gil, Evan Smothers, Dan Iter, Mark Thornburg, Dawit Mureja Argaw, Sourabh Medapati, Thea Wang, Ria Verma, Qiuling Xu, Harshit Syal, Ehsan Gholami, Moumita Bhattacharya, and Ashish Rastogi A newly released show arrives with a synopsis, a cast, and plenty of information about its story. What it does not yet have is much viewing…",
       "author": "Netflix Technology Blog",
@@ -665688,8 +666028,8 @@
       "hnSubmittedAt": "2026-12-16T04:35:58.000Z",
       "score": 1,
       "topics": [
-        "product-design",
-        "systems"
+        "systems",
+        "data"
       ]
     },
     {
@@ -665732,8 +666072,9 @@
       "hnSubmittedAt": "2026-12-08T14:45:02.000Z",
       "score": 285,
       "topics": [
-        "systems",
-        "ai-ml"
+        "product-design",
+        "ai-ml",
+        "data"
       ]
     },
     {
@@ -665754,8 +666095,8 @@
       "hnSubmittedAt": "2026-11-30T18:56:37.000Z",
       "score": 605,
       "topics": [
-        "systems",
-        "ai-ml"
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -665864,9 +666205,9 @@
       "hnSubmittedAt": "2026-10-30T14:03:44.000Z",
       "score": 2,
       "topics": [
+        "data",
         "ai-ml",
-        "systems",
-        "data"
+        "systems"
       ]
     },
     {
@@ -674512,6 +674853,72 @@
     },
     {
       "publicationSlug": "openai-news",
+      "title": "Introducing OpenAI Voyager",
+      "excerpt": "OpenAI Voyager is a new program giving companies and researchers access to the next major leaps in AI capabilities to solve longstanding problems and achieve previously impossible results.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/voyager",
+      "canonicalUrl": "https://openai.com/index/voyager",
+      "imageUrl": "https://cdn.openai.com/mdx-assets/9d62293a-2c41-4545-882c-e572feccec50/1fc7a522-16a3-106a-7d46-4c62bd198b36.332806e3.png",
+      "publishedAt": "2026-12-21T14:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 436,
+      "hnComments": 336,
+      "hnStoryId": "50990681",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50990681",
+      "hnSubmittedAt": "2026-12-21T13:58:01.000Z",
+      "score": 1108,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "GPT-Ada helps physicists make progress on decades-old problems",
+      "excerpt": "In two preprints, physicists describe how GPT-Ada helped them model an accelerating universe and move closer to simulating the Standard Model in real time.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/gpt-ada-physics",
+      "canonicalUrl": "https://openai.com/index/gpt-ada-physics",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/40wYLXg7dbuWhmEG2LOvmS/b550ff57f9add47eb109352129400191/gpt-ada-physics-surface-social.jpg?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-21T06:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 263,
+      "hnComments": 100,
+      "hnStoryId": "50990663",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50990663",
+      "hnSubmittedAt": "2026-12-21T13:56:21.000Z",
+      "score": 463,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "The next generation of game development",
+      "excerpt": "OpenAI used GPT-Ada to build two games in two weeks. We adapted CRITTERZ with the filmmakers and built Bite Size Town from scratch.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/next-generation-game-development",
+      "canonicalUrl": "https://openai.com/index/next-generation-game-development",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5gUYmbRL63L1rg0yTMaaS3/8e0c41df6661f49aa6bf3475dbbc2595/f39aa83f7f4f43e29e9637ef10bdc9fe.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-21T05:44:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 44,
+      "hnComments": 64,
+      "hnStoryId": "50990964",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50990964",
+      "hnSubmittedAt": "2026-12-21T14:21:10.000Z",
+      "score": 172,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
       "title": "Verify OpenAI-generated content",
       "excerpt": "Verify if an image, audio file, or PDF was generated or processed by OpenAI tools. Upload a file to look for provenance signals like C2PA metadata or SynthID watermarks.",
       "author": null,
@@ -683104,7 +683511,7 @@
       "hnSubmittedAt": "2026-12-16T13:05:07.000Z",
       "score": 232,
       "topics": [
-        "security",
+        "product-design",
         "ai-ml"
       ]
     },
@@ -685129,28 +685536,6 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=50914507",
       "hnSubmittedAt": "2026-12-16T03:35:37.000Z",
       "score": 4,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "Meet Skydive",
-      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/meet-skydive",
-      "canonicalUrl": "https://openai.com/index/meet-skydive",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-12-14T18:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 1702,
-      "hnComments": 1479,
-      "hnStoryId": "50895017",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50895017",
-      "hnSubmittedAt": "2026-12-14T19:02:44.000Z",
-      "score": 4660,
       "topics": [
         "ai-ml",
         "systems"
@@ -688688,7 +689073,7 @@
       "sourceUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
       "canonicalUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3430T8Aum4BAOFwLEnHQmC/bbc034e46bc5766dc6569183e87fa6df/ai-progress-in-mathematics-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-09-08T08:00:00.000Z",
+      "publishedAt": "2026-09-08T10:00:00.000Z",
       "readingMinutes": 2,
       "wordCount": 455,
       "hnPoints": 1363,
@@ -688763,6 +689148,28 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Meet Skydive",
+      "excerpt": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/meet-skydive",
+      "canonicalUrl": "https://openai.com/index/meet-skydive",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-09-03T11:00:00.000Z",
+      "readingMinutes": 7,
+      "wordCount": 1467,
+      "hnPoints": 1705,
+      "hnComments": 1479,
+      "hnStoryId": "50895017",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50895017",
+      "hnSubmittedAt": "2026-12-14T19:02:44.000Z",
+      "score": 4663,
       "topics": [
         "ai-ml",
         "systems"
@@ -697506,7 +697913,7 @@
       "sourceUrl": "https://openai.com/index/introducing-chatgpt-search",
       "canonicalUrl": "https://openai.com/index/introducing-chatgpt-search",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2iCzNYj459xhv0bpDuWCNh/e66a17dccacc2de8122ca848f46669a8/Social_Preview_Asset_Search.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2024-07-24T22:00:00.000Z",
+      "publishedAt": "2024-07-25T00:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 829,
       "hnPoints": 1485,
@@ -705024,7 +705431,8 @@
       "score": 0,
       "topics": [
         "data",
-        "ai-ml"
+        "ai-ml",
+        "culture"
       ]
     },
     {
@@ -705045,8 +705453,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "product-design",
         "data",
-        "culture"
+        "ai-ml"
       ]
     },
     {
@@ -705068,7 +705477,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "data"
+        "culture"
       ]
     },
     {
@@ -705112,9 +705521,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "ai-ml",
         "security",
-        "data",
-        "ai-ml"
+        "data"
       ]
     },
     {
@@ -705180,9 +705589,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
         "ai-ml",
-        "systems"
+        "systems",
+        "product-design"
       ]
     },
     {
@@ -705204,7 +705613,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "data"
+        "systems"
       ]
     },
     {
@@ -705225,8 +705634,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "ai-ml",
         "culture",
-        "ai-ml"
+        "data"
       ]
     },
     {
@@ -706922,8 +707332,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "culture"
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -707032,8 +707442,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "culture"
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -707164,7 +707574,7 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "ai-ml",
+        "culture",
         "product-design"
       ]
     },
@@ -729628,6 +730038,28 @@
       "topics": [
         "product-design",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "pytorch-blog",
+      "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
+      "excerpt": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and...",
+      "author": "Joshua Zhu, Zhuo Wang, Sanhong Li (Programming Language and Compiler team, Alibaba Cloud)",
+      "sourceUrl": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks/",
+      "canonicalUrl": "https://pytorch.org/blog/customizing-pytorch-linux-wheels-for-managed-software-stacks",
+      "imageUrl": "https://pytorch.org/wp-content/uploads/2026/12/flow.png",
+      "publishedAt": "2026-12-21T14:03:10.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1286,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml"
       ]
     },
     {
@@ -756525,8 +756957,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "ai-ml",
-        "backend"
+        "data",
+        "ai-ml"
       ]
     },
     {
@@ -756636,7 +757068,7 @@
       "score": 0,
       "topics": [
         "backend",
-        "ai-ml"
+        "frontend"
       ]
     },
     {
@@ -756679,8 +757111,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "backend",
-        "ai-ml"
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -756811,7 +757243,7 @@
       "hnSubmittedAt": "2026-12-19T14:34:25.000Z",
       "score": 8,
       "topics": [
-        "ai-ml",
+        "frontend",
         "backend"
       ]
     },
@@ -758043,8 +758475,9 @@
       "hnSubmittedAt": "2026-12-10T20:29:10.000Z",
       "score": 3,
       "topics": [
+        "culture",
         "ai-ml",
-        "backend"
+        "systems"
       ]
     },
     {
@@ -758176,7 +758609,6 @@
       "score": 1,
       "topics": [
         "data",
-        "backend",
         "security"
       ]
     },
@@ -758199,7 +758631,7 @@
       "score": 2,
       "topics": [
         "ai-ml",
-        "backend"
+        "security"
       ]
     },
     {
@@ -758243,6 +758675,7 @@
       "score": 0,
       "topics": [
         "mobile",
+        "product-design",
         "backend"
       ]
     },
@@ -761401,7 +761834,7 @@
       "score": 0,
       "topics": [
         "mobile",
-        "backend"
+        "data"
       ]
     },
     {
@@ -761422,9 +761855,9 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
+        "product-design",
         "ai-ml",
-        "culture",
-        "product-design"
+        "culture"
       ]
     },
     {
@@ -761446,8 +761879,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "product-design",
-        "culture"
+        "product-design"
       ]
     },
     {
@@ -761469,7 +761901,7 @@
       "score": 0,
       "topics": [
         "backend",
-        "ai-ml"
+        "product-design"
       ]
     },
     {
@@ -766934,7 +767366,7 @@
       "author": "David Singleton",
       "sourceUrl": "https://stripe.com/blog/remote-hub",
       "canonicalUrl": "https://stripe.com/blog/remote-hub",
-      "imageUrl": "https://stripe.com/en-es/blog/remote-hub?q=80",
+      "imageUrl": "https://stripe.com/blog/remote-hub?q=80",
       "publishedAt": "2019-05-02T16:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 957,
@@ -767770,7 +768202,7 @@
       "author": "Ella Grimshaw",
       "sourceUrl": "https://stripe.com/blog/teaching-employees-to-code",
       "canonicalUrl": "https://stripe.com/blog/teaching-employees-to-code",
-      "imageUrl": "https://stripe.com/en-es/blog/teaching-employees-to-code?q=80",
+      "imageUrl": "https://stripe.com/blog/teaching-employees-to-code?q=80",
       "publishedAt": "2017-05-03T08:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 832,
@@ -768257,7 +768689,7 @@
       "author": "Avi Bryant",
       "sourceUrl": "https://stripe.com/blog/bring-your-own-team",
       "canonicalUrl": "https://stripe.com/blog/bring-your-own-team",
-      "imageUrl": "https://stripe.com/en-es/blog/bring-your-own-team?q=80",
+      "imageUrl": "https://stripe.com/blog/bring-your-own-team?q=80",
       "publishedAt": "2016-04-25T08:00:00.000Z",
       "readingMinutes": 3,
       "wordCount": 593,
@@ -768565,7 +768997,7 @@
       "author": "Greg Brockman",
       "sourceUrl": "https://stripe.com/blog/bitcoin-the-stripe-perspective",
       "canonicalUrl": "https://stripe.com/blog/bitcoin-the-stripe-perspective",
-      "imageUrl": "https://stripe.com/en-es/blog/bitcoin-the-stripe-perspective?q=80",
+      "imageUrl": "https://stripe.com/blog/bitcoin-the-stripe-perspective?q=80",
       "publishedAt": "2014-07-21T08:00:00.000Z",
       "readingMinutes": 7,
       "wordCount": 1572,
@@ -768609,7 +769041,7 @@
       "author": "Greg Brockman",
       "sourceUrl": "https://stripe.com/blog/stripe-open-source-retreat",
       "canonicalUrl": "https://stripe.com/blog/stripe-open-source-retreat",
-      "imageUrl": "https://stripe.com/en-es/blog/stripe-open-source-retreat?q=80",
+      "imageUrl": "https://stripe.com/blog/stripe-open-source-retreat?q=80",
       "publishedAt": "2014-04-24T08:00:00.000Z",
       "readingMinutes": 1,
       "wordCount": 318,
@@ -771056,7 +771488,7 @@
       "sourceUrl": "https://supabase.com/blog/orioledb-patent-free",
       "canonicalUrl": "https://supabase.com/blog/orioledb-patent-free",
       "imageUrl": "https://supabase.com/images/blog/2025-09-orioledb-patent/og.png",
-      "publishedAt": "2025-09-09T06:00:00.000Z",
+      "publishedAt": "2025-09-09T08:00:00.000Z",
       "readingMinutes": 1,
       "wordCount": 323,
       "hnPoints": 413,
@@ -807778,6 +808210,28 @@
     },
     {
       "publicationSlug": "together-ai",
+      "title": "How we manage the lifecycle of ZDR prompts",
+      "excerpt": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
+      "author": null,
+      "sourceUrl": "https://www.together.ai/blog/zero-data-retention",
+      "canonicalUrl": "https://together.ai/blog/zero-data-retention",
+      "imageUrl": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b297e39e18d025a377fb92c_OG-image_20261221-zero-data-retention-v3.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "together-ai",
       "title": "Multi-cluster is where you start, not where you end up",
       "excerpt": "Why a fine-tuning service is multi-cluster from day one, and how we run ours: a portable dataplane, a cluster per workload, and GPUs that scale with the job queue.",
       "author": null,
@@ -813746,14 +814200,14 @@
     {
       "publicationSlug": "transformer-circuits",
       "title": "How many neurons does a model use to store someone’s birthday?",
-      "excerpt": "Some facts have an interpretable neuron, but many can't be understood by looking at one neuron at a time.",
-      "author": "Adam Pearce and Joshua Batson. Published December 18th, 2026.",
-      "sourceUrl": "https://transformer-circuits.pub/2026/birthyears",
+      "excerpt": "Some facts have an interpretable neuron, but many can’t be understood by looking at one neuron at a time.",
+      "author": null,
+      "sourceUrl": "https://transformer-circuits.pub/2026/birthyears/index.html",
       "canonicalUrl": "https://transformer-circuits.pub/2026/birthyears",
       "imageUrl": "https://transformer-circuits.pub/2026/birthyears/share.png",
-      "publishedAt": "2026-12-18T21:18:29.000Z",
-      "readingMinutes": 7,
-      "wordCount": 1530,
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 3,
       "hnComments": 0,
       "hnStoryId": "50957435",
@@ -813878,14 +814332,14 @@
     {
       "publicationSlug": "transformer-circuits",
       "title": "Verbalizable Representations Form a Global Workspace in Language Models",
-      "excerpt": "If the mind is an ocean, we spend our lives floating at the surface. Beneath us, an enormous amount of processing takes place without our knowledge: our visual systems parsing the contours of a face, our motor circuits maintaining our posture. At any given moment, only a small fraction of this neural activity is accessible to us. Yet it is this privileged…",
-      "author": "Authors Wes Gurnee * ,",
-      "sourceUrl": "https://transformer-circuits.pub/2026/workspace",
+      "excerpt": "We find that Claude maintains a small, privileged set of representations it can report on, control, and reason with, atop a much larger volume of automatic processing.",
+      "author": null,
+      "sourceUrl": "https://transformer-circuits.pub/2026/workspace/index.html",
       "canonicalUrl": "https://transformer-circuits.pub/2026/workspace",
       "imageUrl": null,
-      "publishedAt": "2026-07-07T17:13:25.000Z",
-      "readingMinutes": 184,
-      "wordCount": 40550,
+      "publishedAt": "2026-07-06T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 1,
       "hnComments": 0,
       "hnStoryId": "48820688",
@@ -813944,14 +814398,14 @@
     {
       "publicationSlug": "transformer-circuits",
       "title": "Natural Language Autoencoders Produce Unsupervised Explanations of LLM Activations",
-      "excerpt": "We introduce Natural Language Autoencoders (NLAs), an unsupervised method for generating natural language explanations of LLM activations. An NLA consists of two LLM modules: an activation verbalizer (AV) that maps an activation to a text description and an activation reconstructor (AR) that maps the description back to an activation. We jointly train the…",
+      "excerpt": "We train Claude to translate its internal state into natural language.",
       "author": null,
-      "sourceUrl": "https://transformer-circuits.pub/2026/nla",
+      "sourceUrl": "https://transformer-circuits.pub/2026/nla/index.html",
       "canonicalUrl": "https://transformer-circuits.pub/2026/nla",
       "imageUrl": null,
-      "publishedAt": "2026-05-11T22:57:14.000Z",
-      "readingMinutes": 58,
-      "wordCount": 12683,
+      "publishedAt": "2026-05-07T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 4,
       "hnComments": 0,
       "hnStoryId": "48101858",
@@ -813960,7 +814414,7 @@
       "score": 4,
       "topics": [
         "ai-ml",
-        "mobile"
+        "research"
       ]
     },
     {
@@ -813988,14 +814442,14 @@
     {
       "publicationSlug": "transformer-circuits",
       "title": "Emotion Concepts and their Function in a Large Language Model",
-      "excerpt": "Large language models (LLMs) sometimes appear to exhibit emotional reactions. We investigate why this is the case in Claude Sonnet 4.5 and explore implications for alignment-relevant behavior. We find internal representations of emotion concepts, which encode the broad concept of a particular emotion and generalize across contexts and behaviors it might be…",
-      "author": "Authors Nicholas Sofroniew * ,",
-      "sourceUrl": "https://transformer-circuits.pub/2026/emotions",
+      "excerpt": "We find representations of emotion concepts in Claude Sonnet 4.5 and show that they causally influence its outputs.",
+      "author": null,
+      "sourceUrl": "https://transformer-circuits.pub/2026/emotions/index.html",
       "canonicalUrl": "https://transformer-circuits.pub/2026/emotions",
       "imageUrl": null,
-      "publishedAt": "2026-04-02T22:58:37.000Z",
-      "readingMinutes": 9,
-      "wordCount": 1904,
+      "publishedAt": "2026-04-02T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 3,
       "hnComments": 0,
       "hnStoryId": "47621280",
@@ -814014,7 +814468,7 @@
       "author": null,
       "sourceUrl": "https://alignment.anthropic.com/2025/activation-oracles/",
       "canonicalUrl": "https://alignment.anthropic.com/2025/activation-oracles",
-      "imageUrl": null,
+      "imageUrl": "https://alignment.anthropic.com/2025/activation-oracles/card.png",
       "publishedAt": "2025-12-19T00:00:00.000Z",
       "readingMinutes": 3,
       "wordCount": null,
@@ -814054,14 +814508,14 @@
     {
       "publicationSlug": "transformer-circuits",
       "title": "Emergent Introspective Awareness in Large Language Models",
-      "excerpt": "We investigate whether large language models are aware of their own internal states. It is difficult to answer this question through conversation alone, as genuine introspection cannot be distinguished from confabulations. Here, we address this challenge by injecting representations of known concepts into a model’s activations, and measuring the influence…",
-      "author": "Author Jack Lindsey",
-      "sourceUrl": "https://transformer-circuits.pub/2025/introspection",
+      "excerpt": "We find evidence that language models can introspect on their internal states.",
+      "author": null,
+      "sourceUrl": "https://transformer-circuits.pub/2025/introspection/index.html",
       "canonicalUrl": "https://transformer-circuits.pub/2025/introspection",
       "imageUrl": null,
-      "publishedAt": "2025-10-31T04:31:44.000Z",
-      "readingMinutes": 64,
-      "wordCount": 14086,
+      "publishedAt": "2025-10-29T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 1,
       "hnComments": 0,
       "hnStoryId": "45768455",
@@ -832111,6 +832565,95 @@
       "topics": [
         "backend",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
+      "excerpt": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an…",
+      "author": "Vojtech Miksu",
+      "sourceUrl": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "canonicalUrl": "https://vercel.com/changelog/vercel-ci-tasks-can-now-access-aws-google-cloud-and-azure-with-oidc",
+      "imageUrl": "https://vercel.com/api/dynamic-og?title=Vercel%20CI%20tasks%20can%20now%20access%20AWS%2C%20Google%20Cloud%2C%20and%20Azure%20with%20OIDC&format=changelog",
+      "publishedAt": "2026-12-21T13:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 139,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "BotID checks now include reason categories",
+      "excerpt": "Vercel BotID now returns reason categories to help you investigate suspected bot traffic and troubleshoot unexpected blocks. Categories include ChallengeFailed , AutomationDetected , and VerifiedBot . Reason categories are available on Priority projects . You can access reason categories in: SDK: Read classificationCategory from the checkBotId() response.…",
+      "author": "Kit Foster",
+      "sourceUrl": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "canonicalUrl": "https://vercel.com/changelog/botid-checks-now-include-reason-categories",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/182sXYlSRf0W8bXrvlKVSW/58e2600041c1717473979cebb0cd9f86/bot_id_checks_og.png",
+      "publishedAt": "2026-12-21T07:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 127,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
+      "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with batch processing support ( -batch ) included at launch. Claude Opus 5.6: Improves on Opus 5.5 on complex engineering, document-heavy research, and multi-step analysis. It reads sources more deeply, verifies its…",
+      "author": "Rohan Taneja",
+      "sourceUrl": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "canonicalUrl": "https://vercel.com/changelog/claude-opus-5-6-and-claude-sonnet-5-6-now-available-on-ai-gateway",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1nxbUaUVfuEnDEKT9lRXrY/a709d6455cfbd73f7ef021e13322f8b4/Vercel_x_Anthropic.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 424,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Vercel Schedules SDK is now available in Python",
+      "excerpt": "Vercel Schedules SDK is now available in Python in public beta, allowing you to define static and dynamic schedules. How you define a schedule determines what it can target: Static schedules deploy with your code and can run Python functions directly. Dynamic schedules are created at runtime and always target a Vercel Queues topic. Static schedules Use the…",
+      "author": "Ricardo Gonzalez",
+      "sourceUrl": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "canonicalUrl": "https://vercel.com/changelog/vercel-schedules-sdk-is-now-available-in-python",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6vnjboaW96Y5HmLYJzWrSd/ff950adb22494cd17b882cdcb34f9e5b/schedules-python-sdk-og.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 163,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend"
       ]
     },
     {
