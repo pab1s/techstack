@@ -476,6 +476,20 @@ export function normalizeCanonicalUrl(raw: string | null | undefined, base?: str
   if (pathname.length > 1) pathname = pathname.replace(/\/+$/g, "");
   if (!pathname) pathname = "/";
 
+  // Uber blog migrations: eng.uber.com/<slug> and blog.uber.com/<slug>
+  // (including dated paths like /2012/09/20/<slug>) now live under
+  // uber.com/us/en/blog/<slug>; the old hosts return 404.
+  if (host === "eng.uber.com" || host === "blog.uber.com") {
+    const segments = pathname.split("/").filter(Boolean);
+    const slug = segments[segments.length - 1];
+    if (slug) {
+      host = "uber.com";
+      pathname = `/us/en/blog/${slug}`;
+    }
+  } else if (host === "uber.com" && pathname.startsWith("/blog/")) {
+    pathname = `/us/en/blog/${pathname.slice("/blog/".length)}`;
+  }
+
   let search = "";
   if (isMediumHost(host)) {
     search = "";

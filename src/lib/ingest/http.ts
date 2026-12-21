@@ -100,6 +100,21 @@ export type FetchTextResult = {
 const RETRYABLE_STATUS = new Set([403, 408, 425, 429, 500, 502, 503, 504, 522, 524]);
 const CURL_MARKER = "__TECHSTACK_CURL_META__";
 
+/** Delay before a retry: honor Retry-After when present, else exponential backoff. */
+function retryDelayMs(attempt: number, retryAfter?: string | null): number {
+  if (retryAfter) {
+    const seconds = Number(retryAfter);
+    if (Number.isFinite(seconds)) {
+      return Math.min(Math.max(seconds * 1000, 250), 30_000);
+    }
+    const when = Date.parse(retryAfter);
+    if (!Number.isNaN(when)) {
+      return Math.min(Math.max(when - Date.now(), 250), 30_000);
+    }
+  }
+  return Math.min(700 * 2 ** attempt, 8_000);
+}
+
 /**
  * Some publishers sit behind Cloudflare bot rules that reject Node's TLS
  * fingerprint but allow a normal curl request with the same browser headers.
@@ -159,7 +174,7 @@ export async function fetchText(url: string, options: FetchTextOptions = {}): Pr
             lastError = curlError;
             const curlStatus = (curlError as Error & { status?: number }).status;
             if (attempt < retries && (curlStatus === undefined || RETRYABLE_STATUS.has(curlStatus))) {
-              await sleep(500 * (attempt + 1));
+              await sleep(retryDelayMs(attempt));
               continue;
             }
             throw curlError;
@@ -169,7 +184,7 @@ export async function fetchText(url: string, options: FetchTextOptions = {}): Pr
         error.status = response.status;
         if (attempt < retries && RETRYABLE_STATUS.has(response.status)) {
           lastError = error;
-          await sleep(500 * (attempt + 1));
+          await sleep(retryDelayMs(attempt, response.headers.get("retry-after")));
           continue;
         }
         throw error;
@@ -184,7 +199,7 @@ export async function fetchText(url: string, options: FetchTextOptions = {}): Pr
       lastError = error;
       const status = (error as Error & { status?: number }).status;
       if (attempt < retries && (status === undefined || RETRYABLE_STATUS.has(status))) {
-        await sleep(500 * (attempt + 1));
+        await sleep(retryDelayMs(attempt));
         continue;
       }
       throw error;

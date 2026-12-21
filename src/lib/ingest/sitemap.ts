@@ -1,6 +1,5 @@
-import { gunzipSync } from "node:zlib";
 import type { PublicationSeed } from "../catalog";
-import { browserHeaders, type Limiter } from "./http";
+import { fetchText, type Limiter } from "./http";
 import { matchesRule, ruleForPublication } from "./hn";
 import { decodeEntities, normalizeCanonicalUrl } from "./text";
 
@@ -64,21 +63,19 @@ function parseSitemap(xml: string): ParsedSitemap {
 }
 
 async function fetchXmlText(url: string): Promise<string> {
-  const response = await fetch(url, {
-    headers: browserHeaders({ Accept: "application/xml, text/xml, */*" }),
-    redirect: "follow",
-    signal: AbortSignal.timeout(20_000),
+  // fetchText adds retries, Retry-After handling, and the curl fallback for
+  // edges that 403 Node's TLS fingerprint (e.g. DoorDash's sitemap).
+  // Responses are decompressed by fetch/curl, including .xml.gz sitemaps.
+  const result = await fetchText(url, {
+    timeoutMs: 20_000,
+    retries: 2,
+    accept: "application/xml, text/xml, */*",
   });
-  if (!response.ok) throw new Error(`HTTP ${response.status} for ${url}`);
-  const buffer = Buffer.from(await response.arrayBuffer());
-  if (buffer.length > MAX_SITEMAP_BYTES) {
-    throw new Error(`sitemap too large (${buffer.length} bytes): ${url}`);
+  const bytes = Buffer.byteLength(result.text, "utf8");
+  if (bytes > MAX_SITEMAP_BYTES) {
+    throw new Error(`sitemap too large (${bytes} bytes): ${url}`);
   }
-  // Some publishers serve .xml.gz sitemaps.
-  if (buffer.length >= 2 && buffer[0] === 0x1f && buffer[1] === 0x8b) {
-    return gunzipSync(buffer).toString("utf8");
-  }
-  return buffer.toString("utf8");
+  return result.text;
 }
 
 /**
@@ -127,6 +124,15 @@ async function discoverSeedSitemaps(pub: PublicationSeed, limiter: Limiter, warn
   }
 
   for (const path of CONVENTIONAL_PATHS) seeds.push(`${origin}${path}`);
+
+  // Sub-blog homepages (devblogs.microsoft.com/engineering-at-microsoft,
+  // stripe.com/blog) often serve their sitemap under the homepage path
+  // rather than in the root index that prioritization may never reach.
+  const homePath = new URL(pub.homepageUrl).pathname.replace(/\/+$/, "");
+  if (homePath && homePath !== "/") {
+    seeds.push(`${origin}${homePath}/sitemap.xml`);
+    seeds.push(`${origin}${homePath}/sitemap_index.xml`);
+  }
   return prioritize(pub, Array.from(new Set(seeds)));
 }
 

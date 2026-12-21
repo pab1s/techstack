@@ -343,7 +343,12 @@ export const HISTORICAL_RULES: Record<string, HistoricalRule> = {
   },
   "linear-blog": {
     queries: ["linear.app"],
-    allow: [{ host: "linear.app", prefix: "/blog/" }],
+    // Posts moved from /blog/ to /now/; /now also hosts a few index pages
+    // that the article validators reject.
+    allow: [
+      { host: "linear.app", prefix: "/blog/" },
+      { host: "linear.app", prefix: "/now/" },
+    ],
   },
   "fly-blog": {
     queries: ["fly.io"],
@@ -516,8 +521,11 @@ export function isRedirectToDifferentPage(candidateCanonical: string, finalUrl: 
   const finalPath = finalParsed.pathname.toLowerCase();
   if (SECTION_ROOTS.has(finalParsed.pathname)) return true;
   if (/^\/(blog|news|engineering|research|index|articles?|posts?|category|tag|topics?)\/?$/i.test(finalPath)) return true;
-  const slug = lastPathSegment(candidateUrl.pathname);
-  if (slug.length >= 3 && !finalPath.includes(slug)) return true;
+  // Medium-style URLs carry a trailing -<hash> that the canonical slug
+  // drops on redirect (slack.engineering/<slug>-<hash> -> /<slug>/).
+  const slug = lastPathSegment(candidateUrl.pathname).replace(/-[a-f0-9]{8,}$/, "");
+  const finalSlug = lastPathSegment(finalParsed.pathname);
+  if (slug.length >= 3 && !finalPath.includes(slug) && !slug.startsWith(finalSlug)) return true;
   return false;
 }
 

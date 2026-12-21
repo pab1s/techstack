@@ -10,8 +10,9 @@ import {
   isRedirectToDifferentPage,
   ruleForPublication,
 } from "../src/lib/ingest/hn";
+import { enumerateAwsListing, enumerateUberListing } from "../src/lib/ingest/adapters";
 import { Limiter, fetchText, mapLimit } from "../src/lib/ingest/http";
-import { extractPageData } from "../src/lib/ingest/page";
+import { extractMetaRefreshUrl, extractPageData } from "../src/lib/ingest/page";
 import { enumerateSitemapCandidates, type SitemapCandidate } from "../src/lib/ingest/sitemap";
 import { assignTopics } from "../src/lib/ingest/topics";
 import { buildPostSlug, extractDateFromUrl, normalizeCanonicalUrl, sha1Hex, slugifyTitle } from "../src/lib/ingest/text";
@@ -103,6 +104,9 @@ async function main(): Promise<void> {
   for (const post of snapshot.posts) known.add(post.canonicalUrl);
 
   const pageLimiter = new Limiter(8, 30);
+  // Uber's edge and Medium both 429 sustained article bursts; pace their
+  // fetches sequentially at ~3.5s spacing.
+  const slowLimiter = new Limiter(1, 3500);
   const algoliaLimiter = new Limiter(5, 50);
 
   const pubs = PUBLICATION_SEEDS.filter((pub) => !args.pub || pub.slug === args.pub);
@@ -203,22 +207,63 @@ async function main(): Promise<void> {
   let grandNew = 0;
 
   for (const pub of pubs) {
-    const enumeration = await enumerateSitemapCandidates(pub, pageLimiter);
+    // Uber's sitemap index is thousands of SEO geo sitemaps with no usable
+    // blog subset; enumerating it only burns the fetch budget (and the
+    // publisher rate limit) before the listing enumeration below.
+    const enumeration =
+      pub.adapter === "uber"
+        ? { candidates: [] as SitemapCandidate[], filesFetched: 0, warnings: [] as string[] }
+        : await enumerateSitemapCandidates(pub, pageLimiter);
     for (const warning of enumeration.warnings) console.warn(`[backfill-archive] ${warning}`);
 
     // Publications without a usable sitemap (Uber, Slack, LinkedIn, …)
     // fall back to exhaustively enumerating HN submissions for their
     // domains. Coverage is then limited to posts discussed on HN.
+    // Uber is the exception: its paginated engineering listing enumerates
+    // the full archive precisely, so prefer it over the HN fallback.
     let source = "sitemap";
-    if (enumeration.candidates.length === 0) {
+    if (enumeration.candidates.length === 0 && pub.adapter === "uber") {
+      const listing = await enumerateUberListing(pageLimiter);
+      if (listing.length > 0) {
+        source = "uber-listing";
+        enumeration.candidates = listing;
+        console.log(
+          `[backfill-archive] ${pub.slug}: enumerating ${listing.length} posts from the engineering listing`,
+        );
+      }
+    }
+    if (enumeration.candidates.length === 0 && pub.slug === "aws-architecture") {
+      const listing = await enumerateAwsListing(pageLimiter);
+      if (listing.length > 0) {
+        source = "aws-listing";
+        enumeration.candidates = listing;
+        console.log(
+          `[backfill-archive] ${pub.slug}: enumerating ${listing.length} posts from the paginated listing`,
+        );
+      }
+    }
+    // Merge exhaustive HN enumeration with the sitemap/listing candidates:
+    // sitemaps miss older archives after platform migrations (e.g. Airbnb's
+    // pre-2023 Medium posts), while HN only covers discussed posts. Dedupe
+    // by canonical URL, preferring the sitemap/listing entry (real lastmod).
+    // Skipped for Uber, whose listing is the complete engineering archive
+    // and whose HN rule also matches non-engineering blog posts.
+    if (pub.adapter !== "uber") {
+      const hadSitemapCandidates = enumeration.candidates.length > 0;
       const hnCandidates = await enumerateHnCandidates(pub, algoliaLimiter);
       if (hnCandidates.length > 0) {
-        source = "hn";
-        enumeration.candidates = hnCandidates.map((c) => ({
-          canonicalUrl: c.canonicalUrl,
-          lastmod: c.lastmod,
-        }));
-        console.log(`[backfill-archive] ${pub.slug}: no sitemap candidates, enumerating ${hnCandidates.length} HN posts instead`);
+        const byCanonical = new Map(enumeration.candidates.map((c) => [c.canonicalUrl, c]));
+        let merged = 0;
+        for (const c of hnCandidates) {
+          if (byCanonical.has(c.canonicalUrl)) continue;
+          byCanonical.set(c.canonicalUrl, { canonicalUrl: c.canonicalUrl, lastmod: c.lastmod });
+          merged += 1;
+        }
+        enumeration.candidates = Array.from(byCanonical.values());
+        source = hadSitemapCandidates ? "sitemap+hn" : "hn";
+        console.log(
+          `[backfill-archive] ${pub.slug}: ${hadSitemapCandidates ? "merged" : "enumerating"} ${merged} HN posts (${source})`,
+        );
       }
     }
 
@@ -243,15 +288,36 @@ async function main(): Promise<void> {
     const stats = { added: 0, noDate: 0, noExcerpt: 0, nonArticle: 0, failedFetch: 0 };
     const collected: CandidatePost[] = [];
 
-    const results = await mapLimit(targets, 8, async (candidate: SitemapCandidate) => {
+    // Uber's edge rate-limits sustained bursts (HTTP 429 after a handful of
+    // requests, even at concurrency 2); fetch sequentially there at a wider
+    // spacing, which is the pace the listing enumeration itself passed at.
+    // Medium-backed and Stripe targets also throttle at full concurrency.
+    const concurrency =
+      pub.adapter === "uber" || pub.slug === "netflix-techblog"
+        ? 1
+        : pub.slug === "stripe-engineering"
+          ? 3
+          : 8;
+    const fetchLimiter =
+      pub.adapter === "uber" || pub.slug === "netflix-techblog" ? slowLimiter : pageLimiter;
+    const results = await mapLimit(targets, concurrency, async (candidate: SitemapCandidate) => {
       try {
-        const res = await pageLimiter.run(() =>
-          fetchText(candidate.canonicalUrl, { timeoutMs: 20_000, retries: 1 }),
+        let res = await fetchLimiter.run(() =>
+          fetchText(candidate.canonicalUrl, { timeoutMs: 20_000, retries: 3 }),
         );
+        let page = extractPageData(res.text, res.finalUrl || candidate.canonicalUrl);
+        // Follow meta-refresh stubs (e.g. githubengineering.com) to the article.
+        for (let hop = 0; hop < 2; hop += 1) {
+          const target = extractMetaRefreshUrl(res.text, res.finalUrl || candidate.canonicalUrl);
+          if (!target || target === (res.finalUrl || candidate.canonicalUrl)) break;
+          res = await fetchLimiter.run(() =>
+            fetchText(target, { timeoutMs: 20_000, retries: 3 }),
+          );
+          page = extractPageData(res.text, res.finalUrl || target);
+        }
         if (isRedirectToDifferentPage(candidate.canonicalUrl, res.finalUrl || candidate.canonicalUrl, rule)) {
           return { post: null, skip: "nonArticle" as const };
         }
-        const page = extractPageData(res.text, res.finalUrl || candidate.canonicalUrl);
         if (!page.title || page.title.length < 4 || GENERIC_PAGE_TITLE_RE.test(page.title)) {
           return { post: null, skip: "nonArticle" as const };
         }

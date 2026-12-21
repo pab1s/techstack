@@ -1,7 +1,7 @@
 import { buildCandidatePost } from "./assemble";
 import { parseFeed } from "./feed";
 import { fetchText, mapLimit, type Limiter } from "./http";
-import { extractPageData } from "./page";
+import { extractMetaRefreshUrl, extractPageData } from "./page";
 import {
   cleanExcerptText,
   cleanTitle,
@@ -10,6 +10,7 @@ import {
   firstMeaningfulParagraph,
   isLikelyImageUrl,
   looksLikeCssText,
+  normalizeCanonicalUrl,
   parseAttrs,
   parseDateToIso,
   parseHumanDate,
@@ -69,8 +70,16 @@ async function fetchArticlePage(
   label: string,
 ): Promise<ReturnType<typeof extractPageData> | null> {
   try {
-    const result = await limiter.run(() => fetchText(url, { timeoutMs: 22_000, retries: 1 }));
-    return extractPageData(result.text, result.finalUrl || url);
+    let result = await limiter.run(() => fetchText(url, { timeoutMs: 22_000, retries: 1 }));
+    let page = extractPageData(result.text, result.finalUrl || url);
+    // Follow meta-refresh stubs (e.g. githubengineering.com) to the article.
+    for (let hop = 0; hop < 2; hop += 1) {
+      const target = extractMetaRefreshUrl(result.text, result.finalUrl || url);
+      if (!target || target === (result.finalUrl || url)) break;
+      result = await limiter.run(() => fetchText(target, { timeoutMs: 22_000, retries: 1 }));
+      page = extractPageData(result.text, result.finalUrl || target);
+    }
+    return page;
   } catch (error) {
     warnings.push(`${label}: could not fetch article page ${url}: ${(error as Error).message}`);
     return null;
@@ -132,7 +141,7 @@ function collectUberRelatedPages(value: unknown, out: Record<string, unknown>[])
   }
 }
 
-function parseUberList(html: string): UberListEntry[] {
+export function parseUberList(html: string, limit = 18): UberListEntry[] {
   const entries = new Map<string, UberListEntry>();
 
   // 1. Embedded Redux state (Article Feed Store)
@@ -202,7 +211,7 @@ function parseUberList(html: string): UberListEntry[] {
     const tb = b.publishedAt ? Date.parse(b.publishedAt) : 0;
     return tb - ta;
   });
-  return list.slice(0, 18);
+  return list.slice(0, limit);
 }
 
 export async function fetchUber(limiter: Limiter): Promise<AdapterResult> {
@@ -238,6 +247,83 @@ export async function fetchUber(limiter: Limiter): Promise<AdapterResult> {
     if (candidate) posts.push(candidate);
   }
   return { posts, warnings };
+}
+
+/**
+ * Enumerate the full Uber engineering archive from the paginated category
+ * listing (/us/en/blog/engineering/page/<n>/). Uber's sitemap index is
+ * thousands of SEO geo sitemaps with no usable blog subset, so listing
+ * pages are the precise engineering-only source. Dates come from the
+ * listing's embedded Redux state when present.
+ */
+export async function enumerateUberListing(
+  limiter: Limiter,
+): Promise<Array<{ canonicalUrl: string; lastmod: string | null }>> {
+  const base = "https://www.uber.com/us/en/blog/engineering";
+  const byCanonical = new Map<string, { canonicalUrl: string; lastmod: string | null }>();
+  let totalPages = 1;
+  for (let page = 1; page <= totalPages && page <= 200; page += 1) {
+    const url = page === 1 ? `${base}/` : `${base}/page/${page}/`;
+    let text: string;
+    try {
+      const res = await limiter.run(() => fetchText(url, { timeoutMs: 25_000, retries: 3 }));
+      text = res.text;
+    } catch {
+      continue;
+    }
+    if (page === 1) {
+      const m = /current page 1 of (\d+)/.exec(text);
+      if (m) totalPages = Math.min(Number(m[1]), 200);
+    }
+    for (const entry of parseUberList(text, 100)) {
+      const canonical = normalizeCanonicalUrl(entry.url);
+      if (!canonical) continue;
+      const existing = byCanonical.get(canonical);
+      if (!existing) {
+        byCanonical.set(canonical, { canonicalUrl: canonical, lastmod: entry.publishedAt });
+      } else if (!existing.lastmod && entry.publishedAt) {
+        existing.lastmod = entry.publishedAt;
+      }
+    }
+  }
+  return Array.from(byCanonical.values());
+}
+
+/**
+ * Enumerate the AWS Architecture Blog archive from its paginated listing
+ * (/blogs/architecture/page/<n>/). aws.amazon.com serves no usable XML
+ * sitemap for the blog (the usual paths return HTML), while listing pages
+ * link every post. Dates come from article pages during backfill.
+ */
+export async function enumerateAwsListing(
+  limiter: Limiter,
+): Promise<Array<{ canonicalUrl: string; lastmod: string | null }>> {
+  const byCanonical = new Map<string, { canonicalUrl: string; lastmod: string | null }>();
+  const excluded = new Set(["page", "category", "feed", "about", "contributors", "author", "search"]);
+  for (let page = 1; page <= 200; page += 1) {
+    const url =
+      page === 1
+        ? "https://aws.amazon.com/blogs/architecture/"
+        : `https://aws.amazon.com/blogs/architecture/page/${page}/`;
+    let text: string;
+    try {
+      const res = await limiter.run(() => fetchText(url, { timeoutMs: 25_000, retries: 2 }));
+      text = res.text;
+    } catch {
+      break;
+    }
+    let freshPosts = 0;
+    for (const m of text.matchAll(/href="(?:https:\/\/aws\.amazon\.com)?(\/blogs\/architecture\/[^"?#]+)\/?"/g)) {
+      const slugMatch = /^\/blogs\/architecture\/([a-z0-9][a-z0-9\-]*)\/?$/.exec(m[1]);
+      if (!slugMatch || excluded.has(slugMatch[1])) continue;
+      const canonical = normalizeCanonicalUrl(`https://aws.amazon.com${m[1]}`);
+      if (!canonical || byCanonical.has(canonical)) continue;
+      byCanonical.set(canonical, { canonicalUrl: canonical, lastmod: null });
+      freshPosts += 1;
+    }
+    if (freshPosts === 0) break;
+  }
+  return Array.from(byCanonical.values());
 }
 
 /* ------------------------------------------------------------------ */

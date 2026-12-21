@@ -10,6 +10,7 @@ import {
   isLikelyImageUrl,
   parseAttrs,
   parseDateToIso,
+  parseHumanDate,
   resolveUrl,
   stripHtml,
   stripHtmlPreserveBreaks,
@@ -254,6 +255,20 @@ function extractTimeElement(html: string): string | null {
   return fallback;
 }
 
+/** Target of a `<meta http-equiv="refresh">` stub page (e.g. githubengineering.com redirects). */
+export function extractMetaRefreshUrl(html: string, pageUrl: string): string | null {
+  const metaRe = /<meta\b[^>]*>/gi;
+  let m: RegExpExecArray | null;
+  while ((m = metaRe.exec(html))) {
+    const attrs = parseAttrs(m[0]);
+    if ((attrs["http-equiv"] ?? "").toLowerCase() !== "refresh") continue;
+    const urlMatch = /url\s*=\s*([^;]+)$/i.exec((attrs.content ?? "").trim());
+    const target = urlMatch?.[1]?.trim().replace(/^['"]|['"]$/g, "");
+    if (target) return resolveUrl(target, pageUrl);
+  }
+  return null;
+}
+
 export function extractPageData(html: string, pageUrl: string): PageData {
   const meta = extractMetaMap(html);
   const jsonLd = extractJsonLdArticle(html);
@@ -354,6 +369,28 @@ export function extractPageData(html: string, pageUrl: string): PageData {
   if (!publishedAt && jsonLd?.datePublished) publishedAt = parseDateToIso(jsonLd.datePublished);
   if (!publishedAt && jsonLd?.dateCreated) publishedAt = parseDateToIso(jsonLd.dateCreated);
   if (!publishedAt) publishedAt = extractTimeElement(html);
+  if (!publishedAt) {
+    // Display-date bylines ("February 27, 2025"). Some publishers (OpenAI,
+    // Uber) expose no machine-readable date at all; the date only appears
+    // as visible text in the hero or in embedded page props.
+    const humanRe =
+      /\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?[ \t]+\d{1,2},?[ \t]+\d{4}\b/;
+    const propsIdx = html.indexOf("publicationDateText");
+    if (propsIdx >= 0) {
+      const m = html.slice(propsIdx, propsIdx + 160).match(humanRe);
+      if (m) publishedAt = parseHumanDate(m[0].replace(/\./g, ""));
+    }
+    if (!publishedAt) {
+      const hero = html
+        .slice(0, 150_000)
+        .match(new RegExp(`<p[^>]*>\\s*(${humanRe.source})\\s*</p>`, "i"));
+      if (hero) publishedAt = parseHumanDate(hero[1].replace(/\./g, ""));
+    }
+    if (!publishedAt) {
+      const human = bodyText.slice(0, 2500).match(humanRe);
+      if (human) publishedAt = parseHumanDate(human[0].replace(/\./g, ""));
+    }
+  }
   if (!publishedAt) publishedAt = extractDateFromUrl(pageUrl);
 
   // Author
