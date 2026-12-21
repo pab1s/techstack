@@ -18,7 +18,9 @@ export function CoverArt({
   className?: string;
   compact?: boolean;
 }) {
-  const initial = (title.trim()[0] ?? "T").toUpperCase();
+  // First code point, not UTF-16 unit: indexing [0] splits surrogate
+  // pairs (emoji titles) and mismatches between server and client.
+  const initial = (Array.from(title.trim())[0] ?? "T").toUpperCase();
 
   return (
     <div

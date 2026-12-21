@@ -2,6 +2,7 @@ import {
   Boxes,
   Cpu,
   Database,
+  FlaskConical,
   LayoutTemplate,
   PenTool,
   Server,
@@ -13,6 +14,7 @@ import {
 
 const ICONS: Record<string, LucideIcon> = {
   sparkles: Cpu,
+  "flask-conical": FlaskConical,
   server: Server,
   database: Database,
   shield: ShieldCheck,

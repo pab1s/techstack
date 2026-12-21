@@ -1,6 +1,5 @@
 import type { Metadata, Viewport } from "next";
 import { DM_Sans } from "next/font/google";
-import Script from "next/script";
 import "./globals.css";
 import { getCurrentUser } from "@/lib/auth";
 import { AppShell } from "@/components/layout/AppShell";
@@ -59,11 +58,14 @@ export const viewport: Viewport = {
 export default async function RootLayout({ children }: LayoutProps<"/">) {
   const user = await getCurrentUser();
   return (
-    <html lang="en" className={`${dmSans.variable} h-full antialiased`} suppressHydrationWarning>
+    <html
+      lang="en"
+      className={`${dmSans.variable} h-full antialiased`}
+      data-scroll-behavior="smooth"
+      suppressHydrationWarning
+    >
       <body className="min-h-full">
-        <Script id="techstack-theme-init" strategy="beforeInteractive">
-          {themeInitScript}
-        </Script>
+        <script id="techstack-theme-init" dangerouslySetInnerHTML={{ __html: themeInitScript }} />
         <AppShell user={user}>{children}</AppShell>
       </body>
     </html>

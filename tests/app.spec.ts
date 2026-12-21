@@ -4,7 +4,8 @@ test.describe("Guest discovery", () => {
   test("home page shows the editorial hero and a populated feed", async ({ page }) => {
     await page.goto("/");
     await expect(page.getByRole("heading", { level: 1 })).toContainText("The best writing");
-    await expect(page.getByRole("link", { name: /Explore what's popular/i })).toBeVisible();
+    await expect(page.getByLabel("Editor's pick")).toBeVisible();
+    await expect(page.locator('section[aria-label="Editor\'s pick"] a[href^="/posts/"]').first()).toBeVisible();
 
     const articles = page.locator("main article");
     await expect(articles.first()).toBeVisible();

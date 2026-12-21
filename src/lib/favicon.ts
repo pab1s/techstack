@@ -52,12 +52,29 @@ function domainFromUrl(url: string | null | undefined): string | null {
 }
 
 export function getFaviconDomain(publicationSlug: string, homepageUrl?: string | null): string | null {
-  return FAVICON_DOMAIN_BY_PUBLICATION[publicationSlug] ?? domainFromUrl(homepageUrl);
+  const domain = FAVICON_DOMAIN_BY_PUBLICATION[publicationSlug] ?? domainFromUrl(homepageUrl);
+  // GitHub Pages sites serve no favicon and the fallback service cannot
+  // resolve *.github.io subdomains either; go straight to the monogram.
+  if (domain?.endsWith(".github.io")) return null;
+  return domain;
 }
 
-// Domains verified to not serve /favicon.ico (404). For these, the favicon
-// service is the primary source instead of a guaranteed-broken first attempt.
-const FAVICON_VIA_SERVICE = new Set(["discord.com", "dropbox.com", "databricks.com", "supabase.com"]);
+// Domains verified to not serve /favicon.ico (404), to serve HTML instead
+// of an icon (gwern.net), or to not resolve from here (oneusefulthing.org
+// apex). For these, the favicon service is the primary source instead of
+// a guaranteed-broken first attempt that logs a 404 in the console.
+const FAVICON_VIA_SERVICE = new Set([
+  "discord.com",
+  "dropbox.com",
+  "databricks.com",
+  "supabase.com",
+  "danluu.com",
+  "juliasilge.com",
+  "astralcodexten.com",
+  "together.ai",
+  "gwern.net",
+  "oneusefulthing.org",
+]);
 
 export function getFaviconUrl(publicationSlug: string, homepageUrl?: string | null): string | null {
   const domain = getFaviconDomain(publicationSlug, homepageUrl);
