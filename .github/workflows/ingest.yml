@@ -1,0 +1,43 @@
+name: Scheduled ingest
+
+on:
+  schedule:
+    # Daily at 05:17 UTC (odd minute to avoid the top-of-hour rush).
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: ingest
+  cancel-in-progress: false
+
+jobs:
+  ingest:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      - run: npm ci
+
+      - name: Refresh corpus (feeds + Hacker News)
+        run: npm run ingest
+
+      - name: Commit refreshed data
+        run: |
+          if git diff --quiet -- data/techstack.db data/posts-snapshot.json; then
+            echo "No data changes to commit."
+            exit 0
+          fi
+          git config user.name "techstack-bot"
+          git config user.email "actions@github.com"
+          git add data/techstack.db data/posts-snapshot.json
+          git commit -m "feat(data): scheduled ingest $(date -u +%F)"
+          git push
