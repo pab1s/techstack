@@ -1,5 +1,6 @@
 import Database from "better-sqlite3";
 import fs from "node:fs";
+import os from "node:os";
 import path from "node:path";
 import { SCHEMA_SQL } from "./schema";
 
@@ -73,8 +74,19 @@ export function getDb(): Database.Database {
     g.__techstackDb = undefined;
     g.__techstackDbSig = undefined;
   }
-  fs.mkdirSync(path.dirname(file), { recursive: true });
-  const db = new Database(file);
+  let openFile = file;
+  if (process.env.TECHSTACK_DB_READONLY === "1" || process.env.VERCEL === "1") {
+    // Serverless hosts (Vercel) mount the deployment read-only outside
+    // /tmp, so WAL mode cannot create its -wal/-shm files next to the
+    // bundled DB. Run against a per-process copy instead; writes made
+    // through it (sessions, follows, favorites) last only as long as
+    // this instance does.
+    openFile = path.join(os.tmpdir(), `techstack-${process.pid}.db`);
+    fs.copyFileSync(file, openFile);
+  } else {
+    fs.mkdirSync(path.dirname(file), { recursive: true });
+  }
+  const db = new Database(openFile);
   db.pragma("journal_mode = WAL");
   db.pragma("foreign_keys = ON");
   db.pragma("busy_timeout = 5000");
