@@ -83,6 +83,12 @@ export function getDb(): Database.Database {
   if (!postColumns.some((column) => column.name === "hn_checked_at")) {
     db.exec("ALTER TABLE posts ADD COLUMN hn_checked_at TEXT");
   }
+  const publicationColumns = db
+    .prepare("PRAGMA table_info(publications)")
+    .all() as Array<{ name: string }>;
+  if (!publicationColumns.some((column) => column.name === "kind")) {
+    db.exec("ALTER TABLE publications ADD COLUMN kind TEXT NOT NULL DEFAULT 'company'");
+  }
   g.__techstackDb = db;
   g.__techstackDbSig = dbSignature(file);
   return db;

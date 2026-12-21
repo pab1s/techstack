@@ -33,7 +33,10 @@ export type PublicationRef = {
   faviconFallbackUrl: string | null;
 };
 
+export type PublicationKind = "company" | "person" | "lab" | "journal";
+
 export type Publication = PublicationRef & {
+  kind: PublicationKind;
   tagline: string;
   description: string;
   homepageUrl: string;

@@ -18,6 +18,7 @@ CREATE TABLE IF NOT EXISTS publications (
   homepage_url TEXT NOT NULL,
   feed_url TEXT NOT NULL,
   feed_kind TEXT NOT NULL DEFAULT 'rss',
+  kind TEXT NOT NULL DEFAULT 'company',
   adapter TEXT,
   logo_text TEXT NOT NULL,
   accent TEXT NOT NULL DEFAULT '#1a1917',

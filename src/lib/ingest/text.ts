@@ -511,6 +511,11 @@ export function normalizeCanonicalUrl(raw: string | null | undefined, base?: str
   return `https://${host}${port}${pathOut}${search}`;
 }
 
+/** Dedupe key that equates /index.html and bare-directory URL variants. */
+export function stripIndexHtmlSuffix(canonicalUrl: string): string {
+  return canonicalUrl.replace(/\/index\.html$/i, "");
+}
+
 export function isRealArticleUrl(normalizedUrl: string): boolean {
   try {
     const u = new URL(normalizedUrl);

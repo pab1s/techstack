@@ -1,7 +1,7 @@
 import type { PublicationSeed } from "../catalog";
 import { fetchText, type Limiter } from "./http";
 import { matchesRule, ruleForPublication } from "./hn";
-import { decodeEntities, normalizeCanonicalUrl } from "./text";
+import { decodeEntities, normalizeCanonicalUrl, stripIndexHtmlSuffix } from "./text";
 
 /**
  * Sitemap-based archive enumeration.
@@ -181,9 +181,17 @@ export async function enumerateSitemapCandidates(
       rawUrls += 1;
       const canonical = normalizeCanonicalUrl(loc);
       if (!canonical || !matchesRule(canonical, rule)) continue;
-      const existing = byCanonical.get(canonical);
-      if (!existing || (lastmod && (!existing.lastmod || lastmod > existing.lastmod))) {
-        byCanonical.set(canonical, { canonicalUrl: canonical, lastmod });
+      // Dedupe /index.html and bare-directory variants of the same article,
+      // preferring the bare variant as the stored candidate URL.
+      const key = stripIndexHtmlSuffix(canonical);
+      const existing = byCanonical.get(key);
+      if (!existing) {
+        byCanonical.set(key, { canonicalUrl: canonical, lastmod });
+      } else {
+        if (lastmod && (!existing.lastmod || lastmod > existing.lastmod)) existing.lastmod = lastmod;
+        if (existing.canonicalUrl.endsWith("/index.html") && !canonical.endsWith("/index.html")) {
+          existing.canonicalUrl = canonical;
+        }
       }
     }
   }

@@ -1,3 +1,4 @@
+import { TOPIC_SEEDS } from "./catalog";
 import { getDb } from "./db";
 import { getFaviconFallbackForPublication, getFaviconUrl } from "./favicon";
 import type {
@@ -19,6 +20,8 @@ import type {
 } from "./types";
 
 type Db = ReturnType<typeof getDb>;
+
+const TOPIC_SEED_ORDER = new Map(TOPIC_SEEDS.map((topic, index) => [topic.slug, index]));
 
 type PostRow = {
   id: number;
@@ -59,6 +62,7 @@ type PublicationRow = {
   homepage_url: string;
   logo_text: string;
   accent: string;
+  kind: string;
   company_id: number;
   company_slug: string;
   company_name: string;
@@ -88,7 +92,7 @@ const POST_SELECT = `
 const PUBLICATION_SELECT = `
   SELECT
     pub.id, pub.slug, pub.name, pub.tagline, pub.description, pub.homepage_url,
-    pub.logo_text, pub.accent,
+    pub.logo_text, pub.accent, pub.kind,
     c.id AS company_id, c.slug AS company_slug, c.name AS company_name,
     c.website_url AS company_website, c.description AS company_description,
     c.accent AS company_accent,
@@ -137,6 +141,15 @@ function getTopicsForPosts(db: Db, postIds: number[]): Map<number, PostTopic[]> 
     const list = map.get(row.post_id) ?? [];
     list.push({ slug: row.slug, name: row.name, accent: row.accent });
     map.set(row.post_id, list);
+  }
+  // Research first, then seed order (topic ids reflect insertion history,
+  // which would otherwise bury research last on every card).
+  for (const list of map.values()) {
+    list.sort(
+      (a, b) =>
+        (a.slug === "research" ? 0 : 1) - (b.slug === "research" ? 0 : 1) ||
+        (TOPIC_SEED_ORDER.get(a.slug) ?? 99) - (TOPIC_SEED_ORDER.get(b.slug) ?? 99),
+    );
   }
   return map;
 }
@@ -477,6 +490,7 @@ function rowToPublication(row: PublicationRow): Publication {
     homepageUrl: row.homepage_url,
     logoText: row.logo_text,
     accent: row.accent,
+    kind: (row.kind as Publication["kind"]) ?? "company",
     companyName: row.company_name,
     companySlug: row.company_slug,
     postCount: row.post_count,
@@ -696,6 +710,7 @@ export function getPostBySlug(
 // The list is intentionally curated rather than "highest HN score wins", which
 // would let one company's corporate news dominate the front page.
 const EDITORS_PICKS = [
+  "on-the-navier-stokes-millennium-prize-problem-fbb79928",
   "a-10x-faster-typescript-typescript-4ad78609",
   "native-is-now-the-future-of-mobile-at-shopify-2026-shopify-e0bea100",
   "cloudflare-outage-on-november-18-2025-162e5940",

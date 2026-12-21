@@ -15,7 +15,7 @@ import { Limiter, fetchText, mapLimit } from "../src/lib/ingest/http";
 import { extractMetaRefreshUrl, extractPageData } from "../src/lib/ingest/page";
 import { enumerateSitemapCandidates, type SitemapCandidate } from "../src/lib/ingest/sitemap";
 import { assignTopics } from "../src/lib/ingest/topics";
-import { buildPostSlug, extractDateFromUrl, normalizeCanonicalUrl, sha1Hex, slugifyTitle } from "../src/lib/ingest/text";
+import { buildPostSlug, extractDateFromUrl, normalizeCanonicalUrl, sha1Hex, slugifyTitle, stripIndexHtmlSuffix } from "../src/lib/ingest/text";
 import { buildCandidatePost } from "../src/lib/ingest/assemble";
 import type { CandidatePost, SnapshotFile, SnapshotPost } from "../src/lib/ingest/types";
 
@@ -105,8 +105,20 @@ async function main(): Promise<void> {
 
   const pageLimiter = new Limiter(8, 30);
   // Uber's edge and Medium both 429 sustained article bursts; pace their
-  // fetches sequentially at ~3.5s spacing.
+  // fetches sequentially at ~3.5s spacing. Substack-hosted blogs throttle
+  // similarly; pace them sequentially at ~1.8s spacing.
   const slowLimiter = new Limiter(1, 3500);
+  const substackLimiter = new Limiter(1, 1800);
+  const SUBSTACK_SLUGS = new Set([
+    "astral-codex-ten",
+    "exponential-view",
+    "the-zvi",
+    "bilal-chughtai",
+    "nathan-lambert",
+    "chinai",
+    "import-ai",
+    "ethan-mollick",
+  ]);
   const algoliaLimiter = new Limiter(5, 50);
 
   const pubs = PUBLICATION_SEEDS.filter((pub) => !args.pub || pub.slug === args.pub);
@@ -252,11 +264,14 @@ async function main(): Promise<void> {
       const hadSitemapCandidates = enumeration.candidates.length > 0;
       const hnCandidates = await enumerateHnCandidates(pub, algoliaLimiter);
       if (hnCandidates.length > 0) {
-        const byCanonical = new Map(enumeration.candidates.map((c) => [c.canonicalUrl, c]));
+        const byCanonical = new Map(
+          enumeration.candidates.map((c) => [stripIndexHtmlSuffix(c.canonicalUrl), c]),
+        );
         let merged = 0;
         for (const c of hnCandidates) {
-          if (byCanonical.has(c.canonicalUrl)) continue;
-          byCanonical.set(c.canonicalUrl, { canonicalUrl: c.canonicalUrl, lastmod: c.lastmod });
+          const key = stripIndexHtmlSuffix(c.canonicalUrl);
+          if (byCanonical.has(key)) continue;
+          byCanonical.set(key, { canonicalUrl: c.canonicalUrl, lastmod: c.lastmod });
           merged += 1;
         }
         enumeration.candidates = Array.from(byCanonical.values());
@@ -267,7 +282,12 @@ async function main(): Promise<void> {
       }
     }
 
-    const fresh = enumeration.candidates.filter((c) => !known.has(c.canonicalUrl));
+    // Variant-aware freshness: a candidate whose /index.html-stripped key
+    // is already indexed (in either variant) is not new.
+    const knownKeys = new Set([...known].map((canonical) => stripIndexHtmlSuffix(canonical)));
+    const fresh = enumeration.candidates.filter(
+      (c) => !known.has(c.canonicalUrl) && !knownKeys.has(stripIndexHtmlSuffix(c.canonicalUrl)),
+    );
     grandCandidates += enumeration.candidates.length;
     grandNew += fresh.length;
 
@@ -292,19 +312,32 @@ async function main(): Promise<void> {
     // requests, even at concurrency 2); fetch sequentially there at a wider
     // spacing, which is the pace the listing enumeration itself passed at.
     // Medium-backed and Stripe targets also throttle at full concurrency.
-    const concurrency =
-      pub.adapter === "uber" || pub.slug === "netflix-techblog"
-        ? 1
-        : pub.slug === "stripe-engineering"
-          ? 3
-          : 8;
-    const fetchLimiter =
-      pub.adapter === "uber" || pub.slug === "netflix-techblog" ? slowLimiter : pageLimiter;
+    const isSlow =
+      pub.adapter === "uber" || pub.slug === "netflix-techblog" || SUBSTACK_SLUGS.has(pub.slug);
+    const concurrency = isSlow ? 1 : pub.slug === "stripe-engineering" ? 3 : 8;
+    const fetchLimiter = SUBSTACK_SLUGS.has(pub.slug)
+      ? substackLimiter
+      : pub.adapter === "uber" || pub.slug === "netflix-techblog"
+        ? slowLimiter
+        : pageLimiter;
     const results = await mapLimit(targets, concurrency, async (candidate: SitemapCandidate) => {
       try {
-        let res = await fetchLimiter.run(() =>
-          fetchText(candidate.canonicalUrl, { timeoutMs: 20_000, retries: 3 }),
-        );
+        let res;
+        try {
+          res = await fetchLimiter.run(() =>
+            fetchText(candidate.canonicalUrl, { timeoutMs: 20_000, retries: 3 }),
+          );
+        } catch (error) {
+          // Some apex hosts do not resolve in this environment while their
+          // www host does (oneusefulthing.org); retry once via www. The
+          // stored canonical stays unchanged.
+          const alt = candidate.canonicalUrl.replace(
+            /^https:\/\/([^/]+)/,
+            (whole, host: string) => (host.startsWith("www.") ? whole : `https://www.${host}`),
+          );
+          if (alt === candidate.canonicalUrl) throw error;
+          res = await fetchLimiter.run(() => fetchText(alt, { timeoutMs: 20_000, retries: 3 }));
+        }
         let page = extractPageData(res.text, res.finalUrl || candidate.canonicalUrl);
         // Follow meta-refresh stubs (e.g. githubengineering.com) to the article.
         for (let hop = 0; hop < 2; hop += 1) {

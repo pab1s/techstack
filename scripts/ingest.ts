@@ -6,7 +6,7 @@ import { syncCatalog } from "../src/lib/ingest/catalog-db";
 import { discoverHistoricalPosts, enrichPostsWithHn } from "../src/lib/ingest/hn";
 import { Limiter } from "../src/lib/ingest/http";
 import { fetchAllSources, type SourceResult } from "../src/lib/ingest/sources";
-import { buildPostSlug, normalizeCanonicalUrl, sha1Hex, slugifyTitle } from "../src/lib/ingest/text";
+import { buildPostSlug, normalizeCanonicalUrl, sha1Hex, slugifyTitle, stripIndexHtmlSuffix } from "../src/lib/ingest/text";
 import { assignTopics } from "../src/lib/ingest/topics";
 import type { CandidatePost, SnapshotFile, SnapshotPost } from "../src/lib/ingest/types";
 
@@ -147,6 +147,18 @@ async function main(): Promise<void> {
     "SELECT canonical_url, hn_points, hn_comments, hn_story_id, hn_story_url, hn_submitted_at, score, hn_checked_at FROM posts",
   ).all() as ExistingHnRow[]) {
     existingHnByCanonical.set(row.canonical_url, row);
+  }
+  // Map /index.html variants onto the already-indexed canonical so a
+  // feed entry never duplicates a sitemap-indexed article (and vice versa).
+  const existingByStrippedKey = new Map<string, string>();
+  for (const canonical of existingHnByCanonical.keys()) {
+    existingByStrippedKey.set(stripIndexHtmlSuffix(canonical), canonical);
+  }
+  for (const post of posts) {
+    const existingCanonical = existingByStrippedKey.get(stripIndexHtmlSuffix(post.canonicalUrl));
+    if (existingCanonical && existingCanonical !== post.canonicalUrl) {
+      post.canonicalUrl = existingCanonical;
+    }
   }
   const hnCheckedAtByCanonical = new Map<string, string>();
   const needsHnCheck: CandidatePost[] = [];

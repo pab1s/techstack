@@ -354,6 +354,138 @@ export const HISTORICAL_RULES: Record<string, HistoricalRule> = {
     queries: ["fly.io"],
     allow: [{ host: "fly.io", prefix: "/blog/" }],
   },
+  "karpathy": {
+    queries: ["karpathy.github.io"],
+    allow: [{ host: "karpathy.github.io" }],
+  },
+  "jalammar": {
+    queries: ["jalammar.github.io"],
+    allow: [{ host: "jalammar.github.io" }],
+  },
+  "lilian-weng": {
+    queries: ["lilianweng.github.io"],
+    allow: [{ host: "lilianweng.github.io" }],
+  },
+  "chip-huyen": {
+    queries: ["huyenchip.com"],
+    allow: [{ host: "huyenchip.com" }],
+  },
+  "eugene-yan": {
+    queries: ["eugeneyan.com"],
+    allow: [{ host: "eugeneyan.com" }],
+  },
+  "sebastian-raschka": {
+    queries: ["magazine.sebastianraschka.com", "sebastianraschka.com"],
+    allow: [{ host: "magazine.sebastianraschka.com" }],
+  },
+  "simon-willison": {
+    queries: ["simonwillison.net"],
+    allow: [{ host: "simonwillison.net" }],
+  },
+  "dan-luu": {
+    queries: ["danluu.com"],
+    allow: [{ host: "danluu.com" }],
+  },
+  "julia-evans": {
+    queries: ["jvns.ca"],
+    allow: [{ host: "jvns.ca" }],
+  },
+  "eli-bendersky": {
+    queries: ["eli.thegreenplace.net"],
+    allow: [{ host: "eli.thegreenplace.net" }],
+  },
+  "gary-marcus": {
+    queries: ["garymarcus.substack.com"],
+    allow: [{ host: "garymarcus.substack.com" }],
+  },
+  "nathan-lambert": {
+    queries: ["interconnects.ai"],
+    allow: [{ host: "interconnects.ai" }],
+  },
+  "bilal-chughtai": {
+    queries: ["thesequence.substack.com"],
+    allow: [{ host: "thesequence.substack.com" }],
+  },
+  "arvind-narayanan": {
+    queries: ["normaltech.ai", "aisnakeoil.substack.com"],
+    allow: [{ host: "normaltech.ai" }, { host: "aisnakeoil.substack.com" }],
+  },
+  "ethan-mollick": {
+    queries: ["oneusefulthing.org"],
+    allow: [{ host: "oneusefulthing.org" }],
+  },
+  "russ-cox": {
+    queries: ["research.swtch.com"],
+    allow: [{ host: "research.swtch.com" }],
+  },
+  "julia-silge": {
+    queries: ["juliasilge.com"],
+    allow: [{ host: "juliasilge.com" }],
+  },
+  "gwern": {
+    queries: ["gwern.net", "gwern.substack.com"],
+    allow: [{ host: "gwern.net" }, { host: "gwern.substack.com" }],
+  },
+  "import-ai": {
+    queries: ["importai.substack.com"],
+    allow: [{ host: "importai.substack.com" }],
+  },
+  "astral-codex-ten": {
+    queries: ["astralcodexten.com", "astralcodexten.substack.com"],
+    allow: [{ host: "astralcodexten.com" }, { host: "astralcodexten.substack.com" }],
+  },
+  "chinai": {
+    queries: ["chinai.substack.com"],
+    allow: [{ host: "chinai.substack.com" }],
+  },
+  "the-zvi": {
+    queries: ["thezvi.substack.com"],
+    allow: [{ host: "thezvi.substack.com" }],
+  },
+  "cold-takes": {
+    queries: ["cold-takes.com"],
+    allow: [{ host: "cold-takes.com" }],
+  },
+  "exponential-view": {
+    queries: ["exponentialview.co", "exponentialview.substack.com"],
+    allow: [{ host: "exponentialview.co" }, { host: "exponentialview.substack.com" }],
+  },
+  "platformer": {
+    queries: ["platformer.news"],
+    allow: [{ host: "platformer.news" }],
+  },
+  "distill": {
+    queries: ["distill.pub"],
+    allow: [{ host: "distill.pub" }],
+  },
+  "sakana-ai": {
+    queries: ["sakana.ai"],
+    allow: [{ host: "sakana.ai" }],
+  },
+  "mistral-ai": {
+    queries: ["mistral.ai"],
+    allow: [{ host: "mistral.ai", prefix: "/news/" }],
+  },
+  "hugging-face": {
+    queries: ["huggingface.co"],
+    allow: [{ host: "huggingface.co", prefix: "/blog/" }],
+  },
+  "bair": {
+    queries: ["bair.berkeley.edu"],
+    allow: [{ host: "bair.berkeley.edu", prefix: "/blog/" }],
+  },
+  "transformer-circuits": {
+    queries: ["transformer-circuits.pub"],
+    allow: [{ host: "transformer-circuits.pub" }],
+  },
+  "together-ai": {
+    queries: ["together.ai"],
+    allow: [{ host: "together.ai", prefix: "/blog/" }],
+  },
+  "pytorch-blog": {
+    queries: ["pytorch.org"],
+    allow: [{ host: "pytorch.org", prefix: "/blog/" }],
+  },
 };
 
 const JUNK_SEGMENTS = new Set([
@@ -382,6 +514,8 @@ const JUNK_SEGMENTS = new Set([
   "podcasts",
   "newsletter",
   "subscribe",
+  "attachment",
+  "attachments",
   "feed",
   "rss",
   "sitemap",

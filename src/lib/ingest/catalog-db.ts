@@ -25,8 +25,8 @@ export function syncCatalog(db: Db): void {
   const getCompanyId = db.prepare("SELECT id FROM companies WHERE slug = ?");
   const upsertPublication = db.prepare(
     `INSERT INTO publications
-       (company_id, slug, name, tagline, description, homepage_url, feed_url, feed_kind, adapter, logo_text, accent, active)
-     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
+       (company_id, slug, name, tagline, description, homepage_url, feed_url, feed_kind, kind, adapter, logo_text, accent, active)
+     VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, 1)
      ON CONFLICT(slug) DO UPDATE SET
        company_id = excluded.company_id,
        name = excluded.name,
@@ -35,6 +35,7 @@ export function syncCatalog(db: Db): void {
        homepage_url = excluded.homepage_url,
        feed_url = excluded.feed_url,
        feed_kind = excluded.feed_kind,
+       kind = excluded.kind,
        adapter = excluded.adapter,
        logo_text = excluded.logo_text,
        accent = excluded.accent,
@@ -60,6 +61,7 @@ export function syncCatalog(db: Db): void {
         publication.homepageUrl,
         publication.feedUrl,
         publication.feedKind,
+        publication.kind ?? "company",
         publication.adapter ?? null,
         publication.logoText,
         publication.accent,
