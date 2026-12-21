@@ -1,4 +1,4 @@
-import { createSession } from "@/lib/auth";
+import { createDemoSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 
 const DEMO_EMAIL = "demo@techstack.dev";
@@ -17,7 +17,7 @@ export async function POST() {
       return jsonError("Demo account is not seeded yet.", 404);
     }
 
-    await createSession(row.id);
+    await createDemoSession(row.id);
     return Response.json({ ok: true });
   } catch (error) {
     console.error("POST /api/auth/demo failed", error);

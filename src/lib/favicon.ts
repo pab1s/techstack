@@ -40,6 +40,8 @@ const FAVICON_DOMAIN_BY_PUBLICATION: Record<string, string> = {
   "ramp-builders": "ramp.com",
   "linear-blog": "linear.app",
   "fly-blog": "fly.io",
+  // Apex does not resolve everywhere; the www host serves the favicon.
+  "ethan-mollick": "www.oneusefulthing.org",
 };
 
 function domainFromUrl(url: string | null | undefined): string | null {
@@ -73,7 +75,6 @@ const FAVICON_VIA_SERVICE = new Set([
   "astralcodexten.com",
   "together.ai",
   "gwern.net",
-  "oneusefulthing.org",
 ]);
 
 export function getFaviconUrl(publicationSlug: string, homepageUrl?: string | null): string | null {

@@ -4,9 +4,18 @@ import { getDb } from "@/lib/db";
 import type { User } from "@/lib/types";
 
 export const SESSION_COOKIE = "techstack_session";
+export const DEMO_EMAIL = "demo@techstack.dev";
+// The demo account is public by design (published in the README), so its
+// session token is a fixed, seeded row rather than a random one. That
+// makes one-click demo login survive serverless instances whose SQLite
+// copy is ephemeral: every fresh copy of the bundled DB already
+// contains this session.
+export const DEMO_SESSION_TOKEN = "techstack-demo-session-v1";
 
 const SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 30;
 const SESSION_MAX_AGE_MS = SESSION_MAX_AGE_SECONDS * 1000;
+const DEMO_SESSION_MAX_AGE_SECONDS = 60 * 60 * 24 * 400;
+const DEMO_SESSION_TTL_MS = 10 * 365 * 24 * 60 * 60 * 1000;
 
 type UserRow = {
   id: number;
@@ -90,6 +99,25 @@ export async function createSession(userId: number): Promise<void> {
   cookieStore.set(SESSION_COOKIE, token, {
     ...sessionCookieOptions(),
     maxAge: SESSION_MAX_AGE_SECONDS,
+  });
+}
+
+export function getDemoSessionTokenHash(): string {
+  return hashToken(DEMO_SESSION_TOKEN);
+}
+
+export async function createDemoSession(userId: number): Promise<void> {
+  const db = getDb();
+  const expiresAt = new Date(Date.now() + DEMO_SESSION_TTL_MS).toISOString();
+  db.prepare("INSERT OR IGNORE INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)").run(
+    getDemoSessionTokenHash(),
+    userId,
+    expiresAt,
+  );
+  const cookieStore = await cookies();
+  cookieStore.set(SESSION_COOKIE, DEMO_SESSION_TOKEN, {
+    ...sessionCookieOptions(),
+    maxAge: DEMO_SESSION_MAX_AGE_SECONDS,
   });
 }
 

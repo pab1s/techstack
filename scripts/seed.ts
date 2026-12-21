@@ -5,6 +5,7 @@ import { closeDb, getDb, getDbPath } from "../src/lib/db";
 import { syncCatalog } from "../src/lib/ingest/catalog-db";
 import { buildPostSlug, normalizeCanonicalUrl, parseDateToIso, sha1Hex, slugifyTitle } from "../src/lib/ingest/text";
 import type { SnapshotFile, SnapshotPost } from "../src/lib/ingest/types";
+import { getDemoSessionTokenHash } from "../src/lib/auth";
 import { hashPassword } from "../src/lib/password";
 
 const SNAPSHOT_PATH = path.join(process.cwd(), "data", "posts-snapshot.json");
@@ -203,6 +204,16 @@ function main(): void {
     | { id: number; email: string; name: string }
     | undefined;
   if (!user) throw new Error("Failed to create demo user");
+
+  // Seeded demo session (fixed token, see src/lib/auth.ts) so one-click
+  // demo login works on any fresh copy of this database, including
+  // ephemeral serverless instances.
+  const demoSessionExpiry = new Date(Date.now() + 10 * 365 * 24 * 60 * 60 * 1000).toISOString();
+  db.prepare("INSERT OR IGNORE INTO sessions (token_hash, user_id, expires_at) VALUES (?, ?, ?)").run(
+    getDemoSessionTokenHash(),
+    user.id,
+    demoSessionExpiry,
+  );
 
   // 3. Follows (~7 strong publications)
   const insertFollow = db.prepare("INSERT OR IGNORE INTO follows (user_id, publication_id) VALUES (?, ?)");

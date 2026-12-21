@@ -1,5 +1,5 @@
 import { verifyPassword } from "@/lib/password";
-import { createSession } from "@/lib/auth";
+import { DEMO_EMAIL, createDemoSession, createSession } from "@/lib/auth";
 import { getDb } from "@/lib/db";
 
 const INVALID_CREDENTIALS =
@@ -49,7 +49,11 @@ export async function POST(request: Request) {
       return jsonError(INVALID_CREDENTIALS, 401);
     }
 
-    await createSession(row.id);
+    if (row.email === DEMO_EMAIL) {
+      await createDemoSession(row.id);
+    } else {
+      await createSession(row.id);
+    }
 
     return Response.json({
       ok: true,
