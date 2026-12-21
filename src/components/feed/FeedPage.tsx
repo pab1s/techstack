@@ -8,7 +8,7 @@ import { buttonClasses } from "@/components/ui/button";
 import { FeedFilters } from "./FeedFilters";
 import { RightRail } from "./RightRail";
 import { HomeHero } from "./HomeHero";
-import { FeedTabs } from "./FeedTabs";
+import { TopicChips } from "./TopicChips";
 import {
   EmptyFavorites,
   EmptyFollowing,
@@ -73,7 +73,7 @@ function first(value: string | string[] | undefined): string | undefined {
 function parsePage(value: string | string[] | undefined): number {
   const raw = Number.parseInt(first(value) ?? "", 10);
   if (!Number.isFinite(raw) || raw < 1) return 1;
-  return Math.min(raw, 500);
+  return Math.min(raw, 10000);
 }
 
 function buildPageHref(
@@ -197,7 +197,7 @@ export function FeedPage({
     <div className="w-full px-4 pb-4 pt-5 sm:px-6 lg:px-8 lg:pt-5 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
       <div>
         <div className="@container mx-auto w-full max-w-[690px]">
-          <FeedTabs active={tab} isSignedIn={isAuthenticated} topics={topics} />
+          <TopicChips topics={topics} />
 
           <div className="mt-5">
 

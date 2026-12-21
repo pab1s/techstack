@@ -362,7 +362,19 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                 }
               />
               {rest.length > 0 ? (
-                <PostList posts={rest} isAuthenticated={isAuthenticated} />
+                <>
+                  <PostList posts={rest} isAuthenticated={isAuthenticated} />
+                  {feed.total > feed.posts.length ? (
+                    <div className="mt-5">
+                      <Link
+                        href={`/latest?publication=${publication.slug}`}
+                        className={buttonClasses("secondary", "md")}
+                      >
+                        View all {feed.total} posts
+                      </Link>
+                    </div>
+                  ) : null}
+                </>
               ) : (
                 <div className="rounded-2xl border border-line bg-card p-6">
                   <p className="text-[13.5px] leading-[1.7] text-muted">

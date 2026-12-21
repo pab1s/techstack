@@ -3,7 +3,7 @@
 import { useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { LogIn, LogOut, Plus, UserRound } from "lucide-react";
+import { LogIn, LogOut, UserRound } from "lucide-react";
 import { Logo, LogoMark } from "@/components/Logo";
 import { ThemeToggle } from "./ThemeToggle";
 import { DISCOVER_NAV, EXPLORE_NAV, LIBRARY_NAV, type NavItem } from "./nav";
@@ -227,14 +227,6 @@ function IconRail({ user }: { user: User | null }) {
         {items.map((item) => (
           <RailLink key={`${item.href}:${item.label}`} item={item} pathname={pathname} />
         ))}
-        <Link
-          href="/publications"
-          aria-label="Browse publications"
-          title="Browse publications"
-          className="mt-3 flex h-11 w-11 items-center justify-center rounded-lg bg-ember text-white transition-opacity hover:opacity-85"
-        >
-          <Plus className="h-5 w-5" strokeWidth={2.2} aria-hidden="true" />
-        </Link>
       </nav>
 
       <div className="mt-auto flex flex-col items-center gap-3">

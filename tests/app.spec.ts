@@ -37,16 +37,16 @@ test.describe("Guest discovery", () => {
     expect(Math.abs(heights!.inner - heights!.box)).toBeLessThanOrEqual(2);
   });
 
-  test("feed tabs navigate to Latest and Popular, with real HN signals", async ({ page }) => {
+  test("rail navigation goes to Latest and Popular, with real HN signals", async ({ page }) => {
     await page.goto("/");
 
-    const tabs = page.getByRole("navigation", { name: "Feed views" });
-    await tabs.getByRole("link", { name: "Latest" }).click();
+    const rail = page.getByRole("navigation", { name: "Primary" });
+    await rail.getByRole("link", { name: "Latest" }).click();
     await expect(page).toHaveURL(/\/latest$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText("Fresh from the engineering blogs");
     await expect(page.locator("main article").first()).toBeVisible();
 
-    await tabs.getByRole("link", { name: "Popular" }).click();
+    await rail.getByRole("link", { name: "Popular" }).click();
     await expect(page).toHaveURL(/\/popular$/);
     await expect(page.getByRole("heading", { level: 1 })).toContainText("What engineers are talking about");
     await expect(page.locator("main article").first()).toContainText(/pts/);
@@ -162,12 +162,12 @@ test.describe("Accounts and personal library", () => {
     await page.getByRole("button", { name: "Create account" }).click();
     await expect(page).toHaveURL(/\/$/, { timeout: 15_000 });
 
-    const tabs = page.getByRole("navigation", { name: "Feed views" });
-    await expect(tabs.getByRole("link", { name: "For You" })).toBeVisible();
+    const rail = page.getByRole("navigation", { name: "Primary" });
+    await expect(rail.getByRole("link", { name: "Home" })).toBeVisible();
     await expect(page.locator("main article").first()).toBeVisible();
 
     // Following: start empty, follow the first suggested publication, then see its posts.
-    await tabs.getByRole("link", { name: "Following" }).click();
+    await rail.getByRole("link", { name: "Following" }).click();
     await expect(page).toHaveURL(/\/following$/);
     await expect(page.getByRole("heading", { name: /Your library is waiting/i })).toBeVisible();
     const followButton = page.getByRole("button", { name: /^Follow$/ }).first();
@@ -177,7 +177,7 @@ test.describe("Accounts and personal library", () => {
     await expect(page.locator("main article").first()).toBeVisible();
 
     // Favorites: save the first post from Latest.
-    await tabs.getByRole("link", { name: "Latest" }).click();
+    await rail.getByRole("link", { name: "Latest" }).click();
     await expect(page).toHaveURL(/\/latest$/);
     const firstArticle = page.locator("main article").first();
     await expect(firstArticle).toBeVisible();
@@ -186,7 +186,7 @@ test.describe("Accounts and personal library", () => {
     await saveButton.click();
     await expect(firstArticle.getByRole("button", { name: "Remove from favorites" })).toBeVisible();
 
-    await tabs.getByRole("link", { name: "Favorites" }).click();
+    await rail.getByRole("link", { name: "Favorites" }).click();
     await expect(page).toHaveURL(/\/favorites$/);
     await expect(page.locator("main article").first()).toContainText(savedTitle);
     await expect(page.getByText(/saved posts/i).first()).toBeVisible();

@@ -55,7 +55,7 @@ function firstParam(value: string | string[] | undefined): string {
 function parsePage(raw: string): number {
   const parsed = Number.parseInt(raw, 10);
   if (!Number.isFinite(parsed)) return 1;
-  return Math.min(500, Math.max(1, parsed));
+  return Math.min(10000, Math.max(1, parsed));
 }
 
 export default async function SearchPage({ searchParams }: SearchPageProps) {

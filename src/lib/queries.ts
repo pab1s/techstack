@@ -301,7 +301,7 @@ export function getFeed(
 ): FeedResult {
   const db = getDb();
   let sort: FeedSort = filters.sort ?? "latest";
-  const page = clampInt(filters.page, 1, 1, 500);
+  const page = clampInt(filters.page, 1, 1, 10000);
   const limit = clampInt(filters.limit, 12, 1, 48);
 
   if (sort === "following" || sort === "favorites") {
@@ -376,7 +376,7 @@ function getForYouFeed(
   scope: FeedScope,
 ): FeedResult {
   const db = getDb();
-  const page = clampInt(filters.page, 1, 1, 500);
+  const page = clampInt(filters.page, 1, 1, 10000);
   const limit = clampInt(filters.limit, 12, 1, 48);
 
   const followedPublications = new Set(
