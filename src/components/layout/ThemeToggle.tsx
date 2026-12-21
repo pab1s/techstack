@@ -40,12 +40,12 @@ export function ThemeToggle() {
       onClick={toggle}
       aria-label={label}
       title={label}
-      className="flex h-9 w-9 shrink-0 items-center justify-center rounded-md text-ink-soft transition-colors hover:bg-ink/[0.06] hover:text-ink"
+      className="flex h-11 w-11 shrink-0 items-center justify-center rounded-md text-ink-soft transition-colors hover:bg-ink/[0.06] hover:text-ink"
     >
       {dark ? (
-        <Sun className="h-[18px] w-[18px]" aria-hidden="true" />
+        <Sun className="h-5 w-5" aria-hidden="true" />
       ) : (
-        <Moon className="h-[18px] w-[18px]" aria-hidden="true" />
+        <Moon className="h-5 w-5" aria-hidden="true" />
       )}
     </button>
   );

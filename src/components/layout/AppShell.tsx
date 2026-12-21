@@ -16,9 +16,9 @@ export function AppShell({ user, children }: { user: User | null; children: Reac
       <SidebarDrawer user={user} open={menuOpen} onClose={() => setMenuOpen(false)} />
       <div className="min-h-screen lg:pl-[80px]">
         <Suspense fallback={<TopBarFallback />}>
-          <TopBar onOpenMenu={() => setMenuOpen(true)} />
+          <TopBar />
         </Suspense>
-        <main className="pb-24 lg:pb-10">{children}</main>
+        <main className="lg:pb-10">{children}</main>
         <footer className="border-t border-line px-4 pb-24 pt-6 sm:px-6 lg:px-8 lg:pb-6 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
           <p className="text-center text-[12px] leading-relaxed text-muted">
             <span className="font-semibold text-ink-soft">Ranked by people, not clicks.</span>{" "}
@@ -28,7 +28,7 @@ export function AppShell({ user, children }: { user: User | null; children: Reac
             </Link>
           </p>
         </footer>
-        <MobileNav />
+        <MobileNav onOpenMenu={() => setMenuOpen(true)} />
       </div>
     </div>
   );

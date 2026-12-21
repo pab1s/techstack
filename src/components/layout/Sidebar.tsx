@@ -1,6 +1,6 @@
 "use client";
 
-import { useState } from "react";
+import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { LogIn, LogOut, UserRound } from "lucide-react";
@@ -262,6 +262,38 @@ export function SidebarDrawer({
   onClose: () => void;
 }) {
   const pathname = usePathname();
+  const panelRef = useRef<HTMLDivElement | null>(null);
+  const closeRef = useRef(onClose);
+  const pathnameRef = useRef(pathname);
+  useEffect(() => {
+    closeRef.current = onClose;
+    pathnameRef.current = pathname;
+  });
+
+  useEffect(() => {
+    if (!open) return;
+    const previouslyFocused =
+      document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const openedAtPath = pathnameRef.current;
+    const previousOverflow = document.body.style.overflow;
+    document.body.style.overflow = "hidden";
+    panelRef.current?.focus({ preventScroll: true });
+
+    function onKeyDown(event: KeyboardEvent) {
+      if (event.key === "Escape") closeRef.current();
+    }
+    document.addEventListener("keydown", onKeyDown);
+    return () => {
+      document.removeEventListener("keydown", onKeyDown);
+      document.body.style.overflow = previousOverflow;
+      // Return focus to the trigger (Menu tab) only when closing in
+      // place; after navigation, focus belongs to the new page.
+      if (pathnameRef.current === openedAtPath) {
+        previouslyFocused?.focus({ preventScroll: true });
+      }
+    };
+  }, [open]);
+
   if (!open) return null;
   return (
     <div className="fixed inset-0 z-[70] lg:hidden" role="dialog" aria-modal="true" aria-label="Navigation menu">
@@ -271,7 +303,11 @@ export function SidebarDrawer({
         onClick={onClose}
         className="absolute inset-0 bg-night/40 animate-fade-in"
       />
-      <div className="absolute inset-y-0 left-0 w-[290px] max-w-[86vw] border-r border-line bg-paper animate-fade-in">
+      <div
+        ref={panelRef}
+        tabIndex={-1}
+        className="absolute inset-y-0 left-0 w-[290px] max-w-[86vw] border-r border-line bg-paper outline-none animate-fade-in"
+      >
         <SidebarBody user={user} pathname={pathname} onNavigate={onClose} />
       </div>
     </div>

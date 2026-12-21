@@ -59,10 +59,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
   const [featured, ...rest] = feed.posts;
   const readTime = featured ? readingTimeLabel(featured.readingMinutes) : null;
 
-  const asideCards = (
-    <>
-              <SearchBox />
-              {popular.posts.length > 0 ? (
+  const mostDiscussedCard = popular.posts.length > 0 ? (
                 <section className="rounded-2xl border border-line bg-card p-4 xl:p-5">
                   <p className="eyebrow text-ink">Most discussed</p>
                   <h2 className="mt-1.5 font-serif text-[22px] font-medium leading-[1.1] tracking-[-0.028em] text-ink">
@@ -99,8 +96,10 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                     ))}
                   </ol>
                 </section>
-              ) : null}
+  ) : null;
 
+  const asideRest = (
+    <>
               {publication.topTopics.length > 0 ? (
                 <section className="rounded-2xl border border-line bg-card p-4 xl:p-5">
                   <p className="eyebrow text-muted">Topics in this feed</p>
@@ -135,6 +134,14 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
                   original.
                 </p>
               </section>
+    </>
+  );
+
+  const asideCards = (
+    <>
+              <SearchBox />
+              {mostDiscussedCard}
+              {asideRest}
     </>
   );
 
@@ -352,6 +359,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
           {/* Latest list + sidebar */}
           <div className="mt-10">
             <section aria-label={`Latest from ${publication.name}`}>
+              {mostDiscussedCard ? <div className="mb-6 lg:hidden">{mostDiscussedCard}</div> : null}
               <SectionHeading
                 eyebrow="Archive"
                 title={`Latest from ${publication.name}`}
@@ -401,7 +409,7 @@ export default async function PublicationPage({ params }: PublicationPageProps) 
               <div className="rail-shell flex flex-col gap-3 p-4 xl:p-5">{asideCards}</div>
             </aside>
 
-            <div className="mt-8 flex flex-col gap-4 lg:hidden">{asideCards}</div>
+            <div className="mt-8 flex flex-col gap-4 lg:hidden">{asideRest}</div>
           </div>
         </>
       )}

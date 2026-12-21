@@ -493,7 +493,9 @@ export default async function PostPage({ params }: PostPageProps) {
             </section>
           ) : null}
 
-          <div className="mt-8 lg:hidden">{originalCard}</div>
+          {/* No mobile duplicate of the sidebar "original" card: the
+              brief callout already carries Follow + read-original, and
+              "In this brief" carries the source link. */}
         </div>
 
         {/* Sidebar */}

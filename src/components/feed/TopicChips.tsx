@@ -10,7 +10,7 @@ import { cn } from "@/lib/format";
 const FEED_ROUTES = new Set(["/", "/latest", "/popular", "/following", "/favorites"]);
 
 const PILL =
-  "inline-flex h-8 shrink-0 items-center whitespace-nowrap rounded-lg px-3 text-[13px] font-semibold transition-colors";
+  "inline-flex h-10 shrink-0 snap-start items-center whitespace-nowrap rounded-lg px-3.5 text-[13px] font-semibold transition-colors";
 
 /**
  * Category filter row at the top of the feed: one scrollable pill list
@@ -55,11 +55,14 @@ export function TopicChips({ topics }: { topics: Topic[] }) {
     return query ? `${base}?${query}` : base;
   }
 
+  // Chevron buttons are a mouse affordance; on touch they only eat
+  // width (swipe + edge fades communicate scrollability), so below
+  // lg they are hidden and the row bleeds to the screen edges.
   const scrollButtonClass =
-    "grid h-10 w-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:text-ink disabled:pointer-events-none disabled:opacity-30";
+    "hidden h-10 w-8 shrink-0 place-items-center rounded-lg text-muted transition-colors hover:text-ink disabled:pointer-events-none disabled:opacity-30 lg:grid";
 
   return (
-    <div className="flex min-w-0 items-center gap-1">
+    <div className="-mx-4 flex min-w-0 items-center gap-1 px-4 sm:-mx-6 sm:px-6 lg:mx-0 lg:px-0">
       <button
         type="button"
         aria-label="Scroll filters left"
@@ -74,7 +77,7 @@ export function TopicChips({ topics }: { topics: Topic[] }) {
         <nav
           ref={navRef}
           aria-label="Filter by topic"
-          className="no-scrollbar flex items-center gap-2 overflow-x-auto"
+          className="no-scrollbar flex snap-x items-center gap-2 overflow-x-auto"
           onScroll={measureScroll}
         >
           {topics.map((topic) => {

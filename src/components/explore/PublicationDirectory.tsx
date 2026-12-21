@@ -85,7 +85,7 @@ export function PublicationDirectory({
               onChange={(event) => setQuery(event.target.value)}
               placeholder="Search by name, company, or topic…"
               autoComplete="off"
-              className="h-11 w-full rounded-xl border border-transparent bg-paper-deep pl-10 pr-10 text-[13.5px] text-ink outline-none transition-colors placeholder:text-faint focus:border-line-strong focus:bg-card"
+              className="h-11 w-full rounded-xl border border-transparent bg-paper-deep pl-10 pr-10 text-[16px] text-ink outline-none transition-colors placeholder:text-faint focus:border-line-strong focus:bg-card lg:text-[13.5px]"
             />
             {query ? (
               <button
@@ -100,7 +100,7 @@ export function PublicationDirectory({
           </div>
 
           <div
-            className="flex flex-wrap items-center gap-1.5 lg:ml-auto"
+            className="no-scrollbar -mx-1 flex items-center gap-1.5 overflow-x-auto px-1 py-0.5 lg:mx-0 lg:ml-auto lg:flex-wrap lg:overflow-visible lg:px-0"
             role="group"
             aria-label="Filter publications by topic"
           >
@@ -109,7 +109,7 @@ export function PublicationDirectory({
               onClick={() => setTopic("all")}
               aria-pressed={topic === "all"}
               className={cn(
-                "inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-[12px] font-semibold transition-colors",
+                "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-md border px-3.5 text-[12px] font-semibold transition-colors lg:h-8",
                 topic === "all"
                   ? "border-ink bg-ink text-paper"
                   : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
@@ -127,7 +127,7 @@ export function PublicationDirectory({
                 onClick={() => setTopic(topic === item.slug ? "all" : item.slug)}
                 aria-pressed={topic === item.slug}
                 className={cn(
-                  "inline-flex h-8 items-center gap-1.5 rounded-md border px-3 text-[12px] font-semibold transition-colors",
+                  "inline-flex h-9 shrink-0 items-center gap-1.5 rounded-md border px-3.5 text-[12px] font-semibold transition-colors lg:h-8",
                   topic === item.slug
                     ? "border-ink bg-ink text-paper"
                     : "border-line bg-card text-ink-soft hover:border-ink/30 hover:text-ink",
@@ -233,7 +233,7 @@ export function PublicationDirectory({
                         onClick={() => setTopic(isActiveTopic(item.slug) ? "all" : item.slug)}
                         aria-pressed={isActiveTopic(item.slug)}
                         className={cn(
-                          "inline-flex h-6 items-center rounded-md border px-2.5 text-[10.5px] font-semibold transition-colors",
+                          "inline-flex h-8 items-center rounded-md border px-2.5 text-[10.5px] font-semibold transition-colors lg:h-6",
                           isActiveTopic(item.slug)
                             ? "border-ink bg-ink text-paper"
                             : "border-line bg-paper/60 text-ink-soft hover:border-ink/30 hover:bg-paper-deep hover:text-ink",

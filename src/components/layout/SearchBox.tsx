@@ -42,7 +42,7 @@ export function SearchBox() {
         placeholder="Search posts, companies, topics…"
         aria-label="Search TechStack"
         autoComplete="off"
-        className="h-10 w-full rounded-xl border border-line bg-paper-deep pl-10 pr-4 text-[15px] text-ink outline-none transition-colors placeholder:text-muted/85 focus:border-line-strong focus:bg-card"
+        className="h-10 w-full rounded-xl border border-line bg-paper-deep pl-10 pr-4 text-[16px] text-ink outline-none transition-colors placeholder:text-muted/85 focus:border-line-strong focus:bg-card lg:text-[15px]"
       />
     </form>
   );

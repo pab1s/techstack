@@ -54,7 +54,7 @@ export function FollowButton({
   }
 
   const sizes = {
-    sm: "h-8 px-3 text-[12px]",
+    sm: "h-8 px-3 text-[12px] max-lg:h-10",
     md: "h-10 px-4 text-[13px]",
     lg: "h-11 px-5 text-[13.5px]",
   };

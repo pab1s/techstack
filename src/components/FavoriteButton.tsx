@@ -90,7 +90,7 @@ export function FavoriteButton({
       aria-label={favorited ? "Remove from favorites" : "Save to favorites"}
       title={favorited ? "Saved to favorites" : "Save to favorites"}
       className={cn(
-        "relative z-10 inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-md border transition-colors ",
+        "relative z-10 inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-md border transition-colors ",
         favorited
           ? "border-ink bg-ink text-paper"
           : "border-line bg-card/90 text-muted hover:border-ink/25 hover:text-ink",
@@ -98,11 +98,11 @@ export function FavoriteButton({
       )}
     >
       {pending ? (
-        <LoaderCircle className="h-[14px] w-[14px] animate-spin" />
+        <LoaderCircle className="h-4 w-4 animate-spin" />
       ) : favorited ? (
-        <BookmarkCheck className="h-[15px] w-[15px]" fill="currentColor" strokeWidth={2} />
+        <BookmarkCheck className="h-[17px] w-[17px]" fill="currentColor" strokeWidth={2} />
       ) : (
-        <Bookmark className="h-[15px] w-[15px]" strokeWidth={1.9} />
+        <Bookmark className="h-[17px] w-[17px]" strokeWidth={1.9} />
       )}
     </button>
   );

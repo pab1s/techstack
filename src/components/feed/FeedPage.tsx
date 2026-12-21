@@ -131,6 +131,10 @@ export function FeedPage({
     slug: publication.slug,
     name: publication.name,
     companyName: publication.companyName,
+    logoText: publication.logoText,
+    accent: publication.accent,
+    faviconUrl: publication.faviconUrl,
+    faviconFallbackUrl: publication.faviconFallbackUrl,
   }));
 
   const rawTopic = first(searchParams.topic);
@@ -194,7 +198,7 @@ export function FeedPage({
   const showAuthGate = !gate && requiresAuth && total === 0 && !hasFilters;
 
   return (
-    <div className="w-full px-4 pb-4 pt-5 sm:px-6 lg:px-8 lg:pt-5 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
+    <div className="w-full px-4 pb-4 pt-4 sm:px-6 sm:pt-5 lg:px-8 lg:pt-5 lg:pr-[352px] xl:pr-[432px] 3xl:pr-[472px]">
       <div>
         <div className="@container mx-auto w-full max-w-[690px]">
           <TopicChips topics={topics} />
@@ -204,15 +208,15 @@ export function FeedPage({
       {tab === "home" ? (
         activeTopic ? null : <HomeHero viewerId={viewerId} />
       ) : (
-        <header className="border-b border-line pb-6">
+        <header className="border-b border-line pb-4 sm:pb-6">
           <p className="eyebrow flex items-center gap-2 text-ink">
             {HEADINGS[tab].eyebrow}
           </p>
           <div className="mt-2.5 flex flex-col gap-3 lg:flex-row lg:items-end lg:justify-between">
-            <h1 className="max-w-[720px] font-serif text-[36px] font-medium leading-[1.02] tracking-[-0.04em] text-ink sm:text-[46px]">
+            <h1 className="max-w-[720px] font-serif text-[28px] font-medium leading-[1.02] tracking-[-0.04em] text-ink sm:text-[46px]">
               {HEADINGS[tab].title}
             </h1>
-            <p className="max-w-[460px] text-[13.5px] leading-[1.65] text-ink-soft lg:pb-1 lg:text-right">
+            <p className="hidden max-w-[460px] text-[13.5px] leading-[1.65] text-ink-soft sm:block lg:pb-1 lg:text-right">
               {HEADINGS[tab].description}
             </p>
           </div>
@@ -249,30 +253,26 @@ export function FeedPage({
             </div>
           ) : (
             <>
-              <div className="mt-5">
+              <div className="mb-3 mt-3">
                 <FeedFilters
                   publications={publicationOptions}
                   activePublication={activePublication}
                   activeWindow={tab === "popular" ? activeWindow : undefined}
                   showWindow={tab === "popular"}
-                />
+                >
+                  {total > 0 ? (
+                    <span>
+                      Showing{" "}
+                      <span className="font-semibold text-ink-soft">
+                        {start}–{end}
+                      </span>{" "}
+                      of <span className="font-semibold text-ink-soft">{total}</span>{" "}
+                      {sort === "favorites" ? "saved posts" : "posts"}
+                      <span className="hidden lg:inline"> · {summaryCaption}</span>
+                    </span>
+                  ) : undefined}
+                </FeedFilters>
               </div>
-
-              {total > 0 ? (
-                <div className="mb-3 flex flex-wrap items-center justify-between gap-x-4 gap-y-1 px-1 text-[11.5px] text-muted">
-                  <span>
-                    Showing{" "}
-                    <span className="font-semibold text-ink-soft">
-                      {start}–{end}
-                    </span>{" "}
-                    of <span className="font-semibold text-ink-soft">{total}</span>{" "}
-                    {sort === "favorites" ? "saved posts" : "posts"}
-                  </span>
-                  <span className="inline-flex items-center gap-1.5">
-                    {summaryCaption}
-                  </span>
-                </div>
-              ) : null}
 
               {posts.length > 0 ? (
                 <div className="border-t border-line">
@@ -328,14 +328,14 @@ export function FeedPage({
                   {page > 1 ? (
                     <Link
                       href={buildPageHref(pathname, searchParams, page - 1)}
-                      className={buttonClasses("secondary", "sm", "h-9")}
+                      className={buttonClasses("secondary", "sm", "h-11 lg:h-9")}
                     >
                       <ChevronLeft className="h-3.5 w-3.5" />
                       Previous
                     </Link>
                   ) : (
                     <span
-                      className={cn(buttonClasses("secondary", "sm", "h-9 pointer-events-none opacity-40"))}
+                      className={cn(buttonClasses("secondary", "sm", "h-11 pointer-events-none opacity-40 lg:h-9"))}
                       aria-disabled="true"
                     >
                       <ChevronLeft className="h-3.5 w-3.5" />
@@ -348,14 +348,14 @@ export function FeedPage({
                   {hasMore ? (
                     <Link
                       href={buildPageHref(pathname, searchParams, page + 1)}
-                      className={buttonClasses("secondary", "sm", "h-9")}
+                      className={buttonClasses("secondary", "sm", "h-11 lg:h-9")}
                     >
                       Next
                       <ChevronRight className="h-3.5 w-3.5" />
                     </Link>
                   ) : (
                     <span
-                      className={cn(buttonClasses("secondary", "sm", "h-9 pointer-events-none opacity-40"))}
+                      className={cn(buttonClasses("secondary", "sm", "h-11 pointer-events-none opacity-40 lg:h-9"))}
                       aria-disabled="true"
                     >
                       Next

@@ -123,7 +123,7 @@ export function AuthForm({ mode }: { mode: Mode }) {
   }
 
   const inputClasses =
-    "h-11 w-full rounded-md border border-line bg-card px-3.5 text-[14px] text-ink placeholder:text-faint transition-colors focus:border-ink/40 outline-none disabled:opacity-60";
+    "h-11 w-full rounded-md border border-line bg-card px-3.5 text-[16px] text-ink placeholder:text-faint transition-colors focus:border-ink/40 outline-none disabled:opacity-60 lg:text-[14px]";
 
   return (
     <section

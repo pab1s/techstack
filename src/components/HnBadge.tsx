@@ -39,7 +39,7 @@ export function HnBadge({
 
   const base = cn(
     "inline-flex shrink-0 items-center gap-1.5 whitespace-nowrap rounded-md border border-line bg-card/75 text-ink-soft transition-colors",
-    size === "xs" ? "h-6 px-2 text-[10.5px]" : size === "md" ? "h-8 px-2.5 text-[12px]" : "h-7 px-2.5 text-[11px]",
+    size === "xs" ? "h-9 px-2.5 text-[11px]" : size === "md" ? "h-10 px-2.5 text-[12px]" : "h-9 px-2.5 text-[11px]",
     storyUrl ? "hover:border-[#ff6600]/45 hover:bg-paper-deep hover:text-ink" : "",
     className,
   );

@@ -6,42 +6,46 @@ import { PostImage } from "@/components/ui/PostImage";
 import { CoverArt } from "@/components/ui/CoverArt";
 
 /**
- * Full-width hero used on the home page: publisher image with the headline
- * overlaid at the bottom, publication credited above it.
+ * Full-width hero used on the home page. Below @sm the headline sits
+ * below the image on paper — publisher images often carry burned-in
+ * text that collides with an overlaid headline at phone width. At
+ * @sm and up the headline overlays the image (original treatment).
  */
 export function FeaturedPostCard({ post }: { post: PostCardData }) {
   const readTime = readingTimeLabel(post.readingMinutes);
   const topic = post.topics[0]?.name;
 
   return (
-    <article className="group relative overflow-hidden rounded-xl border border-line bg-night">
+    <article className="group relative overflow-hidden rounded-xl border border-line bg-card @sm:bg-night">
       <Link
         href={`/posts/${post.slug}`}
         aria-label={post.title}
-        className="relative block aspect-[16/10] overflow-hidden @sm:aspect-[21/9]"
+        className="relative flex flex-col @sm:block @sm:aspect-[21/9]"
       >
-        {post.imageUrl ? (
-          <PostImage
-            imageUrl={post.imageUrl}
-            title={post.title}
-            accent={post.publication.accent}
-            topic={topic}
-            eager
-            className="absolute inset-0 h-full w-full"
-          />
-        ) : (
-          <CoverArt
-            title={post.title}
-            accent={post.publication.accent}
-            topic={topic}
-            className="absolute inset-0 h-full w-full"
-          />
-        )}
+        <div className="relative aspect-[16/10] w-full overflow-hidden @sm:absolute @sm:inset-0 @sm:aspect-auto">
+          {post.imageUrl ? (
+            <PostImage
+              imageUrl={post.imageUrl}
+              title={post.title}
+              accent={post.publication.accent}
+              topic={topic}
+              eager
+              className="absolute inset-0 h-full w-full"
+            />
+          ) : (
+            <CoverArt
+              title={post.title}
+              accent={post.publication.accent}
+              topic={topic}
+              className="absolute inset-0 h-full w-full"
+            />
+          )}
+        </div>
 
-        {/* Legibility scrim for the overlaid headline */}
-        <div className="pointer-events-none absolute inset-x-0 bottom-0 h-3/5 bg-gradient-to-t from-night/85 via-night/35 to-transparent" />
+        {/* Legibility scrim for the overlaid headline (@sm and up only) */}
+        <div className="pointer-events-none absolute inset-x-0 bottom-0 hidden h-3/5 bg-gradient-to-t from-night/85 via-night/35 to-transparent @sm:block" />
 
-        <div className="absolute left-4 top-4 flex flex-wrap items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2 px-4 pt-4 @sm:absolute @sm:left-4 @sm:top-4 @sm:px-0 @sm:pt-0">
           <span className="inline-flex items-center rounded bg-night px-2 py-1 text-[11px] font-semibold text-cream">
             Editor&apos;s pick
           </span>
@@ -55,8 +59,8 @@ export function FeaturedPostCard({ post }: { post: PostCardData }) {
           ) : null}
         </div>
 
-        <div className="absolute inset-x-0 bottom-0 p-4 @sm:p-6">
-          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-cream/85">
+        <div className="p-4 pt-3 @sm:absolute @sm:inset-x-0 @sm:bottom-0 @sm:p-6">
+          <p className="flex flex-wrap items-center gap-x-2 gap-y-1 text-[12px] font-medium text-muted @sm:text-cream/85">
             <PublicationMark
               name={post.publication.name}
               logoText={post.publication.logoText}
@@ -69,7 +73,7 @@ export function FeaturedPostCard({ post }: { post: PostCardData }) {
             <time dateTime={post.publishedAt}>{formatDate(post.publishedAt)}</time>
             {readTime ? <span>{readTime}</span> : null}
           </p>
-          <h2 className="mt-1.5 max-w-[820px] text-[22px] font-semibold leading-[1.12] tracking-[-0.02em] text-white decoration-white/60 underline-offset-[6px] group-hover:underline xs:text-[24px] @md:text-[34px]">
+          <h2 className="mt-1.5 max-w-[820px] text-[22px] font-semibold leading-[1.12] tracking-[-0.02em] text-ink decoration-ink/40 underline-offset-[6px] group-hover:underline xs:text-[24px] @sm:text-white @sm:decoration-white/60 @md:text-[34px]">
             {post.title}
           </h2>
           <p className="mt-2 hidden max-w-[640px] truncate text-[13px] leading-relaxed text-cream/75 @md:block">

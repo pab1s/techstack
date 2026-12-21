@@ -217,8 +217,18 @@ test.describe("Mobile layout", () => {
     expect(overflow).toBeLessThanOrEqual(1);
 
     await expect(page.getByRole("navigation", { name: "Mobile navigation" })).toBeVisible();
-    await page.getByRole("button", { name: "Open navigation menu" }).click();
+    await page
+      .getByRole("navigation", { name: "Mobile navigation" })
+      .getByRole("button", { name: "Menu" })
+      .click();
     const dialog = page.getByRole("dialog", { name: "Navigation menu" });
+    await expect(dialog).toBeVisible();
+    await page.keyboard.press("Escape");
+    await expect(dialog).toBeHidden();
+    await page
+      .getByRole("navigation", { name: "Mobile navigation" })
+      .getByRole("button", { name: "Menu" })
+      .click();
     await expect(dialog).toBeVisible();
     await dialog.getByRole("link", { name: "Topics" }).click();
     await expect(page).toHaveURL(/\/topics$/);
@@ -233,5 +243,44 @@ test.describe("Mobile layout", () => {
     await expect(page.locator("main article").first()).toBeVisible();
     const popOverflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
     expect(popOverflow).toBeLessThanOrEqual(1);
+  });
+
+  // Viewport budgets from docs/mobile-depuration-plan.md §3.3.
+  test("chrome fits its height and touch-target budgets on feeds", async ({ page }) => {
+    await page.goto("/latest");
+    await expect(page.locator("main article").first()).toBeVisible();
+
+    const budgets = await page.evaluate(() => {
+      const header = document.querySelector("header");
+      const nav = document.querySelector('nav[aria-label="Mobile navigation"]');
+      const firstArticle = document.querySelector("main article");
+      const chromeTargets = [
+        ...(header?.querySelectorAll("a, button") ?? []),
+        ...(nav?.querySelectorAll("a, button") ?? []),
+      ].map((el) => el.getBoundingClientRect().height);
+      return {
+        headerHeight: header?.getBoundingClientRect().height ?? 0,
+        navHeight: nav?.getBoundingClientRect().height ?? 0,
+        firstArticleTop: firstArticle?.getBoundingClientRect().top ?? 0,
+        minChromeTarget: Math.min(...chromeTargets),
+      };
+    });
+
+    expect(budgets.headerHeight).toBeLessThanOrEqual(53);
+    expect(budgets.navHeight).toBeLessThanOrEqual(53);
+    expect(budgets.firstArticleTop).toBeLessThanOrEqual(300);
+    expect(budgets.minChromeTarget).toBeGreaterThanOrEqual(40);
+  });
+});
+
+test.describe("Mobile layout (small phone)", () => {
+  test.use({ viewport: { width: 360, height: 740 } });
+
+  test("home fits a small phone without horizontal overflow", async ({ page }) => {
+    await page.goto("/");
+    await expect(page.locator("main article").first()).toBeVisible();
+    const overflow = await page.evaluate(() => document.documentElement.scrollWidth - window.innerWidth);
+    expect(overflow).toBeLessThanOrEqual(1);
+    await expect(page.getByRole("navigation", { name: "Mobile navigation" })).toBeVisible();
   });
 });

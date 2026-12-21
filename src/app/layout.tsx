@@ -53,6 +53,9 @@ export const viewport: Viewport = {
   ],
   width: "device-width",
   initialScale: 1,
+  // Required for env(safe-area-inset-*) to resolve on notched devices
+  // (MobileNav bottom padding); content clears cutouts via those insets.
+  viewportFit: "cover",
 };
 
 export default async function RootLayout({ children }: LayoutProps<"/">) {

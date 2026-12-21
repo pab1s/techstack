@@ -33,10 +33,11 @@ export const EXPLORE_NAV: NavItem[] = [
   { href: "/publications", label: "Publications", icon: Library },
 ];
 
+/** Primary (thumb-zone) destinations. Everything else — Latest, Topics,
+ * Publications, profile/theme — lives in the drawer behind the Menu tab. */
 export const MOBILE_NAV: NavItem[] = [
   { href: "/", label: "Home", icon: Home, exact: true },
   { href: "/popular", label: "Popular", icon: Flame },
   { href: "/following", label: "Following", icon: UsersRound },
-  { href: "/favorites", label: "Saved", icon: Bookmark },
-  { href: "/publications", label: "Explore", icon: Library },
+  { href: "/favorites", label: "Favorites", icon: Bookmark },
 ];
