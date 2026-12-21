@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T08:06:13.191Z",
+  "generatedAt": "2026-12-21T08:09:34.413Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -317,6 +317,29 @@
     },
     {
       "publicationSlug": "airbnb-tech",
+      "title": "Chronon, Airbnb’s ML feature platform, is now open source",
+      "excerpt": "A feature platform that offers observability and management tools, allows ML practitioners to use a variety of data sources, while handling…",
+      "author": "Varant Zanoyan",
+      "sourceUrl": "https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*KNHSmM_Zx6RuR8XDNSuEwA.jpeg",
+      "publishedAt": "2026-08-18T17:48:33.865Z",
+      "readingMinutes": 7,
+      "wordCount": 1478,
+      "hnPoints": 224,
+      "hnComments": 112,
+      "hnStoryId": "39971873",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=39971873",
+      "hnSubmittedAt": "2024-04-08T17:27:11.000Z",
+      "score": 448,
+      "topics": [
+        "culture",
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
       "title": "Viaduct 1.0 and the future of Airbnb’s data mesh",
       "excerpt": "Moving from an internal tool to a community-driven, production-ready data mesh.",
       "author": "Adam Miskiewicz",
@@ -450,6 +473,95 @@
     },
     {
       "publicationSlug": "airbnb-tech",
+      "title": "How Airbnb is moving 10x faster at scale with GraphQL and Apollo",
+      "excerpt": "Demystifying my GraphQL Summit talk",
+      "author": "Adam Neary",
+      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-is-moving-10x-faster-at-scale-with-graphql-and-apollo-aa4ec92d69e2",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-is-moving-10x-faster-at-scale-with-graphql-and-apollo-aa4ec92d69e2",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1072/1*-_KzHG5cPzyJDr7JmfsSkw.png",
+      "publishedAt": "2026-07-17T16:04:25.063Z",
+      "readingMinutes": 13,
+      "wordCount": 2754,
+      "hnPoints": 202,
+      "hnComments": 98,
+      "hnStoryId": "18887273",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=18887273",
+      "hnSubmittedAt": "2019-01-11T21:29:51.000Z",
+      "score": 398,
+      "topics": [
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "A deep dive into Airbnb’s server-driven UI system",
+      "excerpt": "How Airbnb ships features faster across web, iOS, and Android using a server-driven UI system named Ghost Platform 👻.",
+      "author": "Ryan Brooks",
+      "sourceUrl": "https://medium.com/airbnb-engineering/a-deep-dive-into-airbnbs-server-driven-ui-system-842244c5f5",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/a-deep-dive-into-airbnbs-server-driven-ui-system-842244c5f5",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1128/0*CedYKpSYMIGEiX7m",
+      "publishedAt": "2026-07-15T22:46:03.475Z",
+      "readingMinutes": 10,
+      "wordCount": 2262,
+      "hnPoints": 113,
+      "hnComments": 75,
+      "hnStoryId": "27707423",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=27707423",
+      "hnSubmittedAt": "2021-07-02T02:59:40.000Z",
+      "score": 263,
+      "topics": [
+        "frontend",
+        "backend",
+        "mobile"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Rethinking text resizing on web",
+      "excerpt": "By: Steven Bassett",
+      "author": "Steven Bassett",
+      "sourceUrl": "https://medium.com/airbnb-engineering/rethinking-text-resizing-on-web-1047b12d2881",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/rethinking-text-resizing-on-web-1047b12d2881",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*iM9vFw9B1-jUopP3lX1Swg.jpeg",
+      "publishedAt": "2026-07-15T16:21:19.448Z",
+      "readingMinutes": 10,
+      "wordCount": 2175,
+      "hnPoints": 259,
+      "hnComments": 165,
+      "hnStoryId": "40418591",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=40418591",
+      "hnSubmittedAt": "2024-05-20T18:36:53.000Z",
+      "score": 589,
+      "topics": [
+        "frontend",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Introducing Lottie",
+      "excerpt": "Our new open-source tool makes adding animation to native apps a snap.",
+      "author": "AirbnbEng",
+      "sourceUrl": "https://medium.com/airbnb-engineering/introducing-lottie-4ff4a0afac0e",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/introducing-lottie-4ff4a0afac0e",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*PASOqnDQksOLAFjE5jEAGg.png",
+      "publishedAt": "2026-07-14T17:44:46.505Z",
+      "readingMinutes": 5,
+      "wordCount": 1023,
+      "hnPoints": 643,
+      "hnComments": 97,
+      "hnStoryId": "13543927",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=13543927",
+      "hnSubmittedAt": "2017-02-01T19:15:42.000Z",
+      "score": 837,
+      "topics": [
+        "frontend",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
       "title": "Getting to Swift 3 at Airbnb",
       "excerpt": "By Chengyin Liu, Paul Kompfner, and Michael Bachand",
       "author": "Chengyin Liu",
@@ -472,6 +584,28 @@
     },
     {
       "publicationSlug": "airbnb-tech",
+      "title": "React Native at Airbnb",
+      "excerpt": "In 2016, we took a big bet on React Native. Two years later, we’re ready to share our experience with the world and show what’s next.",
+      "author": "Gabriel Peal",
+      "sourceUrl": "https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*P9Kc_EWojKpqfc1-_AhnSg.jpeg",
+      "publishedAt": "2026-07-14T17:20:36.042Z",
+      "readingMinutes": 3,
+      "wordCount": 722,
+      "hnPoints": 498,
+      "hnComments": 248,
+      "hnStoryId": "17348215",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=17348215",
+      "hnSubmittedAt": "2018-06-19T16:44:11.000Z",
+      "score": 994,
+      "topics": [
+        "mobile",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
       "title": "From weeks to a day: how we made LLM evaluation fast enough to iterate on",
       "excerpt": "Training an LLM is the easy part. The hard part is designing experiments and evaluations that you can trust enough to know whether the new…",
       "author": "Baharak Saberidokht",
@@ -490,6 +624,28 @@
       "topics": [
         "ai-ml",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Announcing Lottie 4.0 for iOS",
+      "excerpt": "A new rendering engine with significant performance improvements powered by Core Animation.",
+      "author": "Cal Stephens",
+      "sourceUrl": "https://medium.com/airbnb-engineering/announcing-lottie-4-0-for-ios-d4d226862a54",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/announcing-lottie-4-0-for-ios-d4d226862a54",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*Y4aQ-u0Mnh0S5b71sKr-Fg.jpeg",
+      "publishedAt": "2026-06-16T21:19:38.345Z",
+      "readingMinutes": 3,
+      "wordCount": 722,
+      "hnPoints": 280,
+      "hnComments": 117,
+      "hnStoryId": "33886673",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=33886673",
+      "hnSubmittedAt": "2022-12-06T20:37:33.000Z",
+      "score": 514,
+      "topics": [
+        "mobile",
+        "frontend"
       ]
     },
     {
@@ -649,6 +805,28 @@
     },
     {
       "publicationSlug": "airbnb-tech",
+      "title": "How Airbnb measures Listing Lifetime Value",
+      "excerpt": "A deep dive on the framework that lets us identify the most valuable listings for our guests.",
+      "author": "Carlos Sanchez Martinez",
+      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-measures-listing-lifetime-value-a603bf05142c",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-measures-listing-lifetime-value-a603bf05142c",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1200/0*JSoY6CDkTMQEFXgP",
+      "publishedAt": "2026-04-24T23:12:23.320Z",
+      "readingMinutes": 8,
+      "wordCount": 1651,
+      "hnPoints": 96,
+      "hnComments": 123,
+      "hnStoryId": "43545674",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=43545674",
+      "hnSubmittedAt": "2025-04-01T11:54:34.000Z",
+      "score": 342,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
       "title": "GraphQL data mocking at scale with LLMs and @generateMock",
       "excerpt": "How Airbnb combines GraphQL infra, product context, and LLMs to generate and maintain convincing, type-safe mock data using a new…",
       "author": "Michael Rebello",
@@ -668,6 +846,28 @@
         "ai-ml",
         "backend",
         "data"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "How Airbnb built “Wall” to prevent data bugs",
+      "excerpt": "Gaining trust in data with extensive data quality, accuracy, and anomaly checks.",
+      "author": "Subrata (Subu) Biswas",
+      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1200/0*LkY1dXWTna9PbJNJ",
+      "publishedAt": "2026-04-22T23:22:48.924Z",
+      "readingMinutes": 5,
+      "wordCount": 1103,
+      "hnPoints": 116,
+      "hnComments": 39,
+      "hnStoryId": "31426206",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=31426206",
+      "hnSubmittedAt": "2022-05-18T18:43:29.000Z",
+      "score": 194,
+      "topics": [
+        "data",
+        "ai-ml"
       ]
     },
     {
@@ -822,6 +1022,28 @@
       "topics": [
         "ai-ml",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Tracking the money",
+      "excerpt": "At Airbnb, the Payments team is responsible for everything related to moving money in Airbnb’s global marketplace. We build technology…",
+      "author": "Alice Liang",
+      "sourceUrl": "https://medium.com/airbnb-engineering/tracking-the-money-scaling-financial-reporting-at-airbnb-6d742b80f040",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/tracking-the-money-scaling-financial-reporting-at-airbnb-6d742b80f040",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:848/1*2F3AL1MjQLNFM39Lt5abjg.png",
+      "publishedAt": "2026-03-27T23:53:39.361Z",
+      "readingMinutes": 10,
+      "wordCount": 2128,
+      "hnPoints": 175,
+      "hnComments": 40,
+      "hnStoryId": "13889124",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=13889124",
+      "hnSubmittedAt": "2017-03-16T20:59:29.000Z",
+      "score": 255,
+      "topics": [
+        "product-design",
+        "ai-ml"
       ]
     },
     {
@@ -1444,28 +1666,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "How Airbnb measures Listing Lifetime Value",
-      "excerpt": "A deep dive on the framework that lets us identify the most valuable listings for our guests.",
-      "author": "Carlos Sanchez Martinez",
-      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-measures-listing-lifetime-value-a603bf05142c",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-measures-listing-lifetime-value-a603bf05142c",
-      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1200/0*JSoY6CDkTMQEFXgP",
-      "publishedAt": "2025-04-01T11:54:34.000Z",
-      "readingMinutes": 8,
-      "wordCount": 1651,
-      "hnPoints": 96,
-      "hnComments": 123,
-      "hnStoryId": "43545674",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=43545674",
-      "hnSubmittedAt": "2025-04-01T11:54:34.000Z",
-      "score": 342,
-      "topics": [
-        "ai-ml",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "Embedding-based retrieval for Airbnb search",
       "excerpt": "Our journey in applying embedding-based retrieval techniques to build an accurate and scalable candidate retrieval system for Airbnb Homes…",
       "author": "Huiji Gao",
@@ -1976,28 +2176,6 @@
     {
       "publicationSlug": "airbnb-tech",
       "title": "Rethinking text resizing on web",
-      "excerpt": "By: Steven Bassett",
-      "author": "Steven Bassett",
-      "sourceUrl": "https://medium.com/airbnb-engineering/rethinking-text-resizing-on-web-1047b12d2881",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/rethinking-text-resizing-on-web-1047b12d2881",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*iM9vFw9B1-jUopP3lX1Swg.jpeg",
-      "publishedAt": "2024-05-20T18:36:53.000Z",
-      "readingMinutes": 10,
-      "wordCount": 2175,
-      "hnPoints": 259,
-      "hnComments": 165,
-      "hnStoryId": "40418591",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=40418591",
-      "hnSubmittedAt": "2024-05-20T18:36:53.000Z",
-      "score": 589,
-      "topics": [
-        "frontend",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "Rethinking text resizing on web",
       "excerpt": "Airbnb has made significant strides in improving web accessibility for Hosts and guests who require larger text sizes.",
       "author": "Steven Bassett",
       "sourceUrl": "https://airbnb.tech/web/rethinking-text-resizing-on-web",
@@ -2102,29 +2280,6 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "systems",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "Chronon, Airbnb’s ML feature platform, is now open source",
-      "excerpt": "A feature platform that offers observability and management tools, allows ML practitioners to use a variety of data sources, while handling…",
-      "author": "Varant Zanoyan",
-      "sourceUrl": "https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/chronon-airbnbs-ml-feature-platform-is-now-open-source-d9c4dba859e8",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*KNHSmM_Zx6RuR8XDNSuEwA.jpeg",
-      "publishedAt": "2024-04-08T17:27:11.000Z",
-      "readingMinutes": 7,
-      "wordCount": 1478,
-      "hnPoints": 224,
-      "hnComments": 112,
-      "hnStoryId": "39971873",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=39971873",
-      "hnSubmittedAt": "2024-04-08T17:27:11.000Z",
-      "score": 448,
-      "topics": [
-        "culture",
         "systems",
         "ai-ml"
       ]
@@ -2816,28 +2971,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "Announcing Lottie 4.0 for iOS",
-      "excerpt": "A new rendering engine with significant performance improvements powered by Core Animation.",
-      "author": "Cal Stephens",
-      "sourceUrl": "https://medium.com/airbnb-engineering/announcing-lottie-4-0-for-ios-d4d226862a54",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/announcing-lottie-4-0-for-ios-d4d226862a54",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*Y4aQ-u0Mnh0S5b71sKr-Fg.jpeg",
-      "publishedAt": "2022-12-06T20:37:33.000Z",
-      "readingMinutes": 3,
-      "wordCount": 722,
-      "hnPoints": 280,
-      "hnComments": 117,
-      "hnStoryId": "33886673",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=33886673",
-      "hnSubmittedAt": "2022-12-06T20:37:33.000Z",
-      "score": 514,
-      "topics": [
-        "mobile",
-        "frontend"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "Mussel — Airbnb’s key-value store for derived data",
       "excerpt": "How Airbnb built a persistent, high availability and low latency key-value storage engine for accessing derived data from offline and…",
       "author": "Shouyan guo",
@@ -3129,28 +3262,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "How Airbnb built “Wall” to prevent data bugs",
-      "excerpt": "Gaining trust in data with extensive data quality, accuracy, and anomaly checks.",
-      "author": "Subrata (Subu) Biswas",
-      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-built-wall-to-prevent-data-bugs-ad1b081d6e8f",
-      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1200/0*LkY1dXWTna9PbJNJ",
-      "publishedAt": "2022-05-18T18:43:29.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1103,
-      "hnPoints": 116,
-      "hnComments": 39,
-      "hnStoryId": "31426206",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=31426206",
-      "hnSubmittedAt": "2022-05-18T18:43:29.000Z",
-      "score": 194,
-      "topics": [
-        "data",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "Measuring latency overhead with own time",
       "excerpt": "By: Jimmy O’Neill",
       "author": "Jimmy O’Neill",
@@ -3258,29 +3369,6 @@
       "topics": [
         "ai-ml",
         "product-design"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "A deep dive into Airbnb’s server-driven UI system",
-      "excerpt": "How Airbnb ships features faster across web, iOS, and Android using a server-driven UI system named Ghost Platform 👻.",
-      "author": "Ryan Brooks",
-      "sourceUrl": "https://medium.com/airbnb-engineering/a-deep-dive-into-airbnbs-server-driven-ui-system-842244c5f5",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/a-deep-dive-into-airbnbs-server-driven-ui-system-842244c5f5",
-      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:1128/0*CedYKpSYMIGEiX7m",
-      "publishedAt": "2021-07-02T02:59:40.000Z",
-      "readingMinutes": 10,
-      "wordCount": 2262,
-      "hnPoints": 113,
-      "hnComments": 75,
-      "hnStoryId": "27707423",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=27707423",
-      "hnSubmittedAt": "2021-07-02T02:59:40.000Z",
-      "score": 263,
-      "topics": [
-        "frontend",
-        "backend",
-        "mobile"
       ]
     },
     {
@@ -3967,28 +4055,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "How Airbnb is moving 10x faster at scale with GraphQL and Apollo",
-      "excerpt": "Demystifying my GraphQL Summit talk",
-      "author": "Adam Neary",
-      "sourceUrl": "https://medium.com/airbnb-engineering/how-airbnb-is-moving-10x-faster-at-scale-with-graphql-and-apollo-aa4ec92d69e2",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/how-airbnb-is-moving-10x-faster-at-scale-with-graphql-and-apollo-aa4ec92d69e2",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1072/1*-_KzHG5cPzyJDr7JmfsSkw.png",
-      "publishedAt": "2019-01-11T21:29:51.000Z",
-      "readingMinutes": 13,
-      "wordCount": 2754,
-      "hnPoints": 202,
-      "hnComments": 98,
-      "hnStoryId": "18887273",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=18887273",
-      "hnSubmittedAt": "2019-01-11T21:29:51.000Z",
-      "score": 398,
-      "topics": [
-        "backend",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "Beyond “How May I Help you? “",
       "excerpt": "How we used sequence models and LSTM networks to create suggested responses for our customer service agents",
       "author": "Cindy Chen",
@@ -4225,28 +4291,6 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=17349058",
       "hnSubmittedAt": "2018-06-19T18:18:08.000Z",
       "score": 3,
-      "topics": [
-        "mobile",
-        "frontend"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "React Native at Airbnb",
-      "excerpt": "In 2016, we took a big bet on React Native. Two years later, we’re ready to share our experience with the world and show what’s next.",
-      "author": "Gabriel Peal",
-      "sourceUrl": "https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/react-native-at-airbnb-f95aa460be1c",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*P9Kc_EWojKpqfc1-_AhnSg.jpeg",
-      "publishedAt": "2018-06-19T16:44:11.000Z",
-      "readingMinutes": 3,
-      "wordCount": 722,
-      "hnPoints": 498,
-      "hnComments": 248,
-      "hnStoryId": "17348215",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=17348215",
-      "hnSubmittedAt": "2018-06-19T16:44:11.000Z",
-      "score": 994,
       "topics": [
         "mobile",
         "frontend"
@@ -4673,28 +4717,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "Tracking the money",
-      "excerpt": "At Airbnb, the Payments team is responsible for everything related to moving money in Airbnb’s global marketplace. We build technology…",
-      "author": "Alice Liang",
-      "sourceUrl": "https://medium.com/airbnb-engineering/tracking-the-money-scaling-financial-reporting-at-airbnb-6d742b80f040",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/tracking-the-money-scaling-financial-reporting-at-airbnb-6d742b80f040",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:848/1*2F3AL1MjQLNFM39Lt5abjg.png",
-      "publishedAt": "2017-03-16T20:59:29.000Z",
-      "readingMinutes": 10,
-      "wordCount": 2128,
-      "hnPoints": 175,
-      "hnComments": 40,
-      "hnStoryId": "13889124",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=13889124",
-      "hnSubmittedAt": "2017-03-16T20:59:29.000Z",
-      "score": 255,
-      "topics": [
-        "product-design",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "Superset: Scaling Data Access and Visual Insights at Airbnb",
       "excerpt": "By Alanna Scott, Bogdan Kyryliuk, Eli Brumbaugh, Jeff Feng, Max Beauchemin and Vera Liu",
       "author": "Jeff Feng",
@@ -4714,28 +4736,6 @@
         "data",
         "product-design",
         "systems"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "Introducing Lottie",
-      "excerpt": "Our new open-source tool makes adding animation to native apps a snap.",
-      "author": "AirbnbEng",
-      "sourceUrl": "https://medium.com/airbnb-engineering/introducing-lottie-4ff4a0afac0e",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/introducing-lottie-4ff4a0afac0e",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*PASOqnDQksOLAFjE5jEAGg.png",
-      "publishedAt": "2017-02-01T19:15:42.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1023,
-      "hnPoints": 643,
-      "hnComments": 97,
-      "hnStoryId": "13543927",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=13543927",
-      "hnSubmittedAt": "2017-02-01T19:15:42.000Z",
-      "score": 837,
-      "topics": [
-        "frontend",
-        "ai-ml"
       ]
     },
     {
@@ -6032,28 +6032,6 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "apple-machine-learning",
-      "title": "Attention to Mamba: A Recipe for Cross-Architecture Distillation",
-      "excerpt": "State Space Models (SSMs) such as Mamba have become a popular alternative to Transformer models, due to their reduced memory consumption and…",
-      "author": null,
-      "sourceUrl": "https://machinelearning.apple.com/research/attention-mamba-distillation",
-      "canonicalUrl": "https://machinelearning.apple.com/research/attention-mamba-distillation",
-      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "publishedAt": "2026-11-10T19:44:04.180Z",
-      "readingMinutes": 2,
-      "wordCount": 469,
-      "hnPoints": 78,
-      "hnComments": 5,
-      "hnStoryId": "50453171",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50453171",
-      "hnSubmittedAt": "2026-11-11T13:29:46.000Z",
-      "score": 88,
       "topics": [
         "ai-ml",
         "systems"
@@ -9718,6 +9696,28 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
+      "title": "Normalizing Flows are Capable Generative Models",
+      "excerpt": "Normalizing Flows (NFs) are likelihood-based models for continuous inputs. They have demonstrated promising results on both density…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/normalizing-flows",
+      "canonicalUrl": "https://machinelearning.apple.com/research/normalizing-flows",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2026-05-06T12:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 376,
+      "hnPoints": 169,
+      "hnComments": 43,
+      "hnStoryId": "44400105",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=44400105",
+      "hnSubmittedAt": "2025-06-27T20:50:10.000Z",
+      "score": 255,
       "topics": [
         "ai-ml",
         "systems"
@@ -14359,28 +14359,6 @@
     },
     {
       "publicationSlug": "apple-machine-learning",
-      "title": "Apple Intelligence Foundation Language Models Tech Report 2025",
-      "excerpt": "We introduce two multilingual, multimodal foundation language models that power Apple Intelligence features across Apple devices and…",
-      "author": null,
-      "sourceUrl": "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025",
-      "canonicalUrl": "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025",
-      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "publishedAt": "2025-08-27T21:08:48.998Z",
-      "readingMinutes": 2,
-      "wordCount": 423,
-      "hnPoints": 242,
-      "hnComments": 204,
-      "hnStoryId": "44596275",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=44596275",
-      "hnSubmittedAt": "2025-07-17T18:09:59.000Z",
-      "score": 650,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "apple-machine-learning",
       "title": "SlowFast-LLaVA-1.5: A Family of Token-Efficient Video Large Language Models for Long-Form Video Understanding",
       "excerpt": "We introduce SlowFast-LLaVA-1.5 (abbreviated as SF-LLaVA-1.5), a family of video large language models (LLMs) offering a token-efficient…",
       "author": null,
@@ -15548,6 +15526,28 @@
     },
     {
       "publicationSlug": "apple-machine-learning",
+      "title": "Attention to Mamba: A Recipe for Cross-Architecture Distillation",
+      "excerpt": "State Space Models (SSMs) such as Mamba have become a popular alternative to Transformer models, due to their reduced memory consumption and…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/attention-mamba-distillation",
+      "canonicalUrl": "https://machinelearning.apple.com/research/attention-mamba-distillation",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2025-07-04T12:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 469,
+      "hnPoints": 78,
+      "hnComments": 5,
+      "hnStoryId": "50453171",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50453171",
+      "hnSubmittedAt": "2026-11-11T13:29:46.000Z",
+      "score": 88,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
       "title": "Understanding Input Selectivity in Mamba",
       "excerpt": "State-Space Models (SSMs), and particularly Mamba, have recently emerged as a promising alternative to Transformers. Mamba introduces input…",
       "author": null,
@@ -15924,28 +15924,6 @@
     },
     {
       "publicationSlug": "apple-machine-learning",
-      "title": "Normalizing Flows are Capable Generative Models",
-      "excerpt": "Normalizing Flows (NFs) are likelihood-based models for continuous inputs. They have demonstrated promising results on both density…",
-      "author": null,
-      "sourceUrl": "https://machinelearning.apple.com/research/normalizing-flows",
-      "canonicalUrl": "https://machinelearning.apple.com/research/normalizing-flows",
-      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "publishedAt": "2025-06-20T13:46:12.211Z",
-      "readingMinutes": 2,
-      "wordCount": 376,
-      "hnPoints": 169,
-      "hnComments": 43,
-      "hnStoryId": "44400105",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=44400105",
-      "hnSubmittedAt": "2025-06-27T20:50:10.000Z",
-      "score": 255,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "apple-machine-learning",
       "title": "Aligning LLMs by Predicting Preferences from User Writing Samples",
       "excerpt": "Accommodating human preferences is essential for creating aligned LLM agents that deliver personalized and effective interactions. Recent…",
       "author": null,
@@ -16119,6 +16097,28 @@
       "topics": [
         "ai-ml",
         "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
+      "title": "Apple Intelligence Foundation Language Models Tech Report 2025",
+      "excerpt": "We introduce two multilingual, multimodal foundation language models that power Apple Intelligence features across Apple devices and…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025",
+      "canonicalUrl": "https://machinelearning.apple.com/research/apple-foundation-models-tech-report-2025",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2025-06-09T12:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 423,
+      "hnPoints": 242,
+      "hnComments": 204,
+      "hnStoryId": "44596275",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=44596275",
+      "hnSubmittedAt": "2025-07-17T18:09:59.000Z",
+      "score": 650,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -17393,28 +17393,6 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "apple-machine-learning",
-      "title": "SeedLM: Compressing LLM Weights into Seeds of Pseudo-Random Generators",
-      "excerpt": "Large Language Models (LLMs) have transformed natural language processing, but face significant challenges in widespread deployment due to…",
-      "author": null,
-      "sourceUrl": "https://machinelearning.apple.com/research/seedlm-compressing",
-      "canonicalUrl": "https://machinelearning.apple.com/research/seedlm-compressing",
-      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "publishedAt": "2025-04-04T15:43:44.534Z",
-      "readingMinutes": 2,
-      "wordCount": 385,
-      "hnPoints": 171,
-      "hnComments": 36,
-      "hnStoryId": "43599967",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=43599967",
-      "hnSubmittedAt": "2025-04-06T08:53:41.000Z",
-      "score": 243,
       "topics": [
         "ai-ml",
         "systems"
@@ -18895,28 +18873,6 @@
       "topics": [
         "ai-ml",
         "systems"
-      ]
-    },
-    {
-      "publicationSlug": "apple-machine-learning",
-      "title": "ELEGNT: Expressive and Functional Movement Design for Non-Anthropomorphic Robot",
-      "excerpt": "Nonverbal behaviors such as posture, gestures, and gaze are essential for conveying internal states, both consciously and unconsciously, in…",
-      "author": null,
-      "sourceUrl": "https://machinelearning.apple.com/research/elegnt-expressive-functional-movement",
-      "canonicalUrl": "https://machinelearning.apple.com/research/elegnt-expressive-functional-movement",
-      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
-      "publishedAt": "2025-02-11T00:18:57.911Z",
-      "readingMinutes": 2,
-      "wordCount": 351,
-      "hnPoints": 72,
-      "hnComments": 19,
-      "hnStoryId": "42965816",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=42965816",
-      "hnSubmittedAt": "2025-02-06T19:47:10.000Z",
-      "score": 110,
-      "topics": [
-        "product-design",
-        "ai-ml"
       ]
     },
     {
@@ -32714,6 +32670,28 @@
     },
     {
       "publicationSlug": "apple-machine-learning",
+      "title": "ELEGNT: Expressive and Functional Movement Design for Non-Anthropomorphic Robot",
+      "excerpt": "Nonverbal behaviors such as posture, gestures, and gaze are essential for conveying internal states, both consciously and unconsciously, in…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/elegnt-expressive-functional-movement",
+      "canonicalUrl": "https://machinelearning.apple.com/research/elegnt-expressive-functional-movement",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2024-12-17T12:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 351,
+      "hnPoints": 72,
+      "hnComments": 19,
+      "hnStoryId": "42965816",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=42965816",
+      "hnSubmittedAt": "2025-02-06T19:47:10.000Z",
+      "score": 110,
+      "topics": [
+        "product-design",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
       "title": "Personalizing Health and Fitness with Hybrid Modeling",
       "excerpt": "Recent research has explored clinical monitoring, cardiovascular events, and even clinical lab values from wearables data. As adoption…",
       "author": null,
@@ -32820,6 +32798,28 @@
       "topics": [
         "product-design",
         "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
+      "title": "SeedLM: Compressing LLM Weights into Seeds of Pseudo-Random Generators",
+      "excerpt": "Large Language Models (LLMs) have transformed natural language processing, but face significant challenges in widespread deployment due to…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/seedlm-compressing",
+      "canonicalUrl": "https://machinelearning.apple.com/research/seedlm-compressing",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2024-09-27T12:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 385,
+      "hnPoints": 171,
+      "hnComments": 36,
+      "hnStoryId": "43599967",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=43599967",
+      "hnSubmittedAt": "2025-04-06T08:53:41.000Z",
+      "score": 243,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -216038,7 +216038,7 @@
       "sourceUrl": "https://discord.com/blog/safer-for-teens-same-discord-for-adults",
       "canonicalUrl": "https://discord.com/blog/safer-for-teens-same-discord-for-adults",
       "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/67d0c4e0932bb59c7f6271e5_2024_10_DiscordBlog_UsingDiscord-1.png",
-      "publishedAt": "2026-11-06T00:00:00.000Z",
+      "publishedAt": "2026-11-05T23:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 794,
       "hnPoints": 123,
@@ -216296,6 +216296,28 @@
     },
     {
       "publicationSlug": "discord-engineering",
+      "title": "How Discord Stores Trillions of Messages",
+      "excerpt": "Engineer Bo Ingram shares insight into how Discord shoulders its traffic and provides a platform for our users to communicate.",
+      "author": "Bo Ingram",
+      "sourceUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
+      "canonicalUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/640658a746a8ce16d18f27ac_027_Header.png",
+      "publishedAt": "2026-06-02T22:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 495,
+      "hnPoints": 435,
+      "hnComments": 234,
+      "hnStoryId": "41683293",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=41683293",
+      "hnSubmittedAt": "2024-09-28T22:07:43.000Z",
+      "score": 903,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
       "title": "How Discord Automates ScyllaDB Clusters at Scale",
       "excerpt": "You've been asked to stand up a brand-new database cluster, meaning a whole day of configuring dozens of nodes, validating replication, wiring up dual-write pipelines… what if this whole ordeal took less than two hours? This is how we got ourselves into this exact mess, and how we made our way out of it.",
       "author": "Peter French",
@@ -216401,6 +216423,28 @@
       "score": 18,
       "topics": [
         "culture",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Stores Billions of Messages",
+      "excerpt": "We decided early on to store all chat history forever so users can come back at any time and have their data available. This is a lot of data: how do we do it?",
+      "author": "Stanislav Vishnevskiy",
+      "sourceUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
+      "canonicalUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/612414349957074a5778efc4_1_8eA5bgAG9NmCJshhccMhZQ.png",
+      "publishedAt": "2026-01-20T23:00:00.000Z",
+      "readingMinutes": 8,
+      "wordCount": 1756,
+      "hnPoints": 204,
+      "hnComments": 73,
+      "hnStoryId": "32606553",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32606553",
+      "hnSubmittedAt": "2022-08-26T12:33:23.000Z",
+      "score": 350,
+      "topics": [
+        "data",
         "systems"
       ]
     },
@@ -216583,28 +216627,6 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "How Discord Reduced Websocket Traffic by 40%",
-      "excerpt": "How we rolled out zstandard and other improvements across our gateway cluster to reduce the amount of bandwidth that’s used by our clients.",
-      "author": "Austin Whyte",
-      "sourceUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
-      "canonicalUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66eb613c599add632ab1fbcb_image1.png",
-      "publishedAt": "2025-02-27T00:00:00.000Z",
-      "readingMinutes": 7,
-      "wordCount": 1506,
-      "hnPoints": 174,
-      "hnComments": 115,
-      "hnStoryId": "41604267",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=41604267",
-      "hnSubmittedAt": "2024-09-20T18:09:15.000Z",
-      "score": 404,
-      "topics": [
-        "systems",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
       "title": "Captivate Your Community with Stage Channels",
       "excerpt": "Stage channels are a new type of channel available for Community servers that allow you to share a focused conversation with select individuals to an audience of listeners. Now it’s easier to understand who’s the focus of the conversation and who’s waiting for their turn to speak.",
       "author": "Nelly",
@@ -216671,6 +216693,50 @@
     },
     {
       "publicationSlug": "discord-engineering",
+      "title": "An Exciting Update to Discord for Android",
+      "excerpt": "Starting today, Discord for Android is getting a major overhaul that brings significant improvements in the quality of the mobile experience.",
+      "author": "Clyde",
+      "sourceUrl": "https://discord.com/blog/android-react-native-framework-update",
+      "canonicalUrl": "https://discord.com/blog/android-react-native-framework-update",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/627c1b4c6ee1e643be45d12d_image1.png",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 530,
+      "hnPoints": 60,
+      "hnComments": 78,
+      "hnStoryId": "32310392",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32310392",
+      "hnSubmittedAt": "2022-08-01T18:41:57.000Z",
+      "score": 216,
+      "topics": [
+        "mobile",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "Forum Channels: A Space for Organized Conversations",
+      "excerpt": "We’re excited to roll out a new way to help your community server hold organized, meaningful conversations without drowning each other out: Forum Channels.",
+      "author": "Clyde",
+      "sourceUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
+      "canonicalUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/631bbb77ff041e9b9bcd8505_UZEzk_N4.jpeg",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": 602,
+      "hnPoints": 249,
+      "hnComments": 230,
+      "hnStoryId": "32839626",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32839626",
+      "hnSubmittedAt": "2022-09-14T16:36:24.000Z",
+      "score": 709,
+      "topics": [
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
       "title": "How Discord Creates Insights from Trillions of Data Points",
       "excerpt": "This is the story of how we turned petabytes of raw data into a structured data warehouse and the system we built to maintain it, internally referred to as Derived.",
       "author": "Daniel Meas",
@@ -216689,6 +216755,72 @@
       "topics": [
         "data",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Reduced Websocket Traffic by 40%",
+      "excerpt": "How we rolled out zstandard and other improvements across our gateway cluster to reduce the amount of bandwidth that’s used by our clients.",
+      "author": "Austin Whyte",
+      "sourceUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
+      "canonicalUrl": "https://discord.com/blog/how-discord-reduced-websocket-traffic-by-40-percent",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/66eb613c599add632ab1fbcb_image1.png",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 7,
+      "wordCount": 1506,
+      "hnPoints": 174,
+      "hnComments": 115,
+      "hnStoryId": "41604267",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=41604267",
+      "hnSubmittedAt": "2024-09-20T18:09:15.000Z",
+      "score": 404,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Rolled Out Yubikeys for All Employees",
+      "excerpt": "We had a number of challenges to overcome in pushing for Discord to adopt WebAuthn internally.",
+      "author": "Alex Toombs",
+      "sourceUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
+      "canonicalUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64c41f102044065060fc0610_Engineering%20-%201.png",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 534,
+      "hnPoints": 84,
+      "hnComments": 89,
+      "hnStoryId": "37021769",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=37021769",
+      "hnSubmittedAt": "2023-08-06T13:36:35.000Z",
+      "score": 262,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
+      "title": "How Discord Supercharges Network Disks for Extreme Low Latency",
+      "excerpt": "Learn how Discord optimizes its platform to respond to the high frequency of queries for all types of content and data as quickly as possible.",
+      "author": "Glen Oakley",
+      "sourceUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
+      "canonicalUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/62fa96e012a1658e5e213eb5_Untitled.png",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 8,
+      "wordCount": 1799,
+      "hnPoints": 551,
+      "hnComments": 215,
+      "hnStoryId": "32474093",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=32474093",
+      "hnSubmittedAt": "2022-08-15T19:24:21.000Z",
+      "score": 981,
+      "topics": [
+        "systems",
+        "data"
       ]
     },
     {
@@ -216715,24 +216847,24 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "How Discord Stores Trillions of Messages",
-      "excerpt": "Engineer Bo Ingram shares insight into how Discord shoulders its traffic and provides a platform for our users to communicate.",
-      "author": "Bo Ingram",
-      "sourceUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
-      "canonicalUrl": "https://discord.com/blog/how-discord-stores-trillions-of-messages",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/640658a746a8ce16d18f27ac_027_Header.png",
-      "publishedAt": "2024-09-28T22:07:43.000Z",
-      "readingMinutes": 2,
-      "wordCount": 495,
-      "hnPoints": 435,
-      "hnComments": 234,
-      "hnStoryId": "41683293",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=41683293",
-      "hnSubmittedAt": "2024-09-28T22:07:43.000Z",
-      "score": 903,
+      "title": "Why Discord is switching from Go to Rust",
+      "excerpt": "This post explains why Rust made sense for Discord to reimplement: how it was done, and the resulting performance improvements.",
+      "author": "Jesse Howarth",
+      "sourceUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
+      "canonicalUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611ed6b3ff0df3e75a6b3c28_1_BYeVEgTVQia4MD5LSLoUlA.png",
+      "publishedAt": "2025-02-26T23:00:00.000Z",
+      "readingMinutes": 9,
+      "wordCount": 2031,
+      "hnPoints": 77,
+      "hnComments": 59,
+      "hnStoryId": "31019234",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=31019234",
+      "hnSubmittedAt": "2022-04-13T19:38:40.000Z",
+      "score": 195,
       "topics": [
-        "systems",
-        "backend"
+        "backend",
+        "systems"
       ]
     },
     {
@@ -217023,28 +217155,6 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "How Discord Rolled Out Yubikeys for All Employees",
-      "excerpt": "We had a number of challenges to overcome in pushing for Discord to adopt WebAuthn internally.",
-      "author": "Alex Toombs",
-      "sourceUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
-      "canonicalUrl": "https://discord.com/blog/how-discord-rolled-out-yubikeys-for-all-employees",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/64c41f102044065060fc0610_Engineering%20-%201.png",
-      "publishedAt": "2023-08-06T13:36:35.000Z",
-      "readingMinutes": 2,
-      "wordCount": 534,
-      "hnPoints": 84,
-      "hnComments": 89,
-      "hnStoryId": "37021769",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=37021769",
-      "hnSubmittedAt": "2023-08-06T13:36:35.000Z",
-      "score": 262,
-      "topics": [
-        "systems",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
       "title": "Stay Connected With Your Teen Using Discord’s Family Center",
       "excerpt": "Discord's Family Center is a new opt-in tool that makes it easy for teens to keep their parents and guardians informed about their Discord activity while respecting their autonomy.",
       "author": "Discord Safety",
@@ -217221,50 +217331,6 @@
     },
     {
       "publicationSlug": "discord-engineering",
-      "title": "Forum Channels: A Space for Organized Conversations",
-      "excerpt": "We’re excited to roll out a new way to help your community server hold organized, meaningful conversations without drowning each other out: Forum Channels.",
-      "author": "Clyde",
-      "sourceUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
-      "canonicalUrl": "https://discord.com/blog/forum-channels-space-for-organized-conversation",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/631bbb77ff041e9b9bcd8505_UZEzk_N4.jpeg",
-      "publishedAt": "2022-09-14T16:36:24.000Z",
-      "readingMinutes": 3,
-      "wordCount": 602,
-      "hnPoints": 249,
-      "hnComments": 230,
-      "hnStoryId": "32839626",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32839626",
-      "hnSubmittedAt": "2022-09-14T16:36:24.000Z",
-      "score": 709,
-      "topics": [
-        "backend",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "How Discord Stores Billions of Messages",
-      "excerpt": "We decided early on to store all chat history forever so users can come back at any time and have their data available. This is a lot of data: how do we do it?",
-      "author": "Stanislav Vishnevskiy",
-      "sourceUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
-      "canonicalUrl": "https://discord.com/blog/how-discord-stores-billions-of-messages",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/612414349957074a5778efc4_1_8eA5bgAG9NmCJshhccMhZQ.png",
-      "publishedAt": "2022-08-26T12:33:23.000Z",
-      "readingMinutes": 8,
-      "wordCount": 1756,
-      "hnPoints": 204,
-      "hnComments": 73,
-      "hnStoryId": "32606553",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32606553",
-      "hnSubmittedAt": "2022-08-26T12:33:23.000Z",
-      "score": 350,
-      "topics": [
-        "data",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
       "title": "Using Machine Learning to Build a Delightful Notification Experience",
       "excerpt": "Today, we’re talking with Discord’s Machine Learning team to share what they’ve found to work successfully and the problems they’ve encountered in the process.",
       "author": "Gaurav Chakravorty",
@@ -217305,72 +217371,6 @@
       "topics": [
         "systems",
         "backend"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "How Discord Supercharges Network Disks for Extreme Low Latency",
-      "excerpt": "Learn how Discord optimizes its platform to respond to the high frequency of queries for all types of content and data as quickly as possible.",
-      "author": "Glen Oakley",
-      "sourceUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
-      "canonicalUrl": "https://discord.com/blog/how-discord-supercharges-network-disks-for-extreme-low-latency",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/62fa96e012a1658e5e213eb5_Untitled.png",
-      "publishedAt": "2022-08-15T19:24:21.000Z",
-      "readingMinutes": 8,
-      "wordCount": 1799,
-      "hnPoints": 551,
-      "hnComments": 215,
-      "hnStoryId": "32474093",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32474093",
-      "hnSubmittedAt": "2022-08-15T19:24:21.000Z",
-      "score": 981,
-      "topics": [
-        "systems",
-        "data"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "An Exciting Update to Discord for Android",
-      "excerpt": "Starting today, Discord for Android is getting a major overhaul that brings significant improvements in the quality of the mobile experience.",
-      "author": "Clyde",
-      "sourceUrl": "https://discord.com/blog/android-react-native-framework-update",
-      "canonicalUrl": "https://discord.com/blog/android-react-native-framework-update",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/627c1b4c6ee1e643be45d12d_image1.png",
-      "publishedAt": "2022-08-01T18:41:57.000Z",
-      "readingMinutes": 2,
-      "wordCount": 530,
-      "hnPoints": 60,
-      "hnComments": 78,
-      "hnStoryId": "32310392",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=32310392",
-      "hnSubmittedAt": "2022-08-01T18:41:57.000Z",
-      "score": 216,
-      "topics": [
-        "mobile",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "discord-engineering",
-      "title": "Why Discord is switching from Go to Rust",
-      "excerpt": "This post explains why Rust made sense for Discord to reimplement: how it was done, and the resulting performance improvements.",
-      "author": "Jesse Howarth",
-      "sourceUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
-      "canonicalUrl": "https://discord.com/blog/why-discord-is-switching-from-go-to-rust",
-      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/611ed6b3ff0df3e75a6b3c28_1_BYeVEgTVQia4MD5LSLoUlA.png",
-      "publishedAt": "2022-04-13T19:38:40.000Z",
-      "readingMinutes": 9,
-      "wordCount": 2031,
-      "hnPoints": 77,
-      "hnComments": 59,
-      "hnStoryId": "31019234",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=31019234",
-      "hnSubmittedAt": "2022-04-13T19:38:40.000Z",
-      "score": 195,
-      "topics": [
-        "backend",
-        "systems"
       ]
     },
     {
@@ -315612,12 +315612,12 @@
       "publishedAt": "2026-12-18T16:53:57.000Z",
       "readingMinutes": 3,
       "wordCount": null,
-      "hnPoints": 0,
+      "hnPoints": 2,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "50982354",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50982354",
+      "hnSubmittedAt": "2026-12-20T22:07:49.000Z",
+      "score": 2,
       "topics": [
         "ai-ml",
         "product-design"
@@ -315876,12 +315876,12 @@
       "publishedAt": "2026-11-13T20:47:18.000Z",
       "readingMinutes": 3,
       "wordCount": null,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 215,
+      "hnComments": 50,
+      "hnStoryId": "50496811",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50496811",
+      "hnSubmittedAt": "2026-11-14T13:20:43.000Z",
+      "score": 315,
       "topics": [
         "ai-ml",
         "systems"
@@ -318141,28 +318141,6 @@
     },
     {
       "publicationSlug": "google-research",
-      "title": "A low-carbon computing platform from your retired phones",
-      "excerpt": "With support from Google, Researchers at the University of California San Diego are building a useful second-life for consumer smartphones.",
-      "author": null,
-      "sourceUrl": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones",
-      "canonicalUrl": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones",
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2026-06-24T00:00:00.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1001,
-      "hnPoints": 323,
-      "hnComments": 170,
-      "hnStoryId": "48515336",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=48515336",
-      "hnSubmittedAt": "2026-06-13T09:38:32.000Z",
-      "score": 663,
-      "topics": [
-        "systems",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "google-research",
       "title": "Four ways Google Research scientists have been using Empirical Research Assistance",
       "excerpt": "Since introducing Empirical Research Assistance in the fall, Google Research scientists have been using it to address real-world applications in epidemiology, cosmology, atmospheric monitoring, and neuroscience, providing a hint of AI’s transformational capabilities to accelerate scientific discoveries.",
       "author": null,
@@ -318203,6 +318181,28 @@
       "topics": [
         "ai-ml",
         "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
+      "title": "A low-carbon computing platform from your retired phones",
+      "excerpt": "With support from Google, Researchers at the University of California San Diego are building a useful second-life for consumer smartphones.",
+      "author": null,
+      "sourceUrl": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones",
+      "canonicalUrl": "https://research.google/blog/a-low-carbon-computing-platform-from-your-retired-phones",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "publishedAt": "2026-06-12T12:00:00.000Z",
+      "readingMinutes": 5,
+      "wordCount": 1001,
+      "hnPoints": 323,
+      "hnComments": 170,
+      "hnStoryId": "48515336",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=48515336",
+      "hnSubmittedAt": "2026-06-13T09:38:32.000Z",
+      "score": 663,
+      "topics": [
+        "systems",
+        "ai-ml"
       ]
     },
     {
@@ -318765,7 +318765,7 @@
       "sourceUrl": "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression",
       "canonicalUrl": "https://research.google/blog/turboquant-redefining-ai-efficiency-with-extreme-compression",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2026-03-25T00:00:00.000Z",
+      "publishedAt": "2026-03-24T12:00:00.000Z",
       "readingMinutes": 6,
       "wordCount": 1356,
       "hnPoints": 576,
@@ -319336,28 +319336,6 @@
     },
     {
       "publicationSlug": "google-research",
-      "title": "Learn Your Way: Reimagining textbooks with generative AI",
-      "excerpt": "New research into GenAI in education demonstrates a novel approach to reimagining textbooks that led to improved learning outcomes in a recent study. The research comes to life in our interactive experience, Learn Your Way, now available on Google Labs.",
-      "author": null,
-      "sourceUrl": "https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai",
-      "canonicalUrl": "https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai",
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2026-01-21T00:00:00.000Z",
-      "readingMinutes": 6,
-      "wordCount": 1381,
-      "hnPoints": 359,
-      "hnComments": 236,
-      "hnStoryId": "45292648",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=45292648",
-      "hnSubmittedAt": "2025-09-18T17:42:56.000Z",
-      "score": 831,
-      "topics": [
-        "ai-ml",
-        "product-design"
-      ]
-    },
-    {
-      "publicationSlug": "google-research",
       "title": "Introducing Mobility AI: Advancing urban transportation",
       "excerpt": "We updated the Traffic Simulation API demo video to be of higher quality. The technical content, core data, and specifications remain unchanged.",
       "author": null,
@@ -319403,6 +319381,28 @@
     },
     {
       "publicationSlug": "google-research",
+      "title": "Hard-braking events as indicators of road segment crash risk",
+      "excerpt": "We establish a positive association between hard-braking events (HBEs) collected via Android Auto and actual road segment crash rates. We confirm that roads with a higher rate of HBEs have a significantly higher crash risk and suggest that such events could be used as leading measures for road safety assessment.",
+      "author": null,
+      "sourceUrl": "https://research.google/blog/hard-braking-events-as-indicators-of-road-segment-crash-risk",
+      "canonicalUrl": "https://research.google/blog/hard-braking-events-as-indicators-of-road-segment-crash-risk",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "publishedAt": "2026-01-13T12:00:00.000Z",
+      "readingMinutes": 4,
+      "wordCount": 963,
+      "hnPoints": 370,
+      "hnComments": 563,
+      "hnStoryId": "46947777",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=46947777",
+      "hnSubmittedAt": "2026-02-09T17:09:37.000Z",
+      "score": 1496,
+      "topics": [
+        "mobile",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
       "title": "Dynamic surface codes open new avenues for quantum error correction",
       "excerpt": "We present results showing the operation of new dynamic circuits for quantum error correction, going beyond their static counterparts by using fewer couplers, removing correlated errors, and utilizing a different type of quantum gate.",
       "author": null,
@@ -319421,28 +319421,6 @@
       "topics": [
         "ai-ml",
         "systems"
-      ]
-    },
-    {
-      "publicationSlug": "google-research",
-      "title": "Hard-braking events as indicators of road segment crash risk",
-      "excerpt": "We establish a positive association between hard-braking events (HBEs) collected via Android Auto and actual road segment crash rates. We confirm that roads with a higher rate of HBEs have a significantly higher crash risk and suggest that such events could be used as leading measures for road safety assessment.",
-      "author": null,
-      "sourceUrl": "https://research.google/blog/hard-braking-events-as-indicators-of-road-segment-crash-risk",
-      "canonicalUrl": "https://research.google/blog/hard-braking-events-as-indicators-of-road-segment-crash-risk",
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2026-01-13T00:00:00.000Z",
-      "readingMinutes": 4,
-      "wordCount": 963,
-      "hnPoints": 370,
-      "hnComments": 563,
-      "hnStoryId": "46947777",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=46947777",
-      "hnSubmittedAt": "2026-02-09T17:09:37.000Z",
-      "score": 1496,
-      "topics": [
-        "mobile",
-        "ai-ml"
       ]
     },
     {
@@ -319586,7 +319564,7 @@
       "sourceUrl": "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory",
       "canonicalUrl": "https://research.google/blog/titans-miras-helping-ai-have-long-term-memory",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2025-12-04T00:00:00.000Z",
+      "publishedAt": "2025-12-04T12:00:00.000Z",
       "readingMinutes": 5,
       "wordCount": 1160,
       "hnPoints": 587,
@@ -320218,6 +320196,28 @@
       "topics": [
         "ai-ml",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
+      "title": "Learn Your Way: Reimagining textbooks with generative AI",
+      "excerpt": "New research into GenAI in education demonstrates a novel approach to reimagining textbooks that led to improved learning outcomes in a recent study. The research comes to life in our interactive experience, Learn Your Way, now available on Google Labs.",
+      "author": null,
+      "sourceUrl": "https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai",
+      "canonicalUrl": "https://research.google/blog/learn-your-way-reimagining-textbooks-with-generative-ai",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
+      "publishedAt": "2025-09-16T12:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1381,
+      "hnPoints": 359,
+      "hnComments": 236,
+      "hnStoryId": "45292648",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=45292648",
+      "hnSubmittedAt": "2025-09-18T17:42:56.000Z",
+      "score": 831,
+      "topics": [
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -322173,7 +322173,7 @@
       "sourceUrl": "https://research.google/blog/a-return-to-hand-written-notes-by-learning-to-read-write",
       "canonicalUrl": "https://research.google/blog/a-return-to-hand-written-notes-by-learning-to-read-write",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2024-10-28T00:00:00.000Z",
+      "publishedAt": "2024-10-28T12:00:00.000Z",
       "readingMinutes": 9,
       "wordCount": 2005,
       "hnPoints": 595,
@@ -322945,7 +322945,7 @@
       "sourceUrl": "https://research.google/blog/heuristics-on-the-high-seas-mathematical-optimization-for-cargo-ships",
       "canonicalUrl": "https://research.google/blog/heuristics-on-the-high-seas-mathematical-optimization-for-cargo-ships",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2024-06-04T00:00:00.000Z",
+      "publishedAt": "2024-06-04T12:00:00.000Z",
       "readingMinutes": 7,
       "wordCount": 1497,
       "hnPoints": 324,
@@ -341269,6 +341269,28 @@
     },
     {
       "publicationSlug": "google-research",
+      "title": "Using Deep Learning to Create Professional-Level Photographs",
+      "excerpt": "Posted by Hui Fang, Software Engineer, Machine PerceptionMachine learning (ML) excels in many areas with well defined goals. Tasks where there exis...",
+      "author": null,
+      "sourceUrl": "https://research.googleblog.com/2017/07/using-deep-learning-to-create.html",
+      "canonicalUrl": "https://research.googleblog.com/2017/07/using-deep-learning-to-create.html",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/a152a681cedeb7da806f9e5b7f48264e-i.width-800.format-jpeg.jpg",
+      "publishedAt": "2017-07-13T12:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 542,
+      "hnComments": 120,
+      "hnStoryId": "14763802",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=14763802",
+      "hnSubmittedAt": "2017-07-13T18:21:31.000Z",
+      "score": 782,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
       "title": "Building Your Own Neural Machine Translation System in TensorFlow",
       "excerpt": "Posted by Thang Luong, Research Scientist, and Eugene Brevdo, Staff Software Engineer, Google Brain TeamMachine translation – the task of automatic...",
       "author": null,
@@ -341331,28 +341353,6 @@
       "topics": [
         "product-design",
         "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "google-research",
-      "title": "Using Deep Learning to Create Professional-Level Photographs",
-      "excerpt": "Posted by Hui Fang, Software Engineer, Machine PerceptionMachine learning (ML) excels in many areas with well defined goals. Tasks where there exis...",
-      "author": null,
-      "sourceUrl": "https://research.googleblog.com/2017/07/using-deep-learning-to-create.html",
-      "canonicalUrl": "https://research.googleblog.com/2017/07/using-deep-learning-to-create.html",
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/a152a681cedeb7da806f9e5b7f48264e-i.width-800.format-jpeg.jpg",
-      "publishedAt": "2017-07-01T12:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 542,
-      "hnComments": 120,
-      "hnStoryId": "14763802",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=14763802",
-      "hnSubmittedAt": "2017-07-13T18:21:31.000Z",
-      "score": 782,
-      "topics": [
-        "ai-ml",
-        "systems"
       ]
     },
     {
@@ -341777,6 +341777,28 @@
     },
     {
       "publicationSlug": "google-research",
+      "title": "Federated Learning: Collaborative Machine Learning without Centralized Training",
+      "excerpt": "Posted by Brendan McMahan and Daniel Ramage, Research ScientistsStandard machine learning approaches require centralizing the training data on one ...",
+      "author": null,
+      "sourceUrl": "https://research.googleblog.com/2017/04/federated-learning-collaborative.html",
+      "canonicalUrl": "https://research.googleblog.com/2017/04/federated-learning-collaborative.html",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/1de1662a7e06d2ee886391a458652fcd-F.width-800.format-jpeg.jpg",
+      "publishedAt": "2017-04-06T12:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 568,
+      "hnComments": 99,
+      "hnStoryId": "14055655",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=14055655",
+      "hnSubmittedAt": "2017-04-06T23:25:41.000Z",
+      "score": 766,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
       "title": "And the award goes to...",
       "excerpt": "Posted by Evgeniy Gabrilovich, Senior Staff Research Scientist, Google Research, and WWW 2017 Technical Program Co-ChairToday, Google's Andrei Brod...",
       "author": null,
@@ -341817,28 +341839,6 @@
       "topics": [
         "mobile",
         "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "google-research",
-      "title": "Federated Learning: Collaborative Machine Learning without Centralized Training",
-      "excerpt": "Posted by Brendan McMahan and Daniel Ramage, Research ScientistsStandard machine learning approaches require centralizing the training data on one ...",
-      "author": null,
-      "sourceUrl": "https://research.googleblog.com/2017/04/federated-learning-collaborative.html",
-      "canonicalUrl": "https://research.googleblog.com/2017/04/federated-learning-collaborative.html",
-      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/1de1662a7e06d2ee886391a458652fcd-F.width-800.format-jpeg.jpg",
-      "publishedAt": "2017-04-01T12:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 568,
-      "hnComments": 99,
-      "hnStoryId": "14055655",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=14055655",
-      "hnSubmittedAt": "2017-04-06T23:25:41.000Z",
-      "score": 766,
-      "topics": [
-        "ai-ml",
-        "systems"
       ]
     },
     {
@@ -358862,6 +358862,28 @@
     },
     {
       "publicationSlug": "instacart-tech",
+      "title": "Freezing Python’s Dependency Hell in 2018",
+      "excerpt": "A simpler solution for a complicated problem",
+      "author": "Montana Low",
+      "sourceUrl": "https://tech.instacart.com/freezing-pythons-dependency-hell-in-2018-f1076d625241",
+      "canonicalUrl": "https://tech.instacart.com/freezing-pythons-dependency-hell-in-2018-f1076d625241",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:492/0*7ezJOtYUkI5zyqWU.png",
+      "publishedAt": "2022-04-25T17:52:39.356Z",
+      "readingMinutes": 4,
+      "wordCount": 869,
+      "hnPoints": 200,
+      "hnComments": 150,
+      "hnStoryId": "17607083",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=17607083",
+      "hnSubmittedAt": "2018-07-25T05:31:23.000Z",
+      "score": 500,
+      "topics": [
+        "backend",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "instacart-tech",
       "title": "The Vanishing Thread and Postgresql TCP Connection Parameters",
       "excerpt": "Like any good story, this one starts in the logs. Our platform engineering team noticed that we occasionally see very long-running requests…",
       "author": "Mostafa Abdelraouf",
@@ -359192,6 +359214,28 @@
     },
     {
       "publicationSlug": "instacart-tech",
+      "title": "Modeling the Unseen",
+      "excerpt": "How Instacart uses Machine Learning to spot lost demand in its fulfillment chain",
+      "author": "Ganesh Krishnan",
+      "sourceUrl": "https://tech.instacart.com/modeling-the-unseen-6a51c9a02430",
+      "canonicalUrl": "https://tech.instacart.com/modeling-the-unseen-6a51c9a02430",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:800/0*ooyjWh1QOoYmuvlm",
+      "publishedAt": "2020-01-06T21:10:51.744Z",
+      "readingMinutes": 6,
+      "wordCount": 1266,
+      "hnPoints": 100,
+      "hnComments": 11,
+      "hnStoryId": "20107360",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=20107360",
+      "hnSubmittedAt": "2019-06-05T18:06:47.000Z",
+      "score": 122,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "instacart-tech",
       "title": "Exploring Images in Jetpack Compose",
       "excerpt": "Jetpack Compose was announced at Google IO 2019 and is going to change how we do UI development on Android. I’ve been working a lot with…",
       "author": "Colin White",
@@ -359412,28 +359456,6 @@
     },
     {
       "publicationSlug": "instacart-tech",
-      "title": "Modeling the Unseen",
-      "excerpt": "How Instacart uses Machine Learning to spot lost demand in its fulfillment chain",
-      "author": "Ganesh Krishnan",
-      "sourceUrl": "https://tech.instacart.com/modeling-the-unseen-6a51c9a02430",
-      "canonicalUrl": "https://tech.instacart.com/modeling-the-unseen-6a51c9a02430",
-      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:800/0*ooyjWh1QOoYmuvlm",
-      "publishedAt": "2019-06-05T18:06:47.000Z",
-      "readingMinutes": 6,
-      "wordCount": 1266,
-      "hnPoints": 100,
-      "hnComments": 11,
-      "hnStoryId": "20107360",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=20107360",
-      "hnSubmittedAt": "2019-06-05T18:06:47.000Z",
-      "score": 122,
-      "topics": [
-        "ai-ml",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "instacart-tech",
       "title": "Predicting real-time availability of 200 million grocery items in North American stores",
       "excerpt": "How we built our grocery inventory prediction model",
       "author": "Abhay Pawar",
@@ -359518,28 +359540,6 @@
       "topics": [
         "data",
         "systems"
-      ]
-    },
-    {
-      "publicationSlug": "instacart-tech",
-      "title": "Freezing Python’s Dependency Hell in 2018",
-      "excerpt": "A simpler solution for a complicated problem",
-      "author": "Montana Low",
-      "sourceUrl": "https://tech.instacart.com/freezing-pythons-dependency-hell-in-2018-f1076d625241",
-      "canonicalUrl": "https://tech.instacart.com/freezing-pythons-dependency-hell-in-2018-f1076d625241",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:492/0*7ezJOtYUkI5zyqWU.png",
-      "publishedAt": "2018-07-25T05:31:23.000Z",
-      "readingMinutes": 4,
-      "wordCount": 869,
-      "hnPoints": 200,
-      "hnComments": 150,
-      "hnStoryId": "17607083",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=17607083",
-      "hnSubmittedAt": "2018-07-25T05:31:23.000Z",
-      "score": 500,
-      "topics": [
-        "backend",
-        "ai-ml"
       ]
     },
     {
@@ -364693,6 +364693,117 @@
     },
     {
       "publicationSlug": "lyft-engineering",
+      "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
+      "excerpt": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes. Picking the right kind of model for those forecasts is a real tradeoff. Josh…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/time-series-or-deep-learning-real-time-forecasting-at-lyft-josh-xi-on-mlops-community-79ffa5239709",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*UGtJm0s7QumeMSv6Dclb3g.png",
+      "publishedAt": "2026-12-21T01:27:12.000Z",
+      "readingMinutes": 1,
+      "wordCount": 153,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "Every minute counts: inside Lyft’s real-time ML feature pipeline",
+      "excerpt": "Senior Staff Software Engineer Rakesh Kumar walks through how Lyft keeps marketplace data fresh to the minute for its ML models. Pricing, ETAs and matching all depend on what is happening in the marketplace right now. Data that is even a few minutes old can lead to worse decisions. Rakesh walked through how Lyft keeps up with host Demetrios Brinkmann. 🎧…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/how-lyft-builds-ml-features-in-real-time-rakesh-kumar-on-mlops-community-521922ab7c57",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*VS6OexftaZ1BqCTW3HXhxQ.png",
+      "publishedAt": "2026-12-21T01:26:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 142,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "Inside Lyft’s Driver team: data science where time and place are everything",
+      "excerpt": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything. Every Lyft ride happens at a specific place and a specific time. That makes the data behind the driver experience hard to work with, and it shapes how the team is built. Desmond talked through how the team works with host…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1cX0_0yekjBjEdYa-Y-5lw.png",
+      "publishedAt": "2026-12-21T01:24:26.000Z",
+      "readingMinutes": 1,
+      "wordCount": 153,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "culture",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+      "excerpt": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely. The people who understand customer problems best are often support and product experts, not engineers. Lyft built a platform so they can create the AI agents that help customers, while engineers supply the tools…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png",
+      "publishedAt": "2026-12-21T01:18:59.000Z",
+      "readingMinutes": 1,
+      "wordCount": 171,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "How Lyft turns sparse data into accurate pricing for every ride",
+      "excerpt": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.” When Lyft’s pricing model misjudges how many riders will request in one spot, drivers get pulled from farther away, riders cancel, and the drivers who did come end up chasing a moving target.…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*-2r4QG5WyXF5rRLXjqos_g.png",
+      "publishedAt": "2026-12-21T01:00:19.000Z",
+      "readingMinutes": 1,
+      "wordCount": 181,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "product-design",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
       "title": "The Long Way Back to Industry",
       "excerpt": "Most career stories move in one direction. Someone finishes school, enters the workforce, and discovers what the “real world” is like. Mine took a longer route, following Joseph Campbell’s hero’s journey : leaving the ordinary world, crossing into the unknown, enduring six years of trials disguised as graduate education, and eventually returning to where I…",
       "author": "Zeyad Kassem",
@@ -364733,7 +364844,7 @@
       "score": 0,
       "topics": [
         "data",
-        "systems"
+        "culture"
       ]
     },
     {
@@ -366750,6 +366861,28 @@
     },
     {
       "publicationSlug": "lyft-engineering",
+      "title": "Announcing Envoy Mobile",
+      "excerpt": "Today we are thrilled to announce the initial OSS preview release of Envoy Mobile, an iOS and Android client network library that brings…",
+      "author": "Matt Klein",
+      "sourceUrl": "https://eng.lyft.com/announcing-envoy-mobile-5c2067d9ade0",
+      "canonicalUrl": "https://eng.lyft.com/announcing-envoy-mobile-5c2067d9ade0",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*hF2U735GifRh_ezO0ALYaw.png",
+      "publishedAt": "2020-03-31T20:38:47.622Z",
+      "readingMinutes": 6,
+      "wordCount": 1222,
+      "hnPoints": 218,
+      "hnComments": 33,
+      "hnStoryId": "20214460",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=20214460",
+      "hnSubmittedAt": "2019-06-18T15:53:35.000Z",
+      "score": 284,
+      "topics": [
+        "mobile",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
       "title": "Introducing Flyte: Cloud Native Machine Learning and Data Processing Platform",
       "excerpt": "Today Lyft is excited to announce the open sourcing of Flyte, a structured programming and distributed processing platform for highly…",
       "author": "Allyson Gale",
@@ -367166,28 +367299,6 @@
       "topics": [
         "systems",
         "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "lyft-engineering",
-      "title": "Announcing Envoy Mobile",
-      "excerpt": "Today we are thrilled to announce the initial OSS preview release of Envoy Mobile, an iOS and Android client network library that brings…",
-      "author": "Matt Klein",
-      "sourceUrl": "https://eng.lyft.com/announcing-envoy-mobile-5c2067d9ade0",
-      "canonicalUrl": "https://eng.lyft.com/announcing-envoy-mobile-5c2067d9ade0",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*hF2U735GifRh_ezO0ALYaw.png",
-      "publishedAt": "2019-06-18T15:53:35.000Z",
-      "readingMinutes": 6,
-      "wordCount": 1222,
-      "hnPoints": 218,
-      "hnComments": 33,
-      "hnStoryId": "20214460",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=20214460",
-      "hnSubmittedAt": "2019-06-18T15:53:35.000Z",
-      "score": 284,
-      "topics": [
-        "mobile",
-        "systems"
       ]
     },
     {
@@ -522353,28 +522464,6 @@
     },
     {
       "publicationSlug": "openai-news",
-      "title": "Dynamic Weird Machine Programming",
-      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-      "canonicalUrl": "https://openai.com/index/dynamic-weird-machine-programming",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-12-18T10:30:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 112,
-      "hnComments": 60,
-      "hnStoryId": "50919046",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50919046",
-      "hnSubmittedAt": "2026-12-16T13:05:07.000Z",
-      "score": 232,
-      "topics": [
-        "product-design",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
       "title": "How Endava builds an agentic organization with Codex",
       "excerpt": "Learn how Endava uses Codex to build an agentic organization, accelerating software delivery and reducing requirements analysis from weeks to hours.",
       "author": null,
@@ -526012,28 +526101,6 @@
     },
     {
       "publicationSlug": "openai-news",
-      "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
-      "excerpt": "More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/gpt-5-6",
-      "canonicalUrl": "https://openai.com/index/gpt-5-6",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3T0kxQLJk1VcXVxMwXF97J/4345df401f2b08ed6a1eef88c9588d2e/OAI_ChatGPTWork_ModelBlog_OpenGraph_16x9_1200x630.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-12-18T08:00:00.000Z",
-      "readingMinutes": 13,
-      "wordCount": 2846,
-      "hnPoints": 1561,
-      "hnComments": 1112,
-      "hnStoryId": "48849066",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=48849066",
-      "hnSubmittedAt": "2026-07-09T17:04:14.000Z",
-      "score": 3785,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
       "title": "How GPT-5.6 fuses frontier intelligence with frontier efficiency",
       "excerpt": "GPT-5.6 improves AI efficiency across models, inference, and agentic workflows, helping deliver more useful intelligence per dollar.",
       "author": null,
@@ -526074,6 +526141,28 @@
       "topics": [
         "systems",
         "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "How we built Intelligent UI in ChatGPT",
+      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-18T08:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 21,
+      "hnComments": 1,
+      "hnStoryId": "50954154",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50954154",
+      "hnSubmittedAt": "2026-12-18T17:06:17.000Z",
+      "score": 23,
+      "topics": [
+        "frontend",
+        "backend"
       ]
     },
     {
@@ -526624,6 +526713,28 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "GPT-5.6: Frontier intelligence that scales with your ambition",
+      "excerpt": "More intelligence from every token, stronger performance per dollar, and more capability on demand for your hardest work.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/gpt-5-6",
+      "canonicalUrl": "https://openai.com/index/gpt-5-6",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3T0kxQLJk1VcXVxMwXF97J/4345df401f2b08ed6a1eef88c9588d2e/OAI_ChatGPTWork_ModelBlog_OpenGraph_16x9_1200x630.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-18T07:00:00.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2846,
+      "hnPoints": 1561,
+      "hnComments": 1112,
+      "hnStoryId": "48849066",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=48849066",
+      "hnSubmittedAt": "2026-07-09T17:04:14.000Z",
+      "score": 3785,
       "topics": [
         "ai-ml",
         "systems"
@@ -527403,6 +527514,50 @@
     },
     {
       "publicationSlug": "openai-news",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
+      "author": null,
+      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "canonicalUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
+      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
+      "author": null,
+      "sourceUrl": "https://openai.com/business/customer-stories/qodo",
+      "canonicalUrl": "https://openai.com/business/customer-stories/qodo",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
       "title": "Amp puts AI agents to work beyond code with OpenAI models",
       "excerpt": "See how Amp pushes the frontier of what agents can do with GPT-6 Astra, Ultrafast, GPT-Live-1, and Sign in with ChatGPT.",
       "author": null,
@@ -527553,6 +527708,28 @@
       "topics": [
         "ai-ml",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Market beyond your means",
+      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
+      "canonicalUrl": "https://openai.com/index/market-beyond-your-means",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-18T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 1,
+      "hnComments": 0,
+      "hnStoryId": "50958706",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50958706",
+      "hnSubmittedAt": "2026-12-18T23:07:25.000Z",
+      "score": 1,
+      "topics": [
+        "product-design",
+        "ai-ml"
       ]
     },
     {
@@ -528161,6 +528338,28 @@
       "publishedAt": "2026-12-17T17:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 783,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Global post-election report",
+      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/global-post-election-report",
+      "canonicalUrl": "https://openai.com/index/global-post-election-report",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-17T17:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -529562,6 +529761,28 @@
     },
     {
       "publicationSlug": "openai-news",
+      "title": "Dynamic Weird Machine Programming",
+      "excerpt": "OpenAI used GPT-6 Cyber and dynamic weird machine programming to assess an NGINX HTTP/2 vulnerability. Some flaws may be more reliably exploitable than previously thought.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "canonicalUrl": "https://openai.com/index/dynamic-weird-machine-programming",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6d9tdxmDBdbL2DutOYBSfU/3283c238f891d74f56a0124f12097157/dynamic-weird-machine-programming-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 112,
+      "hnComments": 60,
+      "hnStoryId": "50919046",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50919046",
+      "hnSubmittedAt": "2026-12-16T13:05:07.000Z",
+      "score": 232,
+      "topics": [
+        "product-design",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
       "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
       "excerpt": "OpenAI and Hugging Face share early findings from a security incident during AI model evaluation, highlighting advanced cyber capabilities and lessons for defenders.",
       "author": null,
@@ -529820,6 +530041,28 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=49354955",
       "hnSubmittedAt": "2026-08-19T00:28:54.000Z",
       "score": 3,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "The judgement bubble",
+      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
+      "canonicalUrl": "https://openai.com/index/the-judgement-bubble",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-15T18:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 4,
+      "hnComments": 0,
+      "hnStoryId": "50922700",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50922700",
+      "hnSubmittedAt": "2026-12-16T17:24:53.000Z",
+      "score": 4,
       "topics": [
         "ai-ml",
         "systems"
@@ -531720,28 +531963,6 @@
     },
     {
       "publicationSlug": "openai-news",
-      "title": "Global post-election report",
-      "excerpt": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/global-post-election-report",
-      "canonicalUrl": "https://openai.com/index/global-post-election-report",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/74vlTnjmA6cU4vDZbt1CYN/4008eb2179983156071aa79a59e80706/global-post-election-report-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-12-10T15:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
       "title": "Sora: Creating video from text",
       "excerpt": "This post introduced Sora, OpenAI’s video generation model. The Sora product is no longer available.",
       "author": null,
@@ -532462,28 +532683,6 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "The judgement bubble",
-      "excerpt": "Hemanth Asirvatham and Elliott Mokski explore why the cost of taking advice leaves room for human judgement, even with superintelligent AI.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/the-judgement-bubble",
-      "canonicalUrl": "https://openai.com/index/the-judgement-bubble",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/rQkvxp3xCHgrPE6rHmw1t/b87ef2638b8f0555ae8b85c12577f2ca/judgement-bubble-01.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-18T09:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 4,
-      "hnComments": 0,
-      "hnStoryId": "50922700",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50922700",
-      "hnSubmittedAt": "2026-12-16T17:24:53.000Z",
-      "score": 4,
       "topics": [
         "ai-ml",
         "systems"
@@ -533227,28 +533426,6 @@
       "publishedAt": "2026-11-09T18:35:33.421Z",
       "readingMinutes": 2,
       "wordCount": 487,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "Qodo reviews code 1.5x as fast with 50% fewer tokens",
-      "excerpt": "GPT-5.6 speeds up reviews and cuts token use compared with GPT-5.5, while GPT-6 raises the share of bug findings users act on by 20%.",
-      "author": null,
-      "sourceUrl": "https://openai.com/business/customer-stories/qodo",
-      "canonicalUrl": "https://openai.com/business/customer-stories/qodo",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2Hz4amuk028jg4cnFhNZuP/efe6eeeac598935cbcb1abbf765078bd/Qodo-Halftone-Social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-11-09T08:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -534452,28 +534629,6 @@
     },
     {
       "publicationSlug": "openai-news",
-      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
-      "excerpt": "Abundance Wealth Counselors leverages AI to automate paperwork, build custom tools, and catch issues before they become problems.",
-      "author": null,
-      "sourceUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "canonicalUrl": "https://openai.com/business/customer-stories/abundance-wealth-counselors",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1U7bMVn916hsPSjDZG1Ia7/60d0ebcd583362b6212ce63671e5729d/abundance-wealth-counselors-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-10-01T22:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
       "title": "The future of the firm",
       "excerpt": "How AI might enter the org chart—beneath, beside, and between us.",
       "author": null,
@@ -535206,7 +535361,7 @@
       "sourceUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
       "canonicalUrl": "https://openai.com/index/sharing-ai-progress-in-mathematics",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3430T8Aum4BAOFwLEnHQmC/bbc034e46bc5766dc6569183e87fa6df/ai-progress-in-mathematics-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-09-08T10:00:00.000Z",
+      "publishedAt": "2026-09-08T08:00:00.000Z",
       "readingMinutes": 2,
       "wordCount": 455,
       "hnPoints": 1363,
@@ -535508,28 +535663,6 @@
     },
     {
       "publicationSlug": "openai-news",
-      "title": "How we built Intelligent UI in ChatGPT",
-      "excerpt": "Learn how OpenAI built Intelligent UI in ChatGPT using a new response format, server-side compiler, client runtime, and platform-native renderers.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "canonicalUrl": "https://openai.com/index/how-we-built-intelligent-ui",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-08-03T07:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 21,
-      "hnComments": 1,
-      "hnStoryId": "50954154",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50954154",
-      "hnSubmittedAt": "2026-12-18T17:06:17.000Z",
-      "score": 23,
-      "topics": [
-        "frontend",
-        "backend"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
       "title": "Decoding genetics with OpenAI o1",
       "excerpt": "Geneticist Catherine Brownstein demonstrates how OpenAI o1 can speed up the process of diagnosing rare medical challenges.",
       "author": null,
@@ -535613,28 +535746,6 @@
       "score": 0,
       "topics": [
         "systems",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "Market beyond your means",
-      "excerpt": "Use ChatGPT for Marketing to turn customer research into campaign briefs, on-brand emails, ads, and videos with the new Marketing plugin.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/market-beyond-your-means",
-      "canonicalUrl": "https://openai.com/index/market-beyond-your-means",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/3WH0xhxTLHe9R5qTr13FMG/66c303f19f922b7b237923a75b5a2fe0/market-beyond-your-means-social.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-07-09T08:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": null,
-      "hnPoints": 1,
-      "hnComments": 0,
-      "hnStoryId": "50958706",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=50958706",
-      "hnSubmittedAt": "2026-12-18T23:07:25.000Z",
-      "score": 1,
-      "topics": [
-        "product-design",
         "ai-ml"
       ]
     },
@@ -544068,7 +544179,7 @@
       "sourceUrl": "https://openai.com/index/introducing-chatgpt-search",
       "canonicalUrl": "https://openai.com/index/introducing-chatgpt-search",
       "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/2iCzNYj459xhv0bpDuWCNh/e66a17dccacc2de8122ca848f46669a8/Social_Preview_Asset_Search.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2024-07-25T00:00:00.000Z",
+      "publishedAt": "2024-07-24T22:00:00.000Z",
       "readingMinutes": 4,
       "wordCount": 829,
       "hnPoints": 1485,
@@ -545311,6 +545422,28 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "ChatGPT plugins",
+      "excerpt": "We’ve implemented initial support for plugins in ChatGPT. Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-date information, run computations, or use third-party services.",
+      "author": null,
+      "sourceUrl": "https://openai.com/blog/chatgpt-plugins",
+      "canonicalUrl": "https://openai.com/blog/chatgpt-plugins",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/c51f2c96-3595-48ae-06cffdc7594f/db9160a17cc5114fa94095c34bb2bde5/chat-plugins.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2024-03-13T07:00:00.000Z",
+      "readingMinutes": 11,
+      "wordCount": 2402,
+      "hnPoints": 1875,
+      "hnComments": 1106,
+      "hnStoryId": "35277677",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=35277677",
+      "hnSubmittedAt": "2023-03-23T16:57:28.000Z",
+      "score": 4087,
       "topics": [
         "ai-ml",
         "systems"
@@ -548663,6 +548796,28 @@
     },
     {
       "publicationSlug": "openai-news",
+      "title": "GPT-4",
+      "excerpt": "We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks.",
+      "author": null,
+      "sourceUrl": "https://openai.com/research/gpt-4",
+      "canonicalUrl": "https://openai.com/research/gpt-4",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/243b509f-9d19-438e-4692c3b389a2/21ae8969e83c14dc33d559d77ce6bc46/image-21.webp?w=1600&h=900&fit=fill",
+      "publishedAt": "2024-01-12T08:00:00.000Z",
+      "readingMinutes": 14,
+      "wordCount": 3110,
+      "hnPoints": 4091,
+      "hnComments": 2507,
+      "hnStoryId": "35154527",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=35154527",
+      "hnSubmittedAt": "2023-03-14T16:55:34.000Z",
+      "score": 9105,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
       "title": "Introducing Superalignment",
       "excerpt": "We need scientific and technical breakthroughs to steer and control AI systems much smarter than us. To solve this problem within four years, we’re starting a new team, co-led by Ilya Sutskever and Jan Leike, and dedicating 20% of the compute we’ve secured to date to this effort. We’re looking for excellent ML researchers and engineers to join us.",
       "author": null,
@@ -549118,50 +549273,6 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "ChatGPT plugins",
-      "excerpt": "We’ve implemented initial support for plugins in ChatGPT. Plugins are tools designed specifically for language models with safety as a core principle, and help ChatGPT access up-to-date information, run computations, or use third-party services.",
-      "author": null,
-      "sourceUrl": "https://openai.com/blog/chatgpt-plugins",
-      "canonicalUrl": "https://openai.com/blog/chatgpt-plugins",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/c51f2c96-3595-48ae-06cffdc7594f/db9160a17cc5114fa94095c34bb2bde5/chat-plugins.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2023-03-23T16:57:28.000Z",
-      "readingMinutes": 11,
-      "wordCount": 2402,
-      "hnPoints": 1875,
-      "hnComments": 1106,
-      "hnStoryId": "35277677",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=35277677",
-      "hnSubmittedAt": "2023-03-23T16:57:28.000Z",
-      "score": 4087,
-      "topics": [
-        "ai-ml",
-        "systems"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "GPT-4",
-      "excerpt": "We’ve created GPT-4, the latest milestone in OpenAI’s effort in scaling up deep learning. GPT-4 is a large multimodal model (accepting image and text inputs, emitting text outputs) that, while less capable than humans in many real-world scenarios, exhibits human-level performance on various professional and academic benchmarks.",
-      "author": null,
-      "sourceUrl": "https://openai.com/research/gpt-4",
-      "canonicalUrl": "https://openai.com/research/gpt-4",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/243b509f-9d19-438e-4692c3b389a2/21ae8969e83c14dc33d559d77ce6bc46/image-21.webp?w=1600&h=900&fit=fill",
-      "publishedAt": "2023-03-14T16:55:34.000Z",
-      "readingMinutes": 14,
-      "wordCount": 3110,
-      "hnPoints": 4091,
-      "hnComments": 2507,
-      "hnStoryId": "35154527",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=35154527",
-      "hnSubmittedAt": "2023-03-14T16:55:34.000Z",
-      "score": 9105,
       "topics": [
         "ai-ml",
         "systems"
@@ -577004,7 +577115,7 @@
       "sourceUrl": "https://supabase.com/blog/orioledb-patent-free",
       "canonicalUrl": "https://supabase.com/blog/orioledb-patent-free",
       "imageUrl": "https://supabase.com/images/blog/2025-09-orioledb-patent/og.png",
-      "publishedAt": "2025-09-09T08:00:00.000Z",
+      "publishedAt": "2025-09-09T06:00:00.000Z",
       "readingMinutes": 1,
       "wordCount": 323,
       "hnPoints": 413,
