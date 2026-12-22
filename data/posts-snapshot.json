@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-21T19:51:01.492Z",
+  "generatedAt": "2026-12-22T12:46:31.107Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -36392,6 +36392,28 @@
       "title": "OpenAI’s policies hinder reproducible research on language models",
       "excerpt": "LLMs have become privately-controlled research infrastructure",
       "author": "Sayash Kapoor",
+      "sourceUrl": "https://aisnakeoil.substack.com/p/openais-policies-hinder-reproducible",
+      "canonicalUrl": "https://aisnakeoil.substack.com/p/openais-policies-hinder-reproducible",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!dApN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcaef3189-4f76-4620-84e9-80d4078a0afa_1766x964.png",
+      "publishedAt": "2024-07-25T20:19:09.755Z",
+      "readingMinutes": 3,
+      "wordCount": 669,
+      "hnPoints": 610,
+      "hnComments": 371,
+      "hnStoryId": "35269304",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=35269304",
+      "hnSubmittedAt": "2023-03-23T01:07:54.000Z",
+      "score": 1352,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "arvind-narayanan",
+      "title": "OpenAI’s policies hinder reproducible research on language models",
+      "excerpt": "LLMs have become privately-controlled research infrastructure",
+      "author": "Sayash Kapoor",
       "sourceUrl": "https://normaltech.ai/p/openais-policies-hinder-reproducible",
       "canonicalUrl": "https://normaltech.ai/p/openais-policies-hinder-reproducible",
       "imageUrl": "https://substackcdn.com/image/fetch/$s_!dApN!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcaef3189-4f76-4620-84e9-80d4078a0afa_1766x964.png",
@@ -36822,6 +36844,28 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "arvind-narayanan",
+      "title": "Is Avoiding Extinction from AI Really an Urgent Priority?",
+      "excerpt": "The history of technology suggests that the greatest risks come not from the tech, but from the people who control it",
+      "author": "Arvind Narayanan",
+      "sourceUrl": "https://aisnakeoil.substack.com/p/is-avoiding-extinction-from-ai-really",
+      "canonicalUrl": "https://aisnakeoil.substack.com/p/is-avoiding-extinction-from-ai-really",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!FSFU!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F47de1c69-f22c-44a2-b595-42ac45bae137_644x434.png",
+      "publishedAt": "2024-07-25T19:28:30.157Z",
+      "readingMinutes": 4,
+      "wordCount": 874,
+      "hnPoints": 627,
+      "hnComments": 504,
+      "hnStoryId": "36139852",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=36139852",
+      "hnSubmittedAt": "2023-05-31T15:58:38.000Z",
+      "score": 1635,
       "topics": [
         "ai-ml",
         "culture"
@@ -100000,6 +100044,50 @@
     },
     {
       "publicationSlug": "bair",
+      "title": "Hardening Neural Networks for Space",
+      "excerpt": "<p>With recent <a href=\"https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex\">excitement</a> on deploying new computing platforms to space, it is clear that future deep learning models will increasingly be run in extremely hostile environments—places where the hardware itself is hard to…",
+      "author": null,
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence/",
+      "canonicalUrl": "https://bair.berkeley.edu/blog/2026/12/22/hardening-intelligence",
+      "imageUrl": "https://bair.berkeley.edu/static/blog/hardening-intelligence/card.jpg",
+      "publishedAt": "2026-12-21T21:30:00.000Z",
+      "readingMinutes": 7,
+      "wordCount": 1545,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "bair",
+      "title": "Learning Continually from Inference Compute",
+      "excerpt": "<div class=\"population-serving\"> <figure class=\"fig single wide\" data-label=\"fig:population-serving\" id=\"fig-population-serving\"> <div class=\"panels\"> <div class=\"panel\"><img src=\"https://bair.berkeley.edu/static/blog/population-serving/figures/population_serving_bots.svg\" width=\"675\" height=\"270\" alt=\"Population serving. Today: the same model, theta with…",
+      "author": null,
+      "sourceUrl": "https://bair.berkeley.edu/blog/2026/12/21/population-serving/",
+      "canonicalUrl": "https://bair.berkeley.edu/blog/2026/12/21/population-serving",
+      "imageUrl": "https://bair.berkeley.edu/static/blog/population-serving/card.png",
+      "publishedAt": "2026-12-21T20:54:00.000Z",
+      "readingMinutes": 50,
+      "wordCount": 11063,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "bair",
       "title": "BAIR at CDC 2026",
       "excerpt": "<p style=\"text-align:center;\"><img class=\"conf-card\" src=\"https://bair.berkeley.edu/static/blog/bair-at-cdc-2026/cover-full.png\" alt=\"CDC 2026 — 65th IEEE Conference on Decision and Control\" width=\"100%\" /></p> <p>The 65th IEEE Conference on Decision and Control (CDC) takes place December 15–18, 2026, at the Hilton Hawaiian Village in Honolulu, Hawaiʻi…",
       "author": null,
@@ -102824,15 +102912,37 @@
     },
     {
       "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Knowledge - Issue #998: Decision Models: One Input, a Hundred Decisions",
+      "excerpt": "Inside Gemini Decision 2, where photos, documents, and voice messages become judgments that software can act on.",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-998",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-998",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!VP1t!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff871480b-6da3-411a-997e-477d494b312d_1456x816.png",
+      "publishedAt": "2026-12-22T12:02:11.000Z",
+      "readingMinutes": 2,
+      "wordCount": 393,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
       "title": "The Sequence Chat - Issue 997: Goodfire’s Eric Ho Talks About Mechanistic Interpretability, Neuron Atlas and Technical Alignment",
       "excerpt": "Reverse-engineering neural networks, mechanistic shaping, internal safety monitors, and the Human Genome Project for AI.",
       "author": "Jesus Rodriguez",
       "sourceUrl": "https://thesequence.substack.com/p/the-sequence-chat-issue-997-goodfires",
       "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-chat-issue-997-goodfires",
-      "imageUrl": "https://substackcdn.com/image/fetch/$s_!bFow!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ceea9f7-db4a-4c9f-939b-e8bda224b77b_1456x816.png",
-      "publishedAt": "2026-12-21T12:12:35.633Z",
-      "readingMinutes": 7,
-      "wordCount": 1548,
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!bFow!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3ceea9f7-db4a-4c9f-939b-e8bda224b77b_1456x816.png",
+      "publishedAt": "2026-12-21T12:02:41.000Z",
+      "readingMinutes": 9,
+      "wordCount": 1917,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -136776,10 +136886,10 @@
       "author": "Jeffrey Ding",
       "sourceUrl": "https://chinai.substack.com/p/chinai-386-chinas-ego-data-value",
       "canonicalUrl": "https://chinai.substack.com/p/chinai-386-chinas-ego-data-value",
-      "imageUrl": "https://substackcdn.com/image/fetch/$s_!1cT9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7c14c9e-7ce4-4329-b035-bed3c8223ff3_1000x758.png",
-      "publishedAt": "2026-12-21T12:11:16.889Z",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!1cT9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb7c14c9e-7ce4-4329-b035-bed3c8223ff3_1000x758.png",
+      "publishedAt": "2026-12-21T12:02:15.000Z",
       "readingMinutes": 5,
-      "wordCount": 1038,
+      "wordCount": 1148,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -231453,6 +231563,28 @@
       "topics": [
         "frontend",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "Insights Powered by Diagnostics",
+      "excerpt": "Microhuman.ai is working to make better use of diagnostic information already generated...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/insights-powered-diagnostics",
+      "canonicalUrl": "https://databricks.com/blog/insights-powered-diagnostics",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/Screenshot-2026-12-21-at-13.01.18.png",
+      "publishedAt": "2026-12-21T18:59:19.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
       ]
     },
     {
@@ -342184,7 +342316,7 @@
       "imageUrl": "https://substackcdn.com/image/fetch/$s_!5I6v!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa19248e0-9a4b-4bd6-929f-27671e2596e8_2400x1350.jpeg",
       "publishedAt": "2026-12-21T19:38:51.000Z",
       "readingMinutes": 13,
-      "wordCount": 2811,
+      "wordCount": 2813,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -389664,6 +389796,28 @@
     },
     {
       "publicationSlug": "gary-marcus",
+      "title": "Pay me nine figures and nobody gets hurt",
+      "excerpt": "Greed, out in the open",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+      "canonicalUrl": "https://garymarcus.substack.com/p/pay-me-nine-figures-and-nobody-gets",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!oEMT!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHZ47K3AaQAADeyi.jpg",
+      "publishedAt": "2026-12-21T15:38:48.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
       "title": "Archive - Marcus on AI",
       "excerpt": "Full archive of all the posts from Marcus on AI.",
       "author": "Gary Marcus",
@@ -391469,6 +391623,28 @@
     },
     {
       "publicationSlug": "gary-marcus",
+      "title": "The whole thing was a scam",
+      "excerpt": "The fix was in, and Dario never had a chance.",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/the-whole-thing-was-scam",
+      "canonicalUrl": "https://garymarcus.substack.com/p/the-whole-thing-was-scam",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!TftA!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F6608686e-a3ed-4420-8dd2-b3ece2c60a4b_1206x582.jpeg",
+      "publishedAt": "2026-02-28T16:36:07.213Z",
+      "readingMinutes": 1,
+      "wordCount": 225,
+      "hnPoints": 993,
+      "hnComments": 322,
+      "hnStoryId": "47197505",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=47197505",
+      "hnSubmittedAt": "2026-02-28T16:51:49.000Z",
+      "score": 1637,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
       "title": "Did Trump just overplay his hand?",
       "excerpt": "We will learn a lot about Silicon Valley in the upcoming days",
       "author": "Gary Marcus",
@@ -392477,6 +392653,28 @@
       "topics": [
         "ai-ml",
         "research"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Seven replies to the viral Apple reasoning paper – and why they fall short",
+      "excerpt": "Also: another paper that seals the deal",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/seven-replies-to-the-viral-apple",
+      "canonicalUrl": "https://garymarcus.substack.com/p/seven-replies-to-the-viral-apple",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Ka51!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fbucketeer-e05bbc84-baa3-437e-9518-adb32be77984.s3.amazonaws.com%2Fpublic%2Fimages%2F8fb2e48c-be2a-4db7-b68c-90300f00fd1e_1668x1456.jpeg",
+      "publishedAt": "2025-06-17T16:51:47.242Z",
+      "readingMinutes": 6,
+      "wordCount": 1348,
+      "hnPoints": 343,
+      "hnComments": 312,
+      "hnStoryId": "44278403",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=44278403",
+      "hnSubmittedAt": "2025-06-14T19:52:38.000Z",
+      "score": 967,
+      "topics": [
+        "research",
+        "ai-ml"
       ]
     },
     {
@@ -393890,6 +394088,28 @@
     },
     {
       "publicationSlug": "gary-marcus",
+      "title": "The OpenAI board was right",
+      "excerpt": "Even on little things, Sam is not consistently candid.",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/the-openai-board-was-right",
+      "canonicalUrl": "https://garymarcus.substack.com/p/the-openai-board-was-right",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!eAlT!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F7f8cd7d5-7a51-474b-a959-3fa58c0aa4c3_1282x309.jpeg",
+      "publishedAt": "2024-05-21T03:38:30.830Z",
+      "readingMinutes": 2,
+      "wordCount": 498,
+      "hnPoints": 340,
+      "hnComments": 342,
+      "hnStoryId": "40425403",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=40425403",
+      "hnSubmittedAt": "2024-05-21T08:06:24.000Z",
+      "score": 1024,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
       "title": "Jane Goodall, AI Skeptic",
       "excerpt": "Your loyal correspondent goes gaga for Goodall",
       "author": "Gary Marcus",
@@ -394521,6 +394741,28 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=38938413",
       "hnSubmittedAt": "2024-01-10T10:02:08.000Z",
       "score": 2,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Things are about to get a lot worse for Generative AI",
+      "excerpt": "A full of spectrum of infringment",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/things-are-about-to-get-a-lot-worse",
+      "canonicalUrl": "https://garymarcus.substack.com/p/things-are-about-to-get-a-lot-worse",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!d5t9!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F69d74b8a-6173-4219-9d8d-a7d1c2363c68_738x835.jpeg",
+      "publishedAt": "2023-12-29T20:36:05.720Z",
+      "readingMinutes": 3,
+      "wordCount": 595,
+      "hnPoints": 403,
+      "hnComments": 755,
+      "hnStoryId": "38814093",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=38814093",
+      "hnSubmittedAt": "2023-12-30T10:17:10.000Z",
+      "score": 1913,
       "topics": [
         "ai-ml",
         "culture"
@@ -395753,6 +395995,28 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=34450888",
       "hnSubmittedAt": "2023-01-20T09:53:35.000Z",
       "score": 48,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Nonsense on Stilts",
+      "excerpt": "No, LaMDA is not sentient. Not even slightly.",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/nonsense-on-stilts",
+      "canonicalUrl": "https://garymarcus.substack.com/p/nonsense-on-stilts",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Wyy_!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FFVEHQukUsAAOe5i.jpg",
+      "publishedAt": "2023-02-11T13:52:08.279Z",
+      "readingMinutes": 5,
+      "wordCount": 1071,
+      "hnPoints": 366,
+      "hnComments": 662,
+      "hnStoryId": "31721584",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=31721584",
+      "hnSubmittedAt": "2022-06-13T05:36:07.000Z",
+      "score": 1690,
       "topics": [
         "ai-ml",
         "culture"
@@ -585161,6 +585425,96 @@
     },
     {
       "publicationSlug": "lyft-engineering",
+      "title": "When simple beats optimal: how Lyft designs its airport marketplace",
+      "excerpt": "Staff Data Scientist Arman Jabbari talks about when a simpler solution beats the mathematically best one. Airports are one of the most demanding parts of a rideshare marketplace. Rider and driver experiences have to stay in balance, and every matching choice involves a tradeoff. Arman, who leads Lyft’s airport marketplaces, shared how he decides between…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/when-simple-beats-optimal-how-lyft-designs-its-airport-marketplace-7cde95d9e4bb",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*pKYr4ebBpy-ZGgs6E4waQQ.png",
+      "publishedAt": "2026-12-22T07:40:38.000Z",
+      "readingMinutes": 1,
+      "wordCount": 149,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "product-design",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "From bandits to production: lessons from Lyft’s ML infrastructure journey",
+      "excerpt": "Software engineers Konstantin Gizdarski and Jonas Timmermann explain how Lyft takes reinforcement learning from idea to production. Advanced techniques like reinforcement learning and contextual bandits sound great in a paper. Making them work in a live business is a different problem. Konstantin and Jonas talked through how Lyft does it with hosts Ben…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/from-bandits-to-production-lessons-from-lyfts-ml-infrastructure-journey-8969771ce6a8",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*HB-zkzQO-AuoNbXoxZPhBQ.png",
+      "publishedAt": "2026-12-22T07:38:42.000Z",
+      "readingMinutes": 1,
+      "wordCount": 147,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "What it takes to ship ETA models that 30 Lyft services depend on",
+      "excerpt": "Deeksha Goyal and Michael Sun explain what it takes to change the arrival-time predictions that pricing, matching and riders all rely on. Every Lyft ride starts with an ETA. Pricing, driver matching and the arrival time riders see all depend on it, so a model change has to be accurate and reliable before it ships. Deeksha and Michael talked through how the…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/what-it-takes-to-ship-eta-models-that-30-lyft-services-depend-on-0d0dfe230422",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*4Flk0_Z9D_Hgvlagkqvdaw.png",
+      "publishedAt": "2026-12-22T07:36:58.000Z",
+      "readingMinutes": 1,
+      "wordCount": 166,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
+      "title": "From your ETA to your price: the machine learning behind every Lyft ride",
+      "excerpt": "ML Engineer Rachita Naik explains where machine learning shows up in every Lyft ride, starting with the ETA you see in the app. When you request a Lyft, several ML models are already working: estimating when your driver will arrive, routing the trip and setting the price. Rachita walked through how they fit together with DataCamp’s Adel Nehme. 🎧 Listen to…",
+      "author": "James Poindexter",
+      "sourceUrl": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224?source=rss----25cd379abb8---4",
+      "canonicalUrl": "https://eng.lyft.com/from-your-eta-to-your-price-the-machine-learning-behind-every-lyft-ride-b0d2f924a224",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*ShKIzynzVA6vvHEcW5HPhg.png",
+      "publishedAt": "2026-12-22T07:31:47.000Z",
+      "readingMinutes": 1,
+      "wordCount": 139,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "lyft-engineering",
       "title": "Time series vs. deep learning: how Lyft picks models for real-time forecasts",
       "excerpt": "Marketplace data scientist Josh Xi compares classic time series models with deep neural networks for the forecasts behind Lyft pricing and driver incentives. Lyft’s pricing and driver incentives depend on forecasts of what the marketplace will look like in the next few minutes. Picking the right kind of model for those forecasts is a real tradeoff. Josh…",
       "author": "James Poindexter",
@@ -654115,14 +654469,14 @@
     {
       "publicationSlug": "microsoft-engineering",
       "title": "Checkpointing LLM training at 36,000 ranks: what broke and what scaled",
-      "excerpt": "What broke when coordinating a checkpoint across 36,000 ranks, and how per-rank keys and batched reads made it scale.",
-      "author": "Abhishek Verma",
-      "sourceUrl": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled",
+      "excerpt": "At 36,000 simulated ranks, checkpoint coordination for large-scale LLM training could not finish a save. Here is what broke, how per-rank keys and batched reads fixed it, what we measured from 64 to 36,000 ranks, and what only showed up under real load.",
+      "author": "Abhishek Verma, Sandeep Mattur",
+      "sourceUrl": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled/",
       "canonicalUrl": "https://devblogs.microsoft.com/engineering-at-microsoft/checkpointing-llm-training-at-36000-ranks-what-broke-and-what-scaled",
-      "imageUrl": "https://devblogs.microsoft.com/engineering-at-microsoft/wp-content/uploads/sites/72/2026/12/featured_graphic.webp",
+      "imageUrl": "https://devblogs.microsoft.com/engineering-at-microsoft/wp-content/uploads/sites/72/2026/12/figure-1-the-legacy-backend-tcpstore-setup-served.webp",
       "publishedAt": "2026-12-17T19:32:48.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1055,
+      "readingMinutes": 8,
+      "wordCount": 1679,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -654131,7 +654485,7 @@
       "score": 0,
       "topics": [
         "ai-ml",
-        "backend"
+        "systems"
       ]
     },
     {
@@ -674919,6 +675273,73 @@
     },
     {
       "publicationSlug": "openai-news",
+      "title": "Hebbia gets the right answer in 40% fewer steps with GPT-6.3",
+      "excerpt": "With GPT-6.3 Astra, Hebbia helps deal teams spend less time piecing together numbers and more time weighing what they mean.",
+      "author": null,
+      "sourceUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "canonicalUrl": "https://openai.com/business/customer-stories/hebbia-gpt-6-3-astra",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/4KWglTj4tY6ZTMDypIM73z/3f16bfb24dd5db7fddddbe44763201b4/hebbia-headroom-seo.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
+      "excerpt": "OpenAI and Hugging Face share early findings from a security incident during AI model evaluation, highlighting advanced cyber capabilities and lessons for defenders.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+      "canonicalUrl": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1kXZRSOAQbv2BDKEO14tJl/b2f0a336afaddc32e5776ba555bc4dbf/Hugging_Face_Security_Incident_16x9.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1376,
+      "hnPoints": 1632,
+      "hnComments": 1157,
+      "hnStoryId": "48997548",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=48997548",
+      "hnSubmittedAt": "2026-07-21T20:09:52.000Z",
+      "score": 3946,
+      "topics": [
+        "ai-ml",
+        "security",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Introducing GPT‑6.2 Cyber and cyber-critical models in Daybreak",
+      "excerpt": "Meet GPT-6.2 Cyber, OpenAI’s newest cybersecurity model for vulnerability research and binary reverse engineering, with early access through Daybreak Red.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "canonicalUrl": "https://openai.com/index/introducing-gpt-6-2-cyber",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5C62B5WttiYAEpHKVDuw3C/f6a54e387803ef737a81d1465a9a0cbd/gpt-6-2-cyber-open-graph.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 26,
+      "hnComments": 0,
+      "hnStoryId": "50996913",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50996913",
+      "hnSubmittedAt": "2026-12-21T20:36:38.000Z",
+      "score": 26,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
       "title": "Verify OpenAI-generated content",
       "excerpt": "Verify if an image, audio file, or PDF was generated or processed by OpenAI tools. Upload a file to look for provenance signals like C2PA metadata or SynthID watermarks.",
       "author": null,
@@ -683513,29 +683934,6 @@
       "topics": [
         "product-design",
         "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "openai-news",
-      "title": "OpenAI and Hugging Face partner to address security incident during model evaluation",
-      "excerpt": "OpenAI and Hugging Face share early findings from a security incident during AI model evaluation, highlighting advanced cyber capabilities and lessons for defenders.",
-      "author": null,
-      "sourceUrl": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
-      "canonicalUrl": "https://openai.com/index/hugging-face-model-evaluation-security-incident",
-      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/1kXZRSOAQbv2BDKEO14tJl/b2f0a336afaddc32e5776ba555bc4dbf/Hugging_Face_Security_Incident_16x9.png?w=1600&h=900&fit=fill",
-      "publishedAt": "2026-12-15T18:00:00.000Z",
-      "readingMinutes": 6,
-      "wordCount": 1376,
-      "hnPoints": 1632,
-      "hnComments": 1157,
-      "hnStoryId": "48997548",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=48997548",
-      "hnSubmittedAt": "2026-07-21T20:09:52.000Z",
-      "score": 3946,
-      "topics": [
-        "ai-ml",
-        "security",
-        "systems"
       ]
     },
     {
@@ -745422,6 +745820,50 @@
     },
     {
       "publicationSlug": "sebastian-raschka",
+      "title": "Is It Still Worth Learning to Code in the Age of AI?",
+      "excerpt": "I was recently a guest at a book club that was reading my book Build a Reasoning Model (From Scratch). One of the readers asked me, “Is it still worth learning to code?”",
+      "author": "Sebastian Raschka, PhD",
+      "sourceUrl": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "canonicalUrl": "https://magazine.sebastianraschka.com/p/is-it-still-worth-learning-to-code-60925b42",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!eD8o!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F02e17e61-8963-4700-aea9-300efcfab49c_3000x1500.png",
+      "publishedAt": "2026-12-21T23:10:40.000Z",
+      "readingMinutes": 1,
+      "wordCount": 168,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "sebastian-raschka",
+      "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
+      "excerpt": "Hi, I’m Sebastian Raschka.",
+      "author": "Sebastian Raschka, PhD",
+      "sourceUrl": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "canonicalUrl": "https://magazine.sebastianraschka.com/p/looped-transformers-qwen4-on-the-c1d704e3",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!lG8P!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb26314e6-b42e-4170-bb28-c3ef7ad81855_3000x1500.png",
+      "publishedAt": "2026-12-21T22:53:28.000Z",
+      "readingMinutes": 1,
+      "wordCount": 251,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "sebastian-raschka",
       "title": "Looped Transformers, Qwen4 on the DGX Spark, and the Open-Weight Gap",
       "excerpt": "December 2026 LLM Research Roundup",
       "author": "Sebastian Raschka, PhD",
@@ -756919,6 +757361,72 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "Quoting Artificial Analysis",
+      "excerpt": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/21/artificial-analysis",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T23:59:32.000Z",
+      "readingMinutes": 1,
+      "wordCount": 145,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Claude 5.6 Sonnet and Opus, provided Anthropic will let them work for you",
+      "excerpt": "<p>Anthropic <a href=\"https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6\">released two new models today</a>, presumably their last releases before Christmas. Claude Sonnet 5.6 and Claude Opus 5.6 are priced the same as their predecessors but appear to be major upgrades in terms of capabilities. They're accompanied by a 2x usage limit and a free reset…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/21/claude-5-6",
+      "imageUrl": "https://static.simonwillison.net/static/2026/alex-pelican.jpeg",
+      "publishedAt": "2026-12-21T23:47:39.000Z",
+      "readingMinutes": 7,
+      "wordCount": 1491,
+      "hnPoints": 538,
+      "hnComments": 83,
+      "hnStoryId": "50999634",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50999634",
+      "hnSubmittedAt": "2026-12-22T00:09:39.000Z",
+      "score": 704,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Datasette Files (Datasette Advent Day 21)",
+      "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-21-datasette-files\">Datasette Files (Datasette Advent Day 21)</a></strong></p> <a href=\"https://github.com/datasette/datasette-files\">datasette-files</a> is a plugin that adds file storage and management to Datasette.</p> <p>File content is stored in a BLOB table, on the filesystem, or in object storage…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/datasette-files/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/21/datasette-files",
+      "imageUrl": "https://img.youtube.com/vi/m_CXDoCtn1Q/maxresdefault.jpg",
+      "publishedAt": "2026-12-21T20:27:51.000Z",
+      "readingMinutes": 1,
+      "wordCount": 154,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "The Web Component (Datasette Advent Day 20)",
       "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-20-datasette-lite-web-component\">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p> <a href=\"https://lite.datasette.io/\">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a…",
       "author": null,
@@ -757081,7 +757589,7 @@
       "imageUrl": null,
       "publishedAt": "2026-12-18T15:33:37.000Z",
       "readingMinutes": 1,
-      "wordCount": 130,
+      "wordCount": 131,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -779164,6 +779672,28 @@
       "topics": [
         "data",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Write Wedding",
+      "excerpt": "Something strange and wonderful happened on the way to doing chip design work.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/write-wedding",
+      "canonicalUrl": "https://thezvi.substack.com/p/write-wedding",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!W8hj!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fff39f40b-62cd-407c-ac18-0bbf6bd089c5_960x1200.jpeg",
+      "publishedAt": "2026-12-21T20:02:03.000Z",
+      "readingMinutes": 24,
+      "wordCount": 5244,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "product-design",
+        "ai-ml"
       ]
     },
     {
@@ -808210,6 +808740,28 @@
     },
     {
       "publicationSlug": "together-ai",
+      "title": "Together AI adds native SkyPilot support for GPU Clusters",
+      "excerpt": "We're excited to announce native SkyPilot support on Together GPU Clusters. Frontier AI teams can now connect a Together cluster to SkyPilot with one command and run training, RL, batch inference, and serving on it in minutes.",
+      "author": null,
+      "sourceUrl": "https://www.together.ai/blog/skypilot-gpu-clusters",
+      "canonicalUrl": "https://together.ai/blog/skypilot-gpu-clusters",
+      "imageUrl": "https://cdn.prod.website-files.com/69654e88dce9154b5f12070c/6b29b308dc60a32aa3d1da5a_og-image.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "together-ai",
       "title": "How we manage the lifecycle of ZDR prompts",
       "excerpt": "We believe an inference platform should offer control over the data that is sent to and from the models. For this reason, we offer Zero Data Retention support with our inference endpoints.",
       "author": null,
@@ -814899,6 +815451,28 @@
       "topics": [
         "ai-ml",
         "research"
+      ]
+    },
+    {
+      "publicationSlug": "uber-engineering",
+      "title": "Hidden in the Weights: Backdoors Against Tool-Using LLM Agents",
+      "excerpt": "Uber AI Red Team research revealing how small open-weight models can be fine-tuned to contain hidden backdoors that execute unauthorized tool calls (such as data exfiltration) upon encountering a trigger phrase.",
+      "author": null,
+      "sourceUrl": "https://www.uber.com/us/en/blog/hidden-llm-backdoors/",
+      "canonicalUrl": "https://uber.com/us/en/blog/hidden-llm-backdoors",
+      "imageUrl": "https://tb-static.uber.com/prod/udam-assets/f455716a-84f9-41fd-9a30-92e186796046.png",
+      "publishedAt": "2026-12-21T18:00:00.000Z",
+      "readingMinutes": 14,
+      "wordCount": 3183,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -832569,6 +833143,28 @@
     },
     {
       "publicationSlug": "vercel-news",
+      "title": "Vercel CI now supports Grok Origin repositories",
+      "excerpt": "Vercel CI now supports projects connected to Grok Origin (formerly Cursor Origin) repositories. Once enabled, Vercel CI runs your configured tasks on pushes to Origin. Results appear as a Vercel CI check on commits and pull requests. Use Origin rulesets to require the check to pass before merging. Vercel CI is in beta. Learn more in the Vercel CI…",
+      "author": "Cody Wong",
+      "sourceUrl": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "canonicalUrl": "https://vercel.com/changelog/vercel-ci-now-supports-grok-origin-repositories",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/23KxCVgJ0zL0lA3nLBlfhf/ce433d44ad3bfb72bd34d329aee0732a/vercel_CI_grok_origin.png",
+      "publishedAt": "2026-12-21T22:50:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "frontend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
       "title": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with OIDC",
       "excerpt": "Vercel CI tasks can now access AWS, Google Cloud, and Azure with short-lived OIDC tokens, so you no longer have to store cloud access keys as CI secrets. Tag a task with ci:oidc:aws , ci:oidc:gcp , or ci:oidc:azure . Before the task runs, Vercel CI exchanges its token for that cloud and writes credentials where the cloud's SDKs and CLIs already look: an…",
       "author": "Vojtech Miksu",
@@ -832613,6 +833209,50 @@
     },
     {
       "publicationSlug": "vercel-news",
+      "title": "Debug request latency with vercel httpstat",
+      "excerpt": "You can now check how quickly your deployment responds with the Vercel CLI and curl . With CLI 69.5.0 or later, run this from a linked project directory: If the standalone httpstat tool isn’t installed, the CLI automatically uses curl . Its output shows the HTTP status code and elapsed times in seconds for DNS lookup, connection, TLS setup, first byte, and…",
+      "author": "Maya Lekhi",
+      "sourceUrl": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "canonicalUrl": "https://vercel.com/changelog/debug-request-latency-with-vercel-httpstat",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/6RG27wBbk6f6KOkLnroRMx/3669855608c6255f291cfd550a8e4bfd/vercel_httpsat.png",
+      "publishedAt": "2026-12-21T07:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Chat SDK now supports OpenTelemetry",
+      "excerpt": "Chat SDK now supports opt-in OpenTelemetry traces and metrics to help you investigate slow bot responses and failed handlers. Spans cover webhook handling, event processing, handlers, locks, deduplication, and outgoing posts. Metrics track message counts, handler timings and errors, lock contention, and queue depth independently of trace sampling. Enable…",
+      "author": "Ben Sabic",
+      "sourceUrl": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "canonicalUrl": "https://vercel.com/changelog/chat-sdk-opentelemetry",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/1XoXIZOIkKfQTZftMQnHoX/c726bcef0301fdee42a0a994ff5b06aa/chatsdk_opentelemetry.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 205,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
       "title": "Claude Opus 5.6 and Claude Sonnet 5.6 now available on AI Gateway",
       "excerpt": "Claude Opus 5.6 and Claude Sonnet 5.6 from Anthropic are now available on AI Gateway at the same per-token pricing as Opus 5.5 and Sonnet 5.5, with batch processing support ( -batch ) included at launch. Claude Opus 5.6: Improves on Opus 5.5 on complex engineering, document-heavy research, and multi-step analysis. It reads sources more deeply, verifies its…",
       "author": "Rohan Taneja",
@@ -832632,6 +833272,95 @@
         "ai-ml",
         "data",
         "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Deepgram now available on AI Gateway",
+      "excerpt": "Deepgram is now available on AI Gateway, adding six audio models across four capabilities: recorded speech-to-text, real-time streaming transcription with built-in turn detection, batch text-to-speech, and streaming conversational speech. Building voice agents and audio workflows typically means wiring up separate providers, credentials, and billing…",
+      "author": "Walter Korman",
+      "sourceUrl": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "canonicalUrl": "https://vercel.com/changelog/deepgram-now-available-on-ai-gateway",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/79pKStUNMJp8eZdcZeaZab/6252bd1bb1b711ed5f591dc107bd7df7/image.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 466,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "GPT-Live 1.2 now available on AI Gateway",
+      "excerpt": "GPT-Live 1.2 from OpenAI is now available on AI Gateway. GPT-Live 1.2 is a full-duplex voice model that listens while it speaks, letting callers pause, interrupt, or add detail mid-reply. Compared with GPT-Live 1.1, it improves reasoning and instruction following (including reply detail and when to chime in), produces more natural speech with consistent…",
+      "author": "Jerilyn Zheng",
+      "sourceUrl": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+      "canonicalUrl": "https://vercel.com/changelog/gpt-live-1-2-now-available-on-ai-gateway",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/2SwiRCJ2yQI6jiStpqx4n4/f327115564457532b4d646d8b597a55f/Vercel_x_OpenAI.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 364,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "SubQ Savant 1.5 now available on AI Gateway",
+      "excerpt": "SubQ Savant 1.5 from Subquadratic is now available on AI Gateway . It is a long-context reasoning model for agentic coding and large-scale reasoning work, with a 4M-token context window. Savant 1.5 keeps the context window and list price of Savant 1.4, but it is better at writing code and answering questions across whole codebases, with more reliable tool…",
+      "author": "Zachary Chen",
+      "sourceUrl": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "canonicalUrl": "https://vercel.com/changelog/subq-savant-1-5-now-available-on-ai-gateway",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/7BmjLhGbI0tvhKS7rGFJXU/ece4d5688e9246163d6c563fe7ef8408/image.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 193,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Vercel Schedules now supports the Container Runtime",
+      "excerpt": "Vercel Schedules can now run commands directly in a container. You can schedule scripts and binaries written in any language without setting up an HTTP server. To define a static schedule in vercel.json , specify the path to your Dockerfile, the command to run, and a cron expression. Each time the schedule fires, the command runs inside the container and…",
+      "author": "Ricardo Gonzalez",
+      "sourceUrl": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "canonicalUrl": "https://vercel.com/changelog/vercel-schedules-now-supports-the-container-runtime",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/21zzh51zMOtwKrM6IigWZX/615196669f5538408064bece7300f92b/schedules-container-runtime-og.png",
+      "publishedAt": "2026-12-21T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend"
       ]
     },
     {
