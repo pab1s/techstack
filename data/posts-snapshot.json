@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-22T12:46:31.107Z",
+  "generatedAt": "2026-12-23T12:25:20.269Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -5264,6 +5264,28 @@
       "topics": [
         "frontend",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "apple-machine-learning",
+      "title": "It Takes Two to Match: Co-Evolving Generative Retriever with Reinforcement Learning",
+      "excerpt": "Retrieval is the first stage of modern search and advertising systems, selecting a candidate set from a large item universe for downstream ranking and auction. Recent work increasingly leverages LLMs to improve retrieval through query expansion, data synthesis, and retrieval-feedback training. However, the generative component is typically used for…",
+      "author": null,
+      "sourceUrl": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "canonicalUrl": "https://machinelearning.apple.com/research/co-evolving-generative-retriever",
+      "imageUrl": "https://mlr.cdn-apple.com/media/Home_1200x630_48225d82e9.png",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -37089,6 +37111,28 @@
       "topics": [
         "ai-ml",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "astral-codex-ten",
+      "title": "The Terrible Two",
+      "excerpt": "...",
+      "author": "Scott Alexander",
+      "sourceUrl": "https://www.astralcodexten.com/p/the-terrible-two",
+      "canonicalUrl": "https://astralcodexten.com/p/the-terrible-two",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Kwye!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F9c2d9afb-8257-4f5b-a7d4-bc41dd131882_630x481.png",
+      "publishedAt": "2026-12-22T21:45:26.000Z",
+      "readingMinutes": 12,
+      "wordCount": 2648,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "culture",
+        "ai-ml"
       ]
     },
     {
@@ -80759,6 +80803,29 @@
       "topics": [
         "backend",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "aws-architecture",
+      "title": "How QyrusAI lowered mobile testing costs by 79% with Amazon Bedrock AgentCore",
+      "excerpt": "QyrusAI built AI Session on Amazon Bedrock AgentCore and AWS Device Farm and estimates it lowers mobile testing costs by 79%, with reviewable evidence from real Android and iOS devices. See how QyrusAI turns a natural-language test objective into a managed, auditable agent run on AWS.",
+      "author": "Ameet Deshpande",
+      "sourceUrl": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore/",
+      "canonicalUrl": "https://aws.amazon.com/blogs/architecture/how-qyrusai-lowered-mobile-testing-costs-by-79-with-amazon-bedrock-agentcore",
+      "imageUrl": "https://d2908q01vomqb2.cloudfront.net/fc074d501302eb2b93e2554793fcaf50b3bf7291/2026/12/21/ARCHBLOG-1709-featured-image-1121x630.png",
+      "publishedAt": "2026-12-22T21:07:23.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2889,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "mobile",
+        "backend",
+        "product-design"
       ]
     },
     {
@@ -146389,6 +146456,74 @@
       "topics": [
         "ai-ml",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "cloudflare-blog",
+      "title": "Introducing Autonomous WAF: The attack is in the pattern",
+      "excerpt": "AI agents probe applications with requests that look harmless one at a time. Autonomous WAF watches how a zone's traffic behaves over minutes, spots attack campaigns and anomalies, and recommends a rule to stop them. It’s available in closed beta and will be an optional feature of Cloudflare WAF.",
+      "author": "Juan Miguel Cejuela (Juanmi)",
+      "sourceUrl": "https://blog.cloudflare.com/autonomous-waf/",
+      "canonicalUrl": "https://blog.cloudflare.com/autonomous-waf",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png",
+      "publishedAt": "2026-12-22T20:50:57.000Z",
+      "readingMinutes": 12,
+      "wordCount": 2561,
+      "hnPoints": 3,
+      "hnComments": 1,
+      "hnStoryId": "51014403",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51014403",
+      "hnSubmittedAt": "2026-12-22T21:58:17.000Z",
+      "score": 5,
+      "topics": [
+        "security",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "cloudflare-blog",
+      "title": "How we built UDP flood protection for Cloudflare Realtime",
+      "excerpt": "Cloudflare Realtime powers global, high-performance real-time products. After a traffic burst caused an incident in 2025, we built our own anti-DoS protection using eBPF socket filters at the edge.",
+      "author": "Tristan-Mihai Radulescu",
+      "sourceUrl": "https://blog.cloudflare.com/dos-protection-stun-turn/",
+      "canonicalUrl": "https://blog.cloudflare.com/dos-protection-stun-turn",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFFRWFRMCK943B4DKW7HVQF.png",
+      "publishedAt": "2026-12-22T18:28:16.000Z",
+      "readingMinutes": 11,
+      "wordCount": 2475,
+      "hnPoints": 2,
+      "hnComments": 1,
+      "hnStoryId": "51011006",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51011006",
+      "hnSubmittedAt": "2026-12-22T18:30:06.000Z",
+      "score": 4,
+      "topics": [
+        "systems",
+        "culture",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "cloudflare-blog",
+      "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+      "excerpt": "Incident response calls have jumped 3,000% since December 1 as attackers deploy agentic frameworks against non-production sites, APIs, and stolen tokens. Here is how those attacks unfold and how to block them.",
+      "author": "Blake Darché",
+      "sourceUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+      "canonicalUrl": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks",
+      "imageUrl": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png",
+      "publishedAt": "2026-12-22T17:10:18.000Z",
+      "readingMinutes": 12,
+      "wordCount": 2596,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "security",
+        "ai-ml",
+        "backend"
       ]
     },
     {
@@ -312112,6 +312247,28 @@
     },
     {
       "publicationSlug": "discord-engineering",
+      "title": "Discord Update: December 22, 2026",
+      "excerpt": "Check out the finer details of the more technical fixes recently implemented in Discord.",
+      "author": null,
+      "sourceUrl": "https://discord.com/blog/discord-update-december-22-2026",
+      "canonicalUrl": "https://discord.com/blog/discord-update-december-22-2026",
+      "imageUrl": "https://cdn.prod.website-files.com/5f9072399b2640f14d6a2bf4/657a71a24b4bc2f1879762ea_Winter_December.png",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "discord-engineering",
       "title": "Shed the Load: How Discord Sheds the Right Traffic When Things Go Wrong",
       "excerpt": "Not all traffic is equal. Here's how Discord tags every request with a tier and uses tier-aware circuit breakers to shed typing events before chat ever feels it.",
       "author": null,
@@ -350260,6 +350417,28 @@
       "topics": [
         "data",
         "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "exponential-view",
+      "title": "🔮🔒 Six things to do before the next cyberattack",
+      "excerpt": "A Christmas checklist to get your household ready for disruption",
+      "author": "Nathan Warren",
+      "sourceUrl": "https://www.exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks",
+      "canonicalUrl": "https://exponentialview.co/p/family-guide-to-surviving-the-cyber-attacks",
+      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/7b454669-8a1f-4a59-b370-f87be4f22654_1344x756.jpeg",
+      "publishedAt": "2026-12-22T16:40:34.000Z",
+      "readingMinutes": 3,
+      "wordCount": 714,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -396178,6 +396357,28 @@
     },
     {
       "publicationSlug": "github-engineering",
+      "title": "What if your data analytics agent can learn in between requests?",
+      "excerpt": "This is a first step toward a self-improving analytics agent.",
+      "author": "Tobias Tschuemperlin",
+      "sourceUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/",
+      "canonicalUrl": "https://blog.github.com/ai-and-ml/github-copilot/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream",
+      "imageUrl": "https://blog.github.com/media/blog/qubot-season-two-how-githubs-in-house-analytics-agent-learned-to-dream/nightly-query-library-pipeline.png",
+      "publishedAt": "2026-12-22T16:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1222,
+      "hnPoints": 4,
+      "hnComments": 0,
+      "hnStoryId": "51013690",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51013690",
+      "hnSubmittedAt": "2026-12-22T21:14:22.000Z",
+      "score": 4,
+      "topics": [
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "github-engineering",
       "title": "Highlights from Git 2.98",
       "excerpt": "Git 2.98 speeds up pushes into large repositories and improves performance for repositories sharing objects through alternates, while the project prepares for Git 3.0.",
       "author": "Elijah Newren",
@@ -402962,6 +403163,28 @@
       "topics": [
         "systems",
         "data"
+      ]
+    },
+    {
+      "publicationSlug": "google-deepmind",
+      "title": "Bringing real-time security oversight to AI agents",
+      "excerpt": "An early assessment of Google DeepMind’s built-in security oversight agent.",
+      "author": null,
+      "sourceUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
+      "canonicalUrl": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents",
+      "imageUrl": "https://lh3.googleusercontent.com/ZhM8IQLqznSEvNgPz5cIS2Y8XdnM8v8VvXVpNyuyVQPm0uEnw4t1nJL6CN2Z2lkL4lRbnvCu7PaHQ789CKLIU87IINwXApI9c25vTQCgracm9nPIrw=w528-h297-n-nu-rw-lo",
+      "publishedAt": "2026-12-22T14:02:46.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 3,
+      "hnComments": 1,
+      "hnStoryId": "51006894",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51006894",
+      "hnSubmittedAt": "2026-12-22T14:07:26.000Z",
+      "score": 5,
+      "topics": [
+        "ai-ml",
+        "security"
       ]
     },
     {
@@ -411433,6 +411656,51 @@
     },
     {
       "publicationSlug": "google-developers",
+      "title": "Disaggregated Serving for Hybrid MoE Models: Scaling GLM-5.3-Flash on Ironwood TPU with SGLang-TorchTPU",
+      "excerpt": "This technical deep dive explores serving GLM-5.3-Flash on Ironwood TPU using SGLang-TorchTPU. We details runtime kernel heuristics, targeted XLA fusions, and single-host prefill/decode topology choices that achieve up to 45k tok/s/chip—outperforming colocated setups by +15% to +62% throughput.",
+      "author": "Linkun Chen",
+      "sourceUrl": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu/",
+      "canonicalUrl": "https://developers.googleblog.com/disaggregated-serving-for-hybrid-moe-models-scaling-glm-53-flash-on-ironwood-tpu-with-sglang-torchtpu",
+      "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Header_Image_ZRBMWft.2e16d0ba.fill-1200x600.jpg",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "google-developers",
+      "title": "How Google Builds a Data Center Supply Chain AI Platform with ADK and MCP",
+      "excerpt": "Reconciling 100+ data sources across Google's data center supply chain requires deterministic control and strict governance. This post walks through how we built a unified Agent Development Kit and Remote MCP platform over Spanner, BigQuery, and agent search in Gemini, serving both operations teams and IDE coding agents through one entry boundary IAM…",
+      "author": "Nick Roan",
+      "sourceUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+      "canonicalUrl": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp",
+      "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/meta_hydrogen_1200x630.2e16d0ba.fill-1200x600.jpg",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "security",
+        "ai-ml",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "google-developers",
       "title": "Using decision models with A2UI",
       "excerpt": "A2UI is an open protocol that lets an AI agent show a user interface instead of only text. The agent...",
       "author": "Greg Spencer",
@@ -413570,7 +413838,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Go_Logo_-_Blue.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2026-08-11T00:00:00.000Z",
       "readingMinutes": 10,
-      "wordCount": 2228,
+      "wordCount": 2246,
       "hnPoints": 444,
       "hnComments": 542,
       "hnStoryId": "49261133",
@@ -416714,7 +416982,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Rev21Flash_16x9_RD2-V01.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-09-25T00:00:00.000Z",
       "readingMinutes": 2,
-      "wordCount": 409,
+      "wordCount": 427,
       "hnPoints": 540,
       "hnComments": 279,
       "hnStoryId": "45375845",
@@ -417070,7 +417338,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini2.5Flash-16x9-Alt_RD1-V01.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-08-26T00:00:00.000Z",
       "readingMinutes": 4,
-      "wordCount": 876,
+      "wordCount": 894,
       "hnPoints": 1093,
       "hnComments": 475,
       "hnStoryId": "45026719",
@@ -417179,8 +417447,8 @@
       "canonicalUrl": "https://developers.googleblog.com/en/introducing-gemma-3-270m",
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma3-270M_Metadata_RD2-V02.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-08-14T00:00:00.000Z",
-      "readingMinutes": 2,
-      "wordCount": 543,
+      "readingMinutes": 3,
+      "wordCount": 561,
       "hnPoints": 824,
       "hnComments": 317,
       "hnStoryId": "44902148",
@@ -418502,7 +418770,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/gemini_2-5_pro_claybrook__dev_her.2e16d0ba.fill-1200x600.jpg",
       "publishedAt": "2025-05-06T00:00:00.000Z",
       "readingMinutes": 3,
-      "wordCount": 624,
+      "wordCount": 642,
       "hnPoints": 708,
       "hnComments": 686,
       "hnStoryId": "43906018",
@@ -418682,8 +418950,8 @@
       "canonicalUrl": "https://developers.googleblog.com/en/gemma-3-quantized-aware-trained-state-of-the-art-ai-to-consumer-gpus",
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemma3_Quantized-meta.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-18T00:00:00.000Z",
-      "readingMinutes": 3,
-      "wordCount": 755,
+      "readingMinutes": 4,
+      "wordCount": 773,
       "hnPoints": 602,
       "hnComments": 276,
       "hnStoryId": "43743337",
@@ -418727,7 +418995,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Gemini-2-5-Flash-ai.dev.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-17T00:00:00.000Z",
       "readingMinutes": 3,
-      "wordCount": 688,
+      "wordCount": 706,
       "hnPoints": 1076,
       "hnComments": 560,
       "hnStoryId": "43720845",
@@ -418903,7 +419171,7 @@
       "imageUrl": "https://storage.googleapis.com/gweb-developer-goog-blog-assets/images/Agent2Agent-Interoperability.2e16d0ba.fill-1200x600.png",
       "publishedAt": "2025-04-09T00:00:00.000Z",
       "readingMinutes": 4,
-      "wordCount": 846,
+      "wordCount": 861,
       "hnPoints": 450,
       "hnComments": 280,
       "hnStoryId": "43631381",
@@ -471021,6 +471289,29 @@
     },
     {
       "publicationSlug": "google-research",
+      "title": "Embedding-free topic discovery in Google Shopping",
+      "excerpt": "Machine Intelligence",
+      "author": null,
+      "sourceUrl": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping/",
+      "canonicalUrl": "https://research.google/blog/embedding-free-topic-discovery-in-google-shopping",
+      "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/original_images/EmbeddingFreeTopicDisc1_Overview.png",
+      "publishedAt": "2026-12-22T15:57:40.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 1,
+      "hnComments": 0,
+      "hnStoryId": "51009936",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51009936",
+      "hnSubmittedAt": "2026-12-22T17:20:43.000Z",
+      "score": 1,
+      "topics": [
+        "security",
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "google-research",
       "title": "Why Europe’s search data sharing mandate puts users’ privacy at risk",
       "excerpt": "Machine Intelligence",
       "author": null,
@@ -476030,7 +476321,7 @@
       "sourceUrl": "https://research.google/blog/android-earthquake-alerts-a-global-system-for-early-warning",
       "canonicalUrl": "https://research.google/blog/android-earthquake-alerts-a-global-system-for-early-warning",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg",
-      "publishedAt": "2025-07-21T00:00:00.000Z",
+      "publishedAt": "2025-07-17T12:00:00.000Z",
       "readingMinutes": 6,
       "wordCount": 1225,
       "hnPoints": 333,
@@ -530533,12 +530824,12 @@
       "publishedAt": "2018-03-17T00:00:00.000Z",
       "readingMinutes": 37,
       "wordCount": 8061,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 403,
+      "hnComments": 148,
+      "hnStoryId": "17047348",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=17047348",
+      "hnSubmittedAt": "2018-05-11T14:04:05.000Z",
+      "score": 699,
       "topics": [
         "research",
         "ai-ml"
@@ -539509,12 +539800,12 @@
       "publishedAt": "2010-10-01T00:00:00.000Z",
       "readingMinutes": 69,
       "wordCount": 15210,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 269,
+      "hnComments": 254,
+      "hnStoryId": "30928081",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=30928081",
+      "hnSubmittedAt": "2022-04-06T03:15:02.000Z",
+      "score": 777,
       "topics": [
         "product-design",
         "research"
@@ -541467,12 +541758,12 @@
       "publishedAt": "2008-12-19T00:00:00.000Z",
       "readingMinutes": 44,
       "wordCount": 9636,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 385,
+      "hnComments": 219,
+      "hnStoryId": "6495358",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=6495358",
+      "hnSubmittedAt": "2013-10-04T13:57:18.000Z",
+      "score": 823,
       "topics": [
         "research",
         "ai-ml"
@@ -542479,12 +542770,12 @@
       "publishedAt": "2026-12-16T00:00:00.000Z",
       "readingMinutes": null,
       "wordCount": null,
-      "hnPoints": 0,
+      "hnPoints": 3,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "50993313",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50993313",
+      "hnSubmittedAt": "2026-12-21T16:59:27.000Z",
+      "score": 3,
       "topics": [
         "ai-ml",
         "data"
@@ -542567,12 +542858,12 @@
       "publishedAt": "2026-12-15T00:00:00.000Z",
       "readingMinutes": null,
       "wordCount": null,
-      "hnPoints": 0,
+      "hnPoints": 4,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "51004224",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51004224",
+      "hnSubmittedAt": "2026-12-22T09:53:00.000Z",
+      "score": 4,
       "topics": [
         "ai-ml",
         "data"
@@ -582479,6 +582770,28 @@
     },
     {
       "publicationSlug": "linkedin-engineering",
+      "title": "Scaling Self-Hosted Temporal at LinkedIn with Application-Layer Payload Compression",
+      "excerpt": "At LinkedIn, we run a large self-hosted Temporal deployment as our internal workflow orchestration platform. Over roughly twelve months, the workload that depends on that platform grew from about 4 million to more than 100 million workflow executions per day - a 25x increase - while spanning 300+ use cases across LinkedIn and running on 100+ MySQL databases.",
+      "author": "Varun Mohta",
+      "sourceUrl": "https://www.linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression",
+      "canonicalUrl": "https://linkedin.com/blog/engineering/infrastructure/scaling-self-hosted-temporal-at-linkedin-with-application-layer-payload-compression",
+      "imageUrl": "https://media.licdn.com/dms/image/v2/D4D08AQGXgtEpH_GEUQ/croft-frontend-shrinkToFit1920/B4DaKem12KHcAY-/0/1797957312500?e=2147483647&v=beta&t=xS4w5eKfHjRUYZBvxzacYTka3zdrNabzXKUxaCvqW34",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "readingMinutes": 10,
+      "wordCount": 2131,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "linkedin-engineering",
       "title": "Liger-Kernel: Towards a multi-DSL kernel library",
       "excerpt": "Large language models are at the heart of many modern AI applications, and training them efficiently requires getting the most out of accelerated computing infrastructure. Making those models faster and more efficient to train is the problem Liger-Kernel was built to solve. We started Liger in 2024 using Triton, which gave us a productive, portable way to…",
       "author": "Jari Kolehmainen",
@@ -585560,12 +585873,12 @@
     },
     {
       "publicationSlug": "lyft-engineering",
-      "title": "Inside Lyft’s Driver team: data science where time and place are everything",
+      "title": "What it’s really like on Lyft’s Driver team (aired Feb 26, 2026)",
       "excerpt": "Data science manager Desmond Chan talks candidly about building data products when location and time are at the center of everything. Every Lyft ride happens at a specific place and a specific time. That makes the data behind the driver experience hard to work with, and it shapes how the team is built. Desmond talked through how the team works with host…",
       "author": "James Poindexter",
       "sourceUrl": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9?source=rss----25cd379abb8---4",
       "canonicalUrl": "https://eng.lyft.com/what-its-really-like-to-do-data-science-on-lyft-s-driver-team-desmond-chan-on-mavens-of-data-bf431e5470c9",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*1cX0_0yekjBjEdYa-Y-5lw.png",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*AHjEcBgyJglQjazxvM3VXw.jpeg",
       "publishedAt": "2026-12-21T01:24:26.000Z",
       "readingMinutes": 1,
       "wordCount": 153,
@@ -585582,15 +585895,15 @@
     },
     {
       "publicationSlug": "lyft-engineering",
-      "title": "Why Lyft lets domain experts, not just engineers, build its AI agents",
+      "title": "Let domain experts build the agents (aired Oct 22, 2026)",
       "excerpt": "ML Engineer Akshay Sharma and Staff Applied Scientist Nick Ung explain how Lyft lets non-engineers build customer-facing AI agents safely. The people who understand customer problems best are often support and product experts, not engineers. Lyft built a platform so they can create the AI agents that help customers, while engineers supply the tools…",
       "author": "James Poindexter",
       "sourceUrl": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6?source=rss----25cd379abb8---4",
       "canonicalUrl": "https://eng.lyft.com/let-domain-experts-build-the-agents-lyft-on-the-data-exchange-6bd3125410b6",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*Uxz5acBnOlASpPJsZE7UyA.png",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*AIV8mlHeUXATthGQZsX1Sw.jpeg",
       "publishedAt": "2026-12-21T01:18:59.000Z",
       "readingMinutes": 1,
-      "wordCount": 171,
+      "wordCount": 165,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -585604,15 +585917,15 @@
     },
     {
       "publicationSlug": "lyft-engineering",
-      "title": "How Lyft turns sparse data into accurate pricing for every ride",
+      "title": "Sparse data doesn’t mean sparse value (aired Dec 8, 2026)",
       "excerpt": "Senior Applied Scientist Alban Zammit explains how Lyft predicts demand for very specific places and times, and how that keeps drivers out of the “wild goose chase.” When Lyft’s pricing model misjudges how many riders will request in one spot, drivers get pulled from farther away, riders cancel, and the drivers who did come end up chasing a moving target.…",
       "author": "James Poindexter",
       "sourceUrl": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a?source=rss----25cd379abb8---4",
       "canonicalUrl": "https://eng.lyft.com/sparse-data-doesnt-mean-sparse-value-lyft-pricing-on-the-analytics-power-hour-930724add57a",
-      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*-2r4QG5WyXF5rRLXjqos_g.png",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*5Y-JXNb7bPBJb0eFgfJ07A.jpeg",
       "publishedAt": "2026-12-21T01:00:19.000Z",
       "readingMinutes": 1,
-      "wordCount": 181,
+      "wordCount": 176,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -585620,8 +585933,8 @@
       "hnSubmittedAt": null,
       "score": 0,
       "topics": [
-        "product-design",
-        "data"
+        "data",
+        "systems"
       ]
     },
     {
@@ -585754,7 +586067,7 @@
       "score": 0,
       "topics": [
         "product-design",
-        "systems"
+        "data"
       ]
     },
     {
@@ -655395,6 +655708,28 @@
     },
     {
       "publicationSlug": "mistral-ai",
+      "title": "Mistral Discovery: Frontier AI in the hands of scientists",
+      "excerpt": "Mistral Discovery is our new research team for science. Open models, datasets and tools built with scientists in physics, chemistry and mathematics.",
+      "author": null,
+      "sourceUrl": "https://mistral.ai/news/mistral-discovery/",
+      "canonicalUrl": "https://mistral.ai/news/mistral-discovery",
+      "imageUrl": "https://mistral.ai/cms-media/api/media/file/Social%20post.png",
+      "publishedAt": "2026-12-22T12:00:42.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 1518,
+      "hnComments": 311,
+      "hnStoryId": "51008586",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51008586",
+      "hnSubmittedAt": "2026-12-22T15:58:09.000Z",
+      "score": 2140,
+      "topics": [
+        "product-design",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "mistral-ai",
       "title": "Mistral 5. Nano and Flash",
       "excerpt": "",
       "author": null,
@@ -675202,6 +675537,73 @@
       "score": 0,
       "topics": [
         "culture",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
+      "excerpt": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "canonicalUrl": "https://openai.com/index/chatgpt-financial-services-updates",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7grEDs8TbEn0oohKk5BL6v/557f45a869cbd24edbaeea72e960d4c0/chatgpt-financial-services-updates-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-22T19:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "excerpt": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/openai-safety-cases-update",
+      "canonicalUrl": "https://openai.com/index/openai-safety-cases-update",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/7v0moGx7kByo8Yp7Huwmbm/37b1e951d2900a2f4ee865d0e97c2325/openai-safety-cases-update-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-22T12:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 73,
+      "hnComments": 25,
+      "hnStoryId": "51015090",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51015090",
+      "hnSubmittedAt": "2026-12-22T22:40:46.000Z",
+      "score": 123,
+      "topics": [
+        "ai-ml",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "openai-news",
+      "title": "Opening an OpenAI Office in Canada",
+      "excerpt": "OpenAI is opening an office in Toronto and hiring locally. See how Canadian companies use AI to manage inventory and review financial documents.",
+      "author": null,
+      "sourceUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "canonicalUrl": "https://openai.com/index/opening-an-openai-office-in-canada",
+      "imageUrl": "https://images.ctfassets.net/kftzwdyauwt9/5ji75NZ735JMfLrwVB0NE6/bad88d6bd802f6ddcbd2ab011268cef3/canada-office-social.png?w=1600&h=900&fit=fill",
+      "publishedAt": "2026-12-22T00:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
         "systems"
       ]
     },
@@ -744895,6 +745297,28 @@
     },
     {
       "publicationSlug": "sakana-ai",
+      "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
+      "excerpt": "左から、Sakana AIの飯塚航己、DeNAの加茂雄亮さん、Sakana AIの大村壮太 経営幹部から約70人へ。新規事業、投資戦略、海外展開での活用 DeNAグループエグゼクティブ, IT本部 AI・データ戦略統括部 統括部長・加茂雄亮さんに、Sakana AIのプロダクト責任者・大村壮太と、Sakana Marlinのプロダクトオーナー・飯塚航己が話を伺いました。 この記事のポイント Sakana Marlinの利用は、経営幹部から新規事業、投資戦略、海外展開のメンバーへ広がり、約70人に 選んだ理由は、調査の品質が一定の水準で安定していることと、コストの分かりやすさ 新規事業の仮説検証、投資の初期判断、海外の規制の下調べなどに活用 大村…",
+      "author": "Sakana AI",
+      "sourceUrl": "https://sakana.ai/dena-marlin/",
+      "canonicalUrl": "https://sakana.ai/dena-marlin",
+      "imageUrl": "https://sakana.ai/assets/dena-marlin/thumbnail.jpg",
+      "publishedAt": "2026-12-22T15:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 367,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "sakana-ai",
       "title": "Sakana Code and Fugu Max v2: Closing the Loop for Evolving Agents",
       "excerpt": "Benchmark details (click to expand)",
       "author": "Sakana AI",
@@ -745028,14 +745452,14 @@
     {
       "publicationSlug": "sakana-ai",
       "title": "Sakana Namazu Small",
-      "excerpt": "（English Announcement Below.） Sakana AIは本日、Sakana Namazu Smallを発表します。Sakana Namazu Smallは、NVIDIA®社のオープンモデルであるNVIDIA Nemotron™ 3 Nanoのベースモデル（事前学習モデル）に対して、継続事前学習から事後学習までを自社で行った、300億パラメータの大規模言語モデル（LLM）です。 Sakana Namazu で培った事後学習技術に加えて、今回新たに開発した継続事前学習ならびに事後学習技術を、手元の環境で動かせるサイズのモデルに適用しました。Sakana Namazuは、オープンモデルを土台に私たちの事後学習技術で仕上げたモデルの名称で、Sakana Namazu…",
+      "excerpt": "（English Announcement Below.） 更新（2026年12月15日） オンプレミスでの提供に関する詳細のお知らせ時期を、当初の「2026年12月前半」から「2027年1月以降」に変更しました。 Sakana AIは本日、Sakana Namazu Smallを発表します。Sakana Namazu Smallは、NVIDIA®社のオープンモデルであるNVIDIA Nemotron™ 3 Nanoのベースモデル（事前学習モデル）に対して、継続事前学習から事後学習までを自社で行った、300億パラメータの大規模言語モデル（LLM）です。 Sakana Namazu…",
       "author": "Sakana AI",
       "sourceUrl": "https://sakana.ai/namazu-small/",
       "canonicalUrl": "https://sakana.ai/namazu-small",
       "imageUrl": "https://sakana.ai/assets/namazu-small/hero.png",
       "publishedAt": "2026-11-24T15:00:00.000Z",
       "readingMinutes": 6,
-      "wordCount": 1314,
+      "wordCount": 1349,
       "hnPoints": 0,
       "hnComments": 0,
       "hnStoryId": null,
@@ -757361,6 +757785,116 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "Quoting Boris Cherny",
+      "excerpt": "<blockquote cite=\"https://borischerny.com/ai/2026/12/21/software-singularity.html\"><p>When Claude Code launched in February 2025, Claude wrote a low single-digit percentage of the code merged at Anthropic. Fifteen months later, it wrote more than 80%. Today it’s nearly <a href=\"https://www.youtube.com/watch?v=Ghu6Od2nCuA\">100%</a>, and I haven’t written a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/23/boris-cherny",
+      "imageUrl": null,
+      "publishedAt": "2026-12-23T10:29:47.000Z",
+      "readingMinutes": 1,
+      "wordCount": 192,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)",
+      "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-22-opentelemetry-traces\">Using OpenTelemetry Traces in Datasette to fix slow SQL (Datasette Advent Day 22)</a></strong></p> Alex Garcia added <a href=\"https://docs.datasette.io/en/latest/internals.html#opentelemetry\">OpenTelemetry support to Datasette</a> earlier this year. In <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/22/opentelemetry-traces",
+      "imageUrl": "https://img.youtube.com/vi/37mhB09h6E4/maxresdefault.jpg",
+      "publishedAt": "2026-12-22T23:58:27.000Z",
+      "readingMinutes": 1,
+      "wordCount": 194,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "datasette-export-database 0.3a3",
+      "excerpt": "<p><strong>Release:</strong> <a href=\"https://github.com/datasette/datasette-export-database/releases/tag/0.3a3\">datasette-export-database 0.3a3</a></p> <blockquote> <ul> <li>Fixed a bug where exporting a database with a malicious filename could trigger code execution. <a href=\"https://github.com/datasette/datasette-export-database/issues/8\">#8</a></li>…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/datasette-export-database/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/22/datasette-export-database",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:57:20.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "llm-anthropic 0.32",
+      "excerpt": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/llm-anthropic/releases/tag/0.32\">llm-anthropic 0.32</a></p> <blockquote> <ul> <li>Added models <code>claude-opus-5.6</code> and <code>claude-sonnet-5.6</code> <a href=\"https://github.com/simonw/llm-anthropic/issue/110\">#110</a></li> </ul> </blockquote> <p>Tags: <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/llm-anthropic/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/22/llm-anthropic",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:53:09.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "asgi-gzip 0.4",
+      "excerpt": "<p><strong>Release:</strong> <a href=\"https://github.com/simonw/asgi-gzip/releases/tag/0.4\">asgi-gzip 0.4</a></p> <p>My <a href=\"https://github.com/simonw/asgi-gzip\">asgi-gzip</a> library imitates gzip compression support from Starlette using <a href=\"https://simonwillison.net/2022/Apr/28/issue-on-changes/\">a scraping technique</a> to alert me to changes…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/22/asgi-gzip/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/22/asgi-gzip",
+      "imageUrl": null,
+      "publishedAt": "2026-12-22T23:49:26.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "Quoting Artificial Analysis",
       "excerpt": "<blockquote cite=\"https://twitter.com/artificialanlys/status/2135099265554997386\"><p>Anthropic has released Claude Opus 5.6 and Claude Sonnet 5.6, with Opus 5.6 taking the #1 spot on the Artificial Analysis Intelligence Index at less than half the Cost per Task versus Fable 5.2</p> <p>Claude Opus 5.6 (max) scores 65 on the Intelligence Index, up 3 points…",
       "author": null,
@@ -757427,6 +757961,29 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "Fetching and streaming user-provided URLs with safehttpx",
+      "excerpt": "<p><strong>Research:</strong> <a href=\"https://github.com/simonw/research/tree/main/safehttpx-evaluation#readme\">Fetching and streaming user-provided URLs with safehttpx</a></p> <p>Making user-initiated HTTP requests from inside a web application is a surprisingly gnarly problem.</p> <p>You need to consider attacks like <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/21/safehttpx-evaluation",
+      "imageUrl": null,
+      "publishedAt": "2026-12-21T04:55:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 210,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "backend",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "The Web Component (Datasette Advent Day 20)",
       "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-20-datasette-lite-web-component\">The &lt;datasette-lite&gt; Web Component (Datasette Advent Day 20)</a></strong></p> <a href=\"https://lite.datasette.io/\">Datasette Lite</a> runs Datasette entirely in your web browser using Pyodide and WebAssembly - see <a…",
       "author": null,
@@ -757436,12 +757993,12 @@
       "publishedAt": "2026-12-20T22:50:17.000Z",
       "readingMinutes": 1,
       "wordCount": 205,
-      "hnPoints": 0,
+      "hnPoints": 10,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "50999214",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=50999214",
+      "hnSubmittedAt": "2026-12-21T23:32:49.000Z",
+      "score": 10,
       "topics": [
         "frontend",
         "ai-ml"
@@ -833139,6 +833696,96 @@
       "topics": [
         "backend",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Updates to Vercel Agent Investigations in Observability Plus",
+      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus…",
+      "author": "Pranav Kanchi",
+      "sourceUrl": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "canonicalUrl": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
+      "imageUrl": "https://vercel.com/api/dynamic-og?title=Updates%20to%20Vercel%20Agent%20Investigations%20in%20Observability%20Plus&format=changelog",
+      "publishedAt": "2026-12-22T22:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Batch processing now available in beta on AI Gateway",
+      "excerpt": "Batch processing is now available in beta on AI Gateway for asynchronous text generation jobs like evaluations, classification, and bulk extraction. Batches are processed at each provider's discounted batch prices . Zero payload storage on Vercel: AI Gateway streams jobs straight to each provider's native batch API without storing prompts or responses.…",
+      "author": "Kevin Dawkins",
+      "sourceUrl": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "canonicalUrl": "https://vercel.com/changelog/batch-processing-now-available-on-ai-gateway",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/ca1553a5392b0c412e932541/a4c239eb7212d55f88564c9f40e151c2/batch-processing-og.png",
+      "publishedAt": "2026-12-22T17:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 273,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Web Analytics custom events now support up to 64 properties",
+      "excerpt": "Custom events in Vercel Web Analytics now support up to 32 properties for Pro teams and up to 64 properties for Web Analytics Plus and Enterprise teams (up from 2 and 8, respectively). Properties are the context an event records, such as the page section a click came from, the number of items in a cart, or the plan a signed-in user is on. Higher limits let…",
+      "author": "Damien Simonin Feugas",
+      "sourceUrl": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "canonicalUrl": "https://vercel.com/changelog/web-analytics-custom-events-now-support-up-to-64-properties",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/xBZ2tgKW9KnDgoWz9O4l3/6aba1c33d167f54efa8dc2b96b49f111/web-analytics-custom-events-64-properties.jpg",
+      "publishedAt": "2026-12-22T16:26:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 138,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "frontend",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Vercel Sandbox deletion now waits for shutdown",
+      "excerpt": "Vercel Sandbox now waits for the current session to stop and release its attached resources, so you can remount a Vercel Drive as soon as the delete request succeeds. Previously, the delete request could return while the session was still shutting down. Trying to mount the same drive on a new sandbox during that time could fail with 409 drive_attached .…",
+      "author": "Luke Phillips-Sheard",
+      "sourceUrl": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+      "canonicalUrl": "https://vercel.com/changelog/vercel-sandbox-deletion-now-waits-for-shutdown",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/3p6FTsVk3MlM7pG3Nh12o0/542b8633095aae59f65eba621a257217/sandbox-shutdown-og.png",
+      "publishedAt": "2026-12-22T11:51:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "security",
+        "frontend"
       ]
     },
     {
