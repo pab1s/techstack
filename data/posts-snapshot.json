@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-24T12:33:55.904Z",
+  "generatedAt": "2026-12-25T12:19:03.376Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -37111,6 +37111,28 @@
       "topics": [
         "ai-ml",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "astral-codex-ten",
+      "title": "What Child Is This",
+      "excerpt": "...",
+      "author": "Scott Alexander",
+      "sourceUrl": "https://www.astralcodexten.com/p/what-child-is-this",
+      "canonicalUrl": "https://astralcodexten.com/p/what-child-is-this",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!kCh0!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fd9e46c50-c02c-40bc-87d4-ec1ddc1a417a_848x544.webp",
+      "publishedAt": "2026-12-24T20:48:59.000Z",
+      "readingMinutes": 18,
+      "wordCount": 4034,
+      "hnPoints": 13,
+      "hnComments": 1,
+      "hnStoryId": "51043307",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51043307",
+      "hnSubmittedAt": "2026-12-24T21:59:59.000Z",
+      "score": 15,
+      "topics": [
+        "culture",
+        "ai-ml"
       ]
     },
     {
@@ -745582,6 +745604,72 @@
     },
     {
       "publicationSlug": "sakana-ai",
+      "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
+      "excerpt": "Sakana AIは2025年にApplied Teamを始動し、金融や防衛など社会の基盤となる分野で、最先端のAI技術を実装する仕事に取り組んでいます。その中でApplied Research Engineer (ARE)は、顧客の課題を理解し、AIで解くべき部分を見極め、解決策を設計して実装まで担う役割です。防衛分野でAREとして働くとはどういうことなのか。防衛部門のAREである小室 慧さんに、プロジェクトの全体像、AREの役割、チームでの働き方、そしてどのような人と一緒に働きたいかを聞きました。 インタビューイー 小室 慧 Satoshi Komuro Applied Research Engineer…",
+      "author": "Sakana AI",
+      "sourceUrl": "https://sakana.ai/defense-are-interview-2026/",
+      "canonicalUrl": "https://sakana.ai/defense-are-interview-2026",
+      "imageUrl": "https://sakana.ai/assets/home/sakana_ogp.png",
+      "publishedAt": "2026-12-27T15:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 541,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "sakana-ai",
+      "title": "Sakana AI、経済産業省・NEDOの研究開発事業に採択〜「Sakana Sawara」開発を加速〜",
+      "excerpt": "Sakana AIは、経済産業省と国立研究開発法人新エネルギー・産業技術総合開発機構（NEDO）が実施する「ポスト5G情報通信システム基盤強化研究開発事業」において、「フィジカルAIに向けたAIモデル開発の加速に関する研究開発」を実施する事業者に選ばれました。 背景 当社は2026年10月、事前学習から自社で行うモデルシリーズ「Sakana Sawara」の開発計画を発表しました（ シンポジウム開催レポート…",
+      "author": "Sakana AI",
+      "sourceUrl": "https://sakana.ai/nedo-sawara/",
+      "canonicalUrl": "https://sakana.ai/nedo-sawara",
+      "imageUrl": "https://sakana.ai/assets/azabudai-hills/fish-outside-hills.jpeg",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "sakana-ai",
+      "title": "国立情報学研究所とSakana AIがAI開発に向けた協定書を締結",
+      "excerpt": "大学共同利用機関法人 情報・システム研究機構 国立情報学研究所（NII、所長：黒橋 禎夫、東京都千代田区）とSakana AI株式会社（以下、Sakana AI、共同創業者・CEO：デイビッド・ハ、東京都港区）は、2026年12月25日、NIIがLLM-jpにおいて開発する大規模言語モデル（LLM）（以下「LLM-jpモデル」という。） 1 を、Sakana AIの「Sakana Fugu」 2 に組み込んだAIシステムの開発に向けた協定書を締結しました。 連携の背景…",
+      "author": "Sakana AI",
+      "sourceUrl": "https://sakana.ai/nii-press-release/",
+      "canonicalUrl": "https://sakana.ai/nii-press-release",
+      "imageUrl": "https://sakana.ai/assets/nii-press-release/hero.png",
+      "publishedAt": "2026-12-24T15:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "sakana-ai",
       "title": "「AIオールイン」のDeNAは、なぜSakana Marlinを選んだのか",
       "excerpt": "左から、Sakana AIの飯塚航己、DeNAの加茂雄亮さん、Sakana AIの大村壮太 経営幹部から約70人へ。新規事業、投資戦略、海外展開での活用 DeNAグループエグゼクティブ, IT本部 AI・データ戦略統括部 統括部長・加茂雄亮さんに、Sakana AIのプロダクト責任者・大村壮太と、Sakana Marlinのプロダクトオーナー・飯塚航己が話を伺いました。 この記事のポイント Sakana Marlinの利用は、経営幹部から新規事業、投資戦略、海外展開のメンバーへ広がり、約70人に 選んだ理由は、調査の品質が一定の水準で安定していることと、コストの分かりやすさ 新規事業の仮説検証、投資の初期判断、海外の規制の下調べなどに活用 大村…",
       "author": "Sakana AI",
@@ -758070,6 +758158,50 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "How I build and release Datasette plugins (Datasette Advent Day 25)",
+      "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-25-building-datasette-plugins\">How I build and release Datasette plugins (Datasette Advent Day 25)</a></strong></p> My full process for building and shipping a new Datasette plugin, using the <a href=\"https://github.com/simonw/datasette-plugin\">datasette-plugin cookiecutter template</a>, GitHub Actions…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/25/building-datasette-plugins",
+      "imageUrl": "https://img.youtube.com/vi/28nDezBQD38/maxresdefault.jpg",
+      "publishedAt": "2026-12-25T11:31:54.000Z",
+      "readingMinutes": 1,
+      "wordCount": 146,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)",
+      "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-24-dbshare-town\">Sharing SQLite databases with others on dbshare.town (Datasette Advent Day 24)</a></strong></p> <a href=\"https://dbshare.town/\">dbshare.town</a> is Alex Garcia's project that supports publishing SQLite databases using the <a href=\"https://atproto.com/\">AT Protocol</a> that backs…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/24/dbshare-town/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/24/dbshare-town",
+      "imageUrl": "https://img.youtube.com/vi/Vv4sgzu250g/maxresdefault.jpg",
+      "publishedAt": "2026-12-24T22:58:15.000Z",
+      "readingMinutes": 1,
+      "wordCount": 163,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "Datasette Edit (Datasette Advent Day 23)",
       "excerpt": "<p><strong><a href=\"https://datasette.io/videos/day-23-datasette-edit\">Datasette Edit (Datasette Advent Day 23)</a></strong></p> Datasette Edit (at <a href=\"https://edit.datasette.io/\">edit.datasette.io</a>) provides a new way to use Datasette that's designed to help create, modify, and clean SQLite database files.</p> <p>Datasette Edit evolved from <a…",
       "author": null,
@@ -758211,12 +758343,12 @@
       "publishedAt": "2026-12-21T23:59:32.000Z",
       "readingMinutes": 1,
       "wordCount": 145,
-      "hnPoints": 0,
+      "hnPoints": 4,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "51006591",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51006591",
+      "hnSubmittedAt": "2026-12-22T13:46:49.000Z",
+      "score": 4,
       "topics": [
         "ai-ml",
         "backend"
@@ -834007,6 +834139,95 @@
     },
     {
       "publicationSlug": "vercel-news",
+      "title": "GLM 5.4 from Z.ai is now available on Vercel Token Pass",
+      "excerpt": "GLM 5.4 from Z.ai is now available on Vercel Token Pass . It runs as zai/glm-5.4 , Z.ai's flagship coding and agentic model built on its Loop Transformer architecture. GLM 5.4 takes text and image input and returns text, with a 1M token context window and up to 128K output tokens on Z.ai's API. It supports tool calling, structured output, and context…",
+      "author": "Roman Olynyk",
+      "sourceUrl": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "canonicalUrl": "https://vercel.com/changelog/glm-5-4-from-z-ai-is-now-available-on-vercel-token-pass",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/39MSC5NdQhJHlY4Da0GdXj/002555af18d3e39d7ee3f61e343c037d/image.png",
+      "publishedAt": "2026-12-24T19:00:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 169,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Building vgpu, a WebGPU library designed by and for agents",
+      "excerpt": "A shader can compile and run successfully while producing the wrong image. It might draw a gradient backwards or place a reflection a few degrees off, with no error message to help a coding agent find the problem. When we started using agents to build shaders for vercel.com , someone on our team had to run each version locally, take a screenshot, and send…",
+      "author": "Matias Gonzalez Fernandez",
+      "sourceUrl": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "canonicalUrl": "https://vercel.com/blog/building-vgpu-a-webgpu-library-designed-by-and-for-agents",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/5u4JjgSE8QenT5bpPGPU3N/ca6f4b48ed79b2aa24b2b48c0bea70fe/vgpu_og.png",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1380,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Nitro v3 on Vercel",
+      "excerpt": "Nitro v3 is stable , and already in production at Vercel. Nitro is an open source server framework for APIs, web apps, and agents. v3 is a full rewrite built on standard Web APIs, with a smaller core and faster builds than v2. You can write a standalone Nitro server or use an existing app as its entry point, then deploy to Vercel or other platforms. We’re…",
+      "author": "Pooya Parsa",
+      "sourceUrl": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "canonicalUrl": "https://vercel.com/blog/nitro-v3-on-vercel",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/43zOZrIIZZ32GHKgbuk4Sb/cd112136405d81a1f5e0773966e33344/nitro-v3-silver_4x.png",
+      "publishedAt": "2026-12-24T07:00:00.000Z",
+      "readingMinutes": 2,
+      "wordCount": 445,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
+      "title": "Monitor delivery health for Vercel Drains",
+      "excerpt": "Drains settings now show a live status for each drain based on its deliveries in the last 24 hours. In the dashboard, each drain now has its own details page, with the drain’s configuration, its recent changes, and charts showing delivery volume and failure rate for up to the last 7 days. Drain statuses are also available via CLI with vercel drains list .…",
+      "author": "Luc Leray",
+      "sourceUrl": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "canonicalUrl": "https://vercel.com/changelog/monitor-delivery-health-for-vercel-drains",
+      "imageUrl": "https://assets.vercel.com/image/upload/contentful/image/e5382hct74si/V3pUrohB2tZdUdqK2IsZl/2835292771b71969a46600184e933a0d/monitor-delivery-health-for-vercel-drains-og.jpg",
+      "publishedAt": "2026-12-24T05:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "backend",
+        "frontend"
+      ]
+    },
+    {
+      "publicationSlug": "vercel-news",
       "title": "Vercel Drives are now accessible without a Sandbox",
       "excerpt": "You can now read and write files in Vercel Drives without starting a sandbox. Access Files with the SDK Use the REST API , JavaScript and Python SDKs, or Vercel CLI to upload files before an agent runs, download its results, or back up the drive. It's possible to read and write files, list directories, and check file sizes and types. The JavaScript SDK (…",
       "author": "Kishore Devireddy",
@@ -834098,7 +834319,7 @@
     {
       "publicationSlug": "vercel-news",
       "title": "Updates to Vercel Agent Investigations in Observability Plus",
-      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or or is started manually. With Observability Plus…",
+      "excerpt": "For teams created on or after December 22, Observability Plus will no longer include 10 Vercel Agent Investigations per billing cycle. Existing teams keep their current allowance and pricing. For new teams, standard Vercel Agent pricing applies from the first investigation, whether it runs automatically or is started manually. With Observability Plus and…",
       "author": "Pranav Kanchi",
       "sourceUrl": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
       "canonicalUrl": "https://vercel.com/changelog/updates-to-vercel-agent-investigations-in-observability-plus",
