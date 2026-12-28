@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-27T11:52:27.935Z",
+  "generatedAt": "2026-12-28T14:25:31.015Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -955,6 +955,28 @@
       "score": 0,
       "topics": [
         "data",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Improving Performance with HTTP Streaming",
+      "excerpt": "How HTTP Streaming can improve page performance and how Airbnb enabled it on an existing codebase",
+      "author": "Victor",
+      "sourceUrl": "https://medium.com/airbnb-engineering/improving-performance-with-http-streaming-ba9e72c66408",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/improving-performance-with-http-streaming-ba9e72c66408",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*q2A2ZjnULygCKIWuiSBKXg.jpeg",
+      "publishedAt": "2026-04-09T17:11:07.048Z",
+      "readingMinutes": 6,
+      "wordCount": 1374,
+      "hnPoints": 87,
+      "hnComments": 49,
+      "hnStoryId": "35982732",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=35982732",
+      "hnSubmittedAt": "2023-05-17T23:58:50.000Z",
+      "score": 185,
+      "topics": [
+        "systems",
         "ai-ml"
       ]
     },
@@ -2681,28 +2703,6 @@
         "data",
         "systems",
         "culture"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "Improving Performance with HTTP Streaming",
-      "excerpt": "How HTTP Streaming can improve page performance and how Airbnb enabled it on an existing codebase",
-      "author": "Victor",
-      "sourceUrl": "https://medium.com/airbnb-engineering/improving-performance-with-http-streaming-ba9e72c66408",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/improving-performance-with-http-streaming-ba9e72c66408",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*q2A2ZjnULygCKIWuiSBKXg.jpeg",
-      "publishedAt": "2023-05-17T23:58:50.000Z",
-      "readingMinutes": 6,
-      "wordCount": 1374,
-      "hnPoints": 87,
-      "hnComments": 49,
-      "hnStoryId": "35982732",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=35982732",
-      "hnSubmittedAt": "2023-05-17T23:58:50.000Z",
-      "score": 185,
-      "topics": [
-        "systems",
-        "ai-ml"
       ]
     },
     {
@@ -100186,12 +100186,12 @@
       "publishedAt": "2026-12-21T21:30:00.000Z",
       "readingMinutes": 7,
       "wordCount": 1545,
-      "hnPoints": 0,
-      "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnPoints": 43,
+      "hnComments": 9,
+      "hnStoryId": "51055548",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51055548",
+      "hnSubmittedAt": "2026-12-26T00:19:57.000Z",
+      "score": 61,
       "topics": [
         "ai-ml",
         "research"
@@ -350575,6 +350575,28 @@
     },
     {
       "publicationSlug": "exponential-view",
+      "title": "🔮 Solar after sunset",
+      "excerpt": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
+      "author": "Hannah Petrovic",
+      "sourceUrl": "https://www.exponentialview.co/p/solar-after-sunset",
+      "canonicalUrl": "https://exponentialview.co/p/solar-after-sunset",
+      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/fdccc3af-af31-4706-9342-8307855c65c0_5184x3456.jpeg",
+      "publishedAt": "2026-12-28T11:24:27.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2900,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "exponential-view",
       "title": "🔮 The reads that shaped our 2026",
       "excerpt": "The team and I have picked our top key reads from the 160 we have covered in our Sunday wondermissives this year.",
       "author": "Azeem Azhar",
@@ -403405,6 +403427,28 @@
       "topics": [
         "systems",
         "data"
+      ]
+    },
+    {
+      "publicationSlug": "google-deepmind",
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "excerpt": "",
+      "author": null,
+      "sourceUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "canonicalUrl": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini",
+      "imageUrl": "https://lh3.googleusercontent.com/_nRi1Tr2FTHrOZxsCUoUH1NBvNd4-6ph8apqgWi0tMMhOOdam5LFB5M3mCwf_mcaZg_iLcKGE79BsKkPjDstGhu0rYjLgY9AWw3sTykZ1sRMLczYPFA=w528-h297-n-nu-rw-lo",
+      "publishedAt": "2026-12-27T14:50:31.000Z",
+      "readingMinutes": null,
+      "wordCount": null,
+      "hnPoints": 181,
+      "hnComments": 211,
+      "hnStoryId": "51074534",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51074534",
+      "hnSubmittedAt": "2026-12-27T15:01:07.000Z",
+      "score": 603,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -471537,7 +471581,7 @@
       "sourceUrl": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures/",
       "canonicalUrl": "https://research.google/blog/transforming-raw-nmr-spectra-into-precise-molecular-structures",
       "imageUrl": "https://storage.googleapis.com/gweb-research2023-media/original_images/NMR1_Banner.gif",
-      "publishedAt": "2026-12-23T15:21:10.000Z",
+      "publishedAt": "2026-12-23T15:21:00.000Z",
       "readingMinutes": 3,
       "wordCount": null,
       "hnPoints": 1,
@@ -671420,6 +671464,28 @@
     },
     {
       "publicationSlug": "netflix-techblog",
+      "title": "How Netflix brings safer and faster streaming experience to the living room on crowded networks…",
+      "excerpt": "By Sekwon Choi",
+      "author": "Netflix Technology Blog",
+      "sourceUrl": "https://netflixtechblog.com/how-netflix-brings-safer-and-faster-streaming-experience-to-the-living-room-on-crowded-networks-78b8de7f758c",
+      "canonicalUrl": "https://netflixtechblog.com/how-netflix-brings-safer-and-faster-streaming-experience-to-the-living-room-on-crowded-networks-78b8de7f758c",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1109/1*6Hkq1ZCussPA1s-qtcuYOg.png",
+      "publishedAt": "2021-10-01T05:25:46.835Z",
+      "readingMinutes": 4,
+      "wordCount": 975,
+      "hnPoints": 308,
+      "hnComments": 137,
+      "hnStoryId": "22933265",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=22933265",
+      "hnSubmittedAt": "2020-04-21T09:08:22.000Z",
+      "score": 582,
+      "topics": [
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "netflix-techblog",
       "title": "Decision Making at Netflix",
       "excerpt": "Part 1 in a multipart series about decision making and experimentation at Netflix",
       "author": "Netflix Technology Blog",
@@ -672782,28 +672848,6 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=23311010",
       "hnSubmittedAt": "2020-05-26T13:44:54.000Z",
       "score": 3,
-      "topics": [
-        "systems",
-        "ai-ml"
-      ]
-    },
-    {
-      "publicationSlug": "netflix-techblog",
-      "title": "How Netflix brings safer and faster streaming experience to the living room on crowded networks…",
-      "excerpt": "By Sekwon Choi",
-      "author": "Netflix Technology Blog",
-      "sourceUrl": "https://netflixtechblog.com/how-netflix-brings-safer-and-faster-streaming-experience-to-the-living-room-on-crowded-networks-78b8de7f758c",
-      "canonicalUrl": "https://netflixtechblog.com/how-netflix-brings-safer-and-faster-streaming-experience-to-the-living-room-on-crowded-networks-78b8de7f758c",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1109/1*6Hkq1ZCussPA1s-qtcuYOg.png",
-      "publishedAt": "2020-04-21T09:08:22.000Z",
-      "readingMinutes": 4,
-      "wordCount": 975,
-      "hnPoints": 308,
-      "hnComments": 137,
-      "hnStoryId": "22933265",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=22933265",
-      "hnSubmittedAt": "2020-04-21T09:08:22.000Z",
-      "score": 582,
       "topics": [
         "systems",
         "ai-ml"
@@ -758224,6 +758268,72 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "Publishing Git repos with a static site generator",
+      "excerpt": "<p><strong><a href=\"https://alexwlchan.net/2026/static-git/\">Publishing Git repos with a static site generator</a></strong></p> Lovely piece of work by Alex Chan, who migrated <a href=\"https://alexwlchan.net/projects/\">their public projects</a> from GitHub to their own static hosting by taking advantage of Git's \"<a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/27/git-repos-static/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/27/git-repos-static",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T12:25:25.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Endings and Beginnings",
+      "excerpt": "<p><strong><a href=\"https://lucumr.pocoo.org/2026/12/27/endings-and-beginnings/\">Endings and Beginnings</a></strong></p> Armin Ronacher's end-of-year review of the current state of agentic engineering and what needs to come next. There's a lot to think about in this one.</p> <p>I share Armin's concern that the people who have opted out of this new world…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/27/endings-and-beginnings",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T11:54:04.000Z",
+      "readingMinutes": 2,
+      "wordCount": 335,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "You Can't Force People to Fix Things: An Interview with Colin Percival",
+      "excerpt": "<p><a href=\"https://news.ycombinator.com/item?id=51035138#51072289\">My comment</a> on <a href=\"https://news.ycombinator.com/item?id=51035138\">You Can&#x27;t Force People to Fix Things: An Interview with Colin Percival</a> &mdash; Hacker News.</p><p>Since I started leaning hard into coding agents, I have noticed that my tolerance for technical debt has gone…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/27/hn-51072289/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/27/hn-51072289",
+      "imageUrl": null,
+      "publishedAt": "2026-12-27T10:05:56.000Z",
+      "readingMinutes": 1,
+      "wordCount": 164,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "Quoting Sholto Douglas, Anthropic",
       "excerpt": "<blockquote cite=\"https://twitter.com/_sholtodouglas/status/2136543791209455758\"><p>5.6 is spiky - it is the smartest model available, but it is also too paranoid about rules, laws and guardrails. This obsession is the single greatest thing holding back our internal productivity (see <a…",
       "author": null,
@@ -758277,12 +758387,12 @@
       "publishedAt": "2026-12-25T11:31:54.000Z",
       "readingMinutes": 1,
       "wordCount": 146,
-      "hnPoints": 0,
+      "hnPoints": 4,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "51060898",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51060898",
+      "hnSubmittedAt": "2026-12-26T13:37:02.000Z",
+      "score": 4,
       "topics": [
         "ai-ml",
         "backend"
@@ -758321,12 +758431,12 @@
       "publishedAt": "2026-12-24T22:58:15.000Z",
       "readingMinutes": 1,
       "wordCount": 163,
-      "hnPoints": 0,
+      "hnPoints": 5,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "51061453",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51061453",
+      "hnSubmittedAt": "2026-12-26T14:33:06.000Z",
+      "score": 5,
       "topics": [
         "data",
         "ai-ml"
