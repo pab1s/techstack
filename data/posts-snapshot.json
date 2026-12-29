@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-28T14:25:31.015Z",
+  "generatedAt": "2026-12-29T13:36:55.341Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -584,6 +584,28 @@
     },
     {
       "publicationSlug": "airbnb-tech",
+      "title": "Messaging sync",
+      "excerpt": "By: Zhiyao Wang, Michelle Leon, Jason Goodman, Nick Reynolds, Julia Fu, Jeff Hodnett, Manuel Deschamps, John Pottebaum, and Charlie Jiang",
+      "author": "Zhiyao Wang",
+      "sourceUrl": "https://medium.com/airbnb-engineering/messaging-sync-scaling-mobile-messaging-at-airbnb-659142036f06",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/messaging-sync-scaling-mobile-messaging-at-airbnb-659142036f06",
+      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:769/1*fZpQ95jk81Ae7tqpkXNIwA.gif",
+      "publishedAt": "2026-07-14T17:31:36.220Z",
+      "readingMinutes": 3,
+      "wordCount": 626,
+      "hnPoints": 78,
+      "hnComments": 24,
+      "hnStoryId": "14293597",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=14293597",
+      "hnSubmittedAt": "2017-05-08T17:19:13.000Z",
+      "score": 126,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
       "title": "React Native at Airbnb",
       "excerpt": "In 2016, we took a big bet on React Native. Two years later, we’re ready to share our experience with the world and show what’s next.",
       "author": "Gabriel Peal",
@@ -624,6 +646,28 @@
       "topics": [
         "ai-ml",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "airbnb-tech",
+      "title": "Sunsetting React Native",
+      "excerpt": "Due to a variety of technical and organizational issues, we will be sunsetting React Native and putting all of our efforts into making…",
+      "author": "Gabriel Peal",
+      "sourceUrl": "https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a",
+      "canonicalUrl": "https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a",
+      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*8c-9hgBkRGcllO9CHcTzbQ.jpeg",
+      "publishedAt": "2026-07-13T16:40:51.795Z",
+      "readingMinutes": 5,
+      "wordCount": 1193,
+      "hnPoints": 43,
+      "hnComments": 20,
+      "hnStoryId": "17365451",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=17365451",
+      "hnSubmittedAt": "2018-06-21T14:29:18.000Z",
+      "score": 83,
+      "topics": [
+        "mobile",
+        "frontend"
       ]
     },
     {
@@ -4254,28 +4298,6 @@
     },
     {
       "publicationSlug": "airbnb-tech",
-      "title": "Sunsetting React Native",
-      "excerpt": "Due to a variety of technical and organizational issues, we will be sunsetting React Native and putting all of our efforts into making…",
-      "author": "Gabriel Peal",
-      "sourceUrl": "https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a",
-      "imageUrl": "https://miro.medium.com/v2/resize:fit:1200/1*8c-9hgBkRGcllO9CHcTzbQ.jpeg",
-      "publishedAt": "2018-06-21T14:29:18.000Z",
-      "readingMinutes": 5,
-      "wordCount": 1193,
-      "hnPoints": 43,
-      "hnComments": 20,
-      "hnStoryId": "17365451",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=17365451",
-      "hnSubmittedAt": "2018-06-21T14:29:18.000Z",
-      "score": 83,
-      "topics": [
-        "mobile",
-        "frontend"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
       "title": "React Native at Airbnb: The technology",
       "excerpt": "The technical details.",
       "author": "Gabriel Peal",
@@ -4669,28 +4691,6 @@
       "topics": [
         "systems",
         "product-design"
-      ]
-    },
-    {
-      "publicationSlug": "airbnb-tech",
-      "title": "Messaging sync",
-      "excerpt": "By: Zhiyao Wang, Michelle Leon, Jason Goodman, Nick Reynolds, Julia Fu, Jeff Hodnett, Manuel Deschamps, John Pottebaum, and Charlie Jiang",
-      "author": "Zhiyao Wang",
-      "sourceUrl": "https://medium.com/airbnb-engineering/messaging-sync-scaling-mobile-messaging-at-airbnb-659142036f06",
-      "canonicalUrl": "https://medium.com/airbnb-engineering/messaging-sync-scaling-mobile-messaging-at-airbnb-659142036f06",
-      "imageUrl": "https://miro.medium.com/v2/da:true/resize:fit:769/1*fZpQ95jk81Ae7tqpkXNIwA.gif",
-      "publishedAt": "2017-05-08T17:19:13.000Z",
-      "readingMinutes": 3,
-      "wordCount": 626,
-      "hnPoints": 78,
-      "hnComments": 24,
-      "hnStoryId": "14293597",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=14293597",
-      "hnSubmittedAt": "2017-05-08T17:19:13.000Z",
-      "score": 126,
-      "topics": [
-        "ai-ml",
-        "backend"
       ]
     },
     {
@@ -37111,6 +37111,28 @@
       "topics": [
         "ai-ml",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "astral-codex-ten",
+      "title": "Open Thread 466",
+      "excerpt": "...",
+      "author": "Scott Alexander",
+      "sourceUrl": "https://www.astralcodexten.com/p/open-thread-466",
+      "canonicalUrl": "https://astralcodexten.com/p/open-thread-466",
+      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/9ccc81ac-ffd2-4909-ac46-5fb03b6bbd6e_1536x1024.png",
+      "publishedAt": "2026-12-28T23:34:58.000Z",
+      "readingMinutes": 1,
+      "wordCount": 224,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "culture",
+        "ai-ml"
       ]
     },
     {
@@ -388332,7 +388354,7 @@
       "imageUrl": "https://fly.io/blog/free-postgres/assets/free-postgres.webp",
       "publishedAt": "2022-01-20T00:00:00.000Z",
       "readingMinutes": 3,
-      "wordCount": 691,
+      "wordCount": 702,
       "hnPoints": 841,
       "hnComments": 223,
       "hnStoryId": "30018197",
@@ -396621,6 +396643,28 @@
     },
     {
       "publicationSlug": "github-engineering",
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "excerpt": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro…",
+      "author": "Fabian Aguilar Gomez",
+      "sourceUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "canonicalUrl": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack",
+      "imageUrl": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png",
+      "publishedAt": "2026-12-28T16:00:00.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1369,
+      "hnPoints": 8,
+      "hnComments": 0,
+      "hnStoryId": "51089617",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51089617",
+      "hnSubmittedAt": "2026-12-28T16:04:00.000Z",
+      "score": 8,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "github-engineering",
       "title": "What if your data analytics agent can learn in between requests?",
       "excerpt": "This is a first step toward a self-improving analytics agent.",
       "author": "Tobias Tschuemperlin",
@@ -402874,6 +402918,28 @@
       "topics": [
         "data",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "google-cloud",
+      "title": "Celebrating our Google Intelligent Endpoints Champions and Partners",
+      "excerpt": "<div class=\"block-paragraph\"><p data-block-key=\"l25gl\">Organizations around the world are redefining modern work, security, and productivity with <a href=\"https://chromeenterprise.google/products/intelligent-endpoints/#\" target=\"_blank\">Google Intelligent Endpoints</a>. From safeguarding sensitive data in heavily regulated industries to mobilizing…",
+      "author": "Tricia Davis-Muffett",
+      "sourceUrl": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners/",
+      "canonicalUrl": "https://cloud.google.com/blog/products/chrome-enterprise/celebrating-our-google-intelligent-endpoints-champions-and-partners",
+      "imageUrl": "https://storage.googleapis.com/gweb-cloudblog-publish/images/header_1.max-600x600.png",
+      "publishedAt": "2026-12-28T08:00:00.000Z",
+      "readingMinutes": 5,
+      "wordCount": 1099,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "systems"
       ]
     },
     {
@@ -589559,6 +589625,29 @@
     },
     {
       "publicationSlug": "meta-engineering",
+      "title": "Astryx: Building a Design System With the Community",
+      "excerpt": "In June 2026, we open-sourced Astryx, a design system built from eight years of lessons learned from our own internal usage at Meta. Astryx rebuilds that foundation for customization, open contribution, and interfaces created by both people and AI agents. In the months since Astryx went public, the project has grown with new features, community…",
+      "author": null,
+      "sourceUrl": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community/",
+      "canonicalUrl": "https://engineering.fb.com/2026/12/28/open-source/astryx-building-a-design-system-with-the-community",
+      "imageUrl": "https://engineering.fb.com/wp-content/uploads/2026/12/Meta-Astryx-image-1b.png",
+      "publishedAt": "2026-12-28T17:00:17.000Z",
+      "readingMinutes": 4,
+      "wordCount": 962,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "frontend",
+        "culture",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "meta-engineering",
       "title": "Accelerating Meta’s Migration to Post-Quantum Cryptography",
       "excerpt": "We are accelerating our transition from classical-only public-key cryptography to vetted post-quantum protection. Recent AI-assisted cryptanalysis has made progress on the estimated security margins of current encryption standards, and it makes sense for us to accelerate our transition in order to make sure our systems and users are secure for the long…",
       "author": null,
@@ -666982,6 +667071,28 @@
       "topics": [
         "ai-ml",
         "research"
+      ]
+    },
+    {
+      "publicationSlug": "netflix-techblog",
+      "title": "From Nine Hours to One: Rethinking How Netflix Runs Machine Learning on its Catalog",
+      "excerpt": "How we rebuilt the platform that runs machine learning over every title Netflix receives — creating assets like artwork, clips and synopses, and extracting insights like tags and maturity ratings — and found that most of our pipeline was waiting. Dewang Sultania , Harry Singh , Victor Chiapaikeo , Obi-Ike Nwoke , Benjamin Klein Every title on Netflix needs…",
+      "author": "Netflix Technology Blog",
+      "sourceUrl": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4?source=rss----2615bd06b42e---4",
+      "canonicalUrl": "https://netflixtechblog.com/from-nine-hours-to-one-rethinking-how-netflix-runs-machine-learning-on-its-catalog-3c697eeed4e4",
+      "imageUrl": "https://cdn-images-1.medium.com/max/1024/1*_v3FAo4-9mzPW4jx2v6BKA.gif",
+      "publishedAt": "2026-12-28T16:47:45.000Z",
+      "readingMinutes": 17,
+      "wordCount": 3801,
+      "hnPoints": 1,
+      "hnComments": 0,
+      "hnStoryId": "51098281",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51098281",
+      "hnSubmittedAt": "2026-12-29T03:02:48.000Z",
+      "score": 1,
+      "topics": [
+        "ai-ml",
+        "systems"
       ]
     },
     {
@@ -758409,12 +758520,12 @@
       "publishedAt": "2026-12-25T08:57:27.000Z",
       "readingMinutes": 3,
       "wordCount": null,
-      "hnPoints": 0,
+      "hnPoints": 4,
       "hnComments": 0,
-      "hnStoryId": null,
-      "hnStoryUrl": null,
-      "hnSubmittedAt": null,
-      "score": 0,
+      "hnStoryId": "51087416",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51087416",
+      "hnSubmittedAt": "2026-12-28T13:40:52.000Z",
+      "score": 4,
       "topics": [
         "ai-ml",
         "backend"
