@@ -14,16 +14,21 @@ export function formatDate(iso: string, style: "short" | "long" = "short"): stri
   }
   const now = new Date();
   const diffMs = now.getTime() - date.getTime();
+  const absolute = () =>
+    new Intl.DateTimeFormat("en-US", {
+      month: "short",
+      day: "numeric",
+      timeZone: "UTC",
+      ...(date.getUTCFullYear() === now.getUTCFullYear() ? {} : { year: "numeric" }),
+    }).format(date);
+  // Future dates must not masquerade as "Today" (a scraped pricing date
+  // pinned Sakana's Fugu post at "Today" for weeks); show the real date.
+  if (diffMs < 0) return absolute();
   const diffDays = Math.floor(diffMs / 86_400_000);
-  if (diffDays <= 0) return "Today";
+  if (diffDays === 0) return "Today";
   if (diffDays === 1) return "Yesterday";
   if (diffDays < 7) return `${diffDays}d ago`;
-  return new Intl.DateTimeFormat("en-US", {
-    month: "short",
-    day: "numeric",
-    timeZone: "UTC",
-    ...(date.getUTCFullYear() === now.getUTCFullYear() ? {} : { year: "numeric" }),
-  }).format(date);
+  return absolute();
 }
 
 export function formatCompactNumber(value: number): string {

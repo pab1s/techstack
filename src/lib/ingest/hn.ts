@@ -780,7 +780,22 @@ export async function discoverHistoricalPosts(
         stats.skippedNonArticle += 1;
         continue;
       }
-      const publishedAt = page.publishedAt ?? extractDateFromUrl(candidate.canonical);
+      let publishedAt = page.publishedAt ?? extractDateFromUrl(candidate.canonical);
+      // The HN thread already discussed this URL at submittedAt, so a page
+      // date more than 180 days after that cannot be its publish date — it
+      // is a migration/lastmod stamp or a future event/pricing date scraped
+      // from the body (Sakana's /fugu landing page: HN Jun 2026, pricing
+      // date Jan 5, 2027). Treat it as undated rather than storing it; the
+      // same 180-day rule marks suspicious dates in fix-date-mismatches.
+      if (publishedAt && candidate.thread.submittedAt) {
+        const submittedMs = Date.parse(candidate.thread.submittedAt);
+        if (
+          Number.isFinite(submittedMs) &&
+          Date.parse(publishedAt) - submittedMs > 180 * 86_400_000
+        ) {
+          publishedAt = null;
+        }
+      }
       if (!publishedAt) {
         stats.skippedNoDate += 1;
         continue;

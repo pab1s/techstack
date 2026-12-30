@@ -10,7 +10,9 @@ const SNAPSHOT_PATH = path.join(process.cwd(), "data", "posts-snapshot.json");
 /**
  * Repair posts whose published_at is in the future. Cause: a publisher
  * sitemap <lastmod> recorded at site-migration time (OpenAI, Dec 2026)
- * was used as the publish date when the article page exposed none.
+ * was used as the publish date when the article page exposed none. A
+ * second cause: a future event/pricing date scraped from a landing page
+ * body (Sakana's /fugu, "Jan 5, 2027" rates announcement).
  * Re-extracts the date from the live page (display byline), falling back
  * to the HN submission timestamp, and updates DB + snapshot.
  */
@@ -50,7 +52,16 @@ async function main() {
     } catch (error) {
       console.warn(`[fix-future-dates] fetch failed for ${row.title}: ${(error as Error).message}`);
     }
-    if (!corrected && row.hn_submitted_at) corrected = row.hn_submitted_at;
+    // Re-extraction may return the same bad date (it is still on the page,
+    // e.g. Sakana's /fugu "From Jan 5, 2027" pricing text); only accept it
+    // if it is earlier and no longer in the future, else fall back to HN.
+    if (
+      (!corrected || corrected >= row.published_at || Date.parse(corrected) > Date.now()) &&
+      row.hn_submitted_at &&
+      row.hn_submitted_at < row.published_at
+    ) {
+      corrected = row.hn_submitted_at;
+    }
     if (!corrected || corrected >= row.published_at) {
       console.log(`[fix-future-dates] SKIP ${row.title} (no earlier date found)`);
       continue;

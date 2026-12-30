@@ -375,20 +375,35 @@ export function extractPageData(html: string, pageUrl: string): PageData {
     // as visible text in the hero or in embedded page props.
     const humanRe =
       /\b(January|February|March|April|May|June|July|August|September|October|November|December|Jan|Feb|Mar|Apr|Jun|Jul|Aug|Sep|Sept|Oct|Nov|Dec)\.?[ \t]+\d{1,2},?[ \t]+\d{4}\b/;
+    // A display date in the future is not a byline (e.g. a pricing-change
+    // effective date on a landing page — Sakana's /fugu page announces new
+    // rates "From Jan 5, 2027", which was scraped as its publish date and
+    // rendered as "Today" forever). Allow 48h for date-only timestamps,
+    // which parseHumanDate anchors at UTC noon of the local calendar day.
+    const plausibleHumanDate = (raw: string): string | null => {
+      const iso = parseHumanDate(raw.replace(/\./g, ""));
+      if (!iso) return null;
+      return Date.parse(iso) <= Date.now() + 48 * 60 * 60 * 1000 ? iso : null;
+    };
     const propsIdx = html.indexOf("publicationDateText");
     if (propsIdx >= 0) {
       const m = html.slice(propsIdx, propsIdx + 160).match(humanRe);
-      if (m) publishedAt = parseHumanDate(m[0].replace(/\./g, ""));
+      if (m) publishedAt = plausibleHumanDate(m[0]);
     }
     if (!publishedAt) {
       const hero = html
         .slice(0, 150_000)
         .match(new RegExp(`<p[^>]*>\\s*(${humanRe.source})\\s*</p>`, "i"));
-      if (hero) publishedAt = parseHumanDate(hero[1].replace(/\./g, ""));
+      if (hero) publishedAt = plausibleHumanDate(hero[1]);
     }
     if (!publishedAt) {
-      const human = bodyText.slice(0, 2500).match(humanRe);
-      if (human) publishedAt = parseHumanDate(human[0].replace(/\./g, ""));
+      // Take the first *plausible* date in the body, not necessarily the
+      // first date-like string: event/pricing/deadline dates near the top
+      // of a page routinely precede any byline date.
+      for (const m of bodyText.slice(0, 2500).matchAll(new RegExp(humanRe.source, "g"))) {
+        publishedAt = plausibleHumanDate(m[0]);
+        if (publishedAt) break;
+      }
     }
   }
   if (!publishedAt) publishedAt = extractDateFromUrl(pageUrl);

@@ -43,6 +43,12 @@ export function buildCandidatePost(input: CandidateInput): CandidatePost | null 
   if (!canonicalUrl) return null;
   const publishedAt = parseDateToIso(input.publishedAt);
   if (!publishedAt) return null;
+  // A publish date in the future cannot be a publish date — it is a scraped
+  // event/pricing/lastmod date (e.g. Sakana's /fugu page carried a
+  // "Jan 5, 2027" pricing date). Drop the candidate; a genuinely scheduled
+  // post is picked up by a later ingest once it is actually published.
+  // The 48h grace covers date-only timestamps anchored at UTC noon.
+  if (Date.parse(publishedAt) > Date.now() + 48 * 60 * 60 * 1000) return null;
   let sourceUrl = canonicalUrl;
   try {
     const parsed = new URL(input.link.trim());
