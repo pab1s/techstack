@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-29T13:36:55.341Z",
+  "generatedAt": "2026-12-30T12:56:05.775Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -228840,7 +228840,7 @@
     {
       "publicationSlug": "dan-luu",
       "title": "How good can you be at Codenames without knowing any words?",
-      "excerpt": "<p>About eight years ago, I was playing a game of <a href=\"https://amzn.to/4cgpzow\">Codenames</a> where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant to be a word guessing game based on word…",
+      "excerpt": "<p>About eight years ago, I was playing a game of <a href=\"https://www.amazon.com/Czech-Games-00031CGE-Codenames/dp/B014Q1XX9S\">Codenames</a> where the game state was such that our team would almost certainly lose if we didn't correctly guess all of our remaining words on our turn. From the given clue, we were unable to do this. Although the game is meant…",
       "author": null,
       "sourceUrl": "https://danluu.com/codenames/",
       "canonicalUrl": "https://danluu.com/codenames",
@@ -228935,7 +228935,7 @@
       "imageUrl": null,
       "publishedAt": "2024-02-18T00:00:00.000Z",
       "readingMinutes": 289,
-      "wordCount": 63521,
+      "wordCount": 63485,
       "hnPoints": 329,
       "hnComments": 210,
       "hnStoryId": "39424688",
@@ -231808,6 +231808,73 @@
       "topics": [
         "frontend",
         "systems"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "Confidently plan your migration to the Databricks Lakehouse with Genie Migrate Assessment, now generally available",
+      "excerpt": "Migrating from a legacy data warehouse requires teams to navigate years of accumulated tables, views, stored procedures...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "canonicalUrl": "https://databricks.com/blog/confidently-plan-your-migration-databricks-lakehouse-genie-migrate-assessment-now-generally",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/image3_0.png",
+      "publishedAt": "2026-12-29T20:22:38.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "How a global trading firm runs real-time dashboards on 100x more data",
+      "excerpt": "For a proprietary trading firm, dashboards are the main way to see, minute by minute,...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+      "canonicalUrl": "https://databricks.com/blog/how-global-trading-firm-runs-real-time-dashboards-100x-more-data",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/image2_0.png",
+      "publishedAt": "2026-12-29T14:33:44.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "product-design",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "databricks-engineering",
+      "title": "Deconstructing Lakebase",
+      "excerpt": "This post is adapted from this&nbsp;talk at PGConf.EU 2026.&nbsp;Databricks Lakebase is a fully...",
+      "author": null,
+      "sourceUrl": "https://www.databricks.com/blog/deconstructing-lakebase",
+      "canonicalUrl": "https://databricks.com/blog/deconstructing-lakebase",
+      "imageUrl": "https://www.databricks.com/sites/default/files/2026-12/Screenshot-2026-12-28-at-3.24.47-PM.png",
+      "publishedAt": "2026-12-28T23:23:59.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "data",
+        "ai-ml"
       ]
     },
     {
@@ -350597,6 +350664,28 @@
     },
     {
       "publicationSlug": "exponential-view",
+      "title": "🔮 What to watch in the AI economy in 2027",
+      "excerpt": "$200 billion of AI spend and the signals that matter for the year ahead",
+      "author": null,
+      "sourceUrl": "https://www.exponentialview.co/p/ai-economy-2027",
+      "canonicalUrl": "https://exponentialview.co/p/ai-economy-2027",
+      "imageUrl": "https://substackcdn.com/image/youtube/w_728,c_limit/Vyt_GAGdio4",
+      "publishedAt": "2026-12-30T08:30:53.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
+      ]
+    },
+    {
+      "publicationSlug": "exponential-view",
       "title": "🔮 Solar after sunset",
       "excerpt": "Cheap batteries extend our solar supercycle model. But flying cars and humanoid robots will need another breakthrough.",
       "author": "Hannah Petrovic",
@@ -396639,6 +396728,29 @@
       "topics": [
         "ai-ml",
         "culture"
+      ]
+    },
+    {
+      "publicationSlug": "github-engineering",
+      "title": "Niels Provos on bcrypt, honeypots, AI agents, and imagining how things go wrong",
+      "excerpt": "The co-creator of bcrypt talks about writing crypto code in Canada, the alleged birth of the hackathon, Google Safe Browsing, securing AI agents, cybersecurity EDM, and the forge.",
+      "author": "Pamela Fox",
+      "sourceUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/",
+      "canonicalUrl": "https://blog.github.com/security/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong",
+      "imageUrl": "https://blog.github.com/media/blog/niels-provos-on-bcrypt-honeypots-ai-agents-and-imagining-how-things-go-wrong/header.png",
+      "publishedAt": "2026-12-29T16:00:00.000Z",
+      "readingMinutes": 10,
+      "wordCount": 2098,
+      "hnPoints": 44,
+      "hnComments": 0,
+      "hnStoryId": "51106096",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51106096",
+      "hnSubmittedAt": "2026-12-29T16:35:56.000Z",
+      "score": 44,
+      "topics": [
+        "ai-ml",
+        "backend",
+        "security"
       ]
     },
     {
@@ -658372,6 +658484,28 @@
     },
     {
       "publicationSlug": "nathan-lambert",
+      "title": "2026 Interconnects year in review",
+      "excerpt": "Four years writing every week about AI.",
+      "author": "Nathan Lambert",
+      "sourceUrl": "https://www.interconnects.ai/p/2026-interconnects-year-in-review",
+      "canonicalUrl": "https://interconnects.ai/p/2026-interconnects-year-in-review",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!DWEd!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F43917ec8-bed5-4c69-9e1c-d2c9f80963fc_1024x768.jpeg",
+      "publishedAt": "2026-12-29T21:40:05.000Z",
+      "readingMinutes": 9,
+      "wordCount": 1979,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "nathan-lambert",
       "title": "Archive - Interconnects AI",
       "excerpt": "Full archive of all the posts from Interconnects AI.",
       "author": "Nathan Lambert",
@@ -658790,6 +658924,28 @@
     },
     {
       "publicationSlug": "nathan-lambert",
+      "title": "The current balance of power in open models",
+      "excerpt": "The expanded form of a testimony I prepared for Congress.",
+      "author": "Nathan Lambert",
+      "sourceUrl": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
+      "canonicalUrl": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!fktE!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fda6bb5fd-56d4-49ec-a19b-dafc917414e1_3182x1790.png",
+      "publishedAt": "2026-09-22T18:01:53.308Z",
+      "readingMinutes": 12,
+      "wordCount": 2739,
+      "hnPoints": 132,
+      "hnComments": 58,
+      "hnStoryId": "49808816",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=49808816",
+      "hnSubmittedAt": "2026-09-22T22:03:46.000Z",
+      "score": 248,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "nathan-lambert",
       "title": "Debating RSI, the US-China Gap, and Jaggedness with JS Denain of Epoch AI",
       "excerpt": "Podcast #19",
       "author": "Nathan Lambert",
@@ -658805,28 +658961,6 @@
       "hnStoryUrl": null,
       "hnSubmittedAt": null,
       "score": 0,
-      "topics": [
-        "ai-ml",
-        "research"
-      ]
-    },
-    {
-      "publicationSlug": "nathan-lambert",
-      "title": "The current balance of power in open models",
-      "excerpt": "The expanded form of a testimony I prepared for Congress.",
-      "author": "Nathan Lambert",
-      "sourceUrl": "https://www.interconnects.ai/p/the-current-balance-of-power-in-open",
-      "canonicalUrl": "https://interconnects.ai/p/the-current-balance-of-power-in-open",
-      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/da6bb5fd-56d4-49ec-a19b-dafc917414e1_3182x1790.png",
-      "publishedAt": "2026-09-21T11:56:56.000Z",
-      "readingMinutes": 13,
-      "wordCount": 2872,
-      "hnPoints": 132,
-      "hnComments": 58,
-      "hnStoryId": "49808816",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=49808816",
-      "hnSubmittedAt": "2026-09-22T22:03:46.000Z",
-      "score": 248,
       "topics": [
         "ai-ml",
         "research"
@@ -731348,6 +731482,29 @@
     },
     {
       "publicationSlug": "pytorch-blog",
+      "title": "From Atomic Contention to 100x Speedups: Redesigning PyTorch’s index_select Backward on AMD GPUs",
+      "excerpt": "TL;DR To eliminate severe atomic-addition contention on duplicate-heavy recommendation model batches, Meta and AMD contributors redesigned PyTorch’s index_select backward path on AMD GPUs (AMD Instinct™ MI300X and MI350X) by replacing...",
+      "author": "Meta Contributors: Yvonne Liu, Haoyu Zhang, Supadchaya Puangpontip, Benson Ma; AMD Contrib",
+      "sourceUrl": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus/",
+      "canonicalUrl": "https://pytorch.org/blog/from-atomic-contention-to-100x-speedups-redesigning-pytorchs-index_select-backward-on-amd-gpus",
+      "imageUrl": "https://s.w.org/images/core/emoji/17.0.2/72x72/2122.png",
+      "publishedAt": "2026-12-29T17:55:00.000Z",
+      "readingMinutes": 12,
+      "wordCount": 2576,
+      "hnPoints": 2,
+      "hnComments": 0,
+      "hnStoryId": "51107447",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51107447",
+      "hnSubmittedAt": "2026-12-29T18:04:42.000Z",
+      "score": 2,
+      "topics": [
+        "data",
+        "systems",
+        "ai-ml"
+      ]
+    },
+    {
+      "publicationSlug": "pytorch-blog",
       "title": "Customizing PyTorch Linux Wheels for Managed Software Stacks",
       "excerpt": "TL;DR PyTorch now supports customizing runtime dependency packaging for downstream Linux wheels through a user-provided hook. For deployments with independently managed accelerator software stacks, distributors can bundle selected libraries and...",
       "author": "Joshua Zhu, Zhuo Wang, Sanhong Li (Programming Language and Compiler team, Alibaba Cloud)",
@@ -758375,6 +758532,94 @@
       "topics": [
         "culture",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Quoting Helen Toner",
+      "excerpt": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/30/helen-toner",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T12:44:22.000Z",
+      "readingMinutes": 1,
+      "wordCount": 120,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Jarvis",
+      "excerpt": "<p>Using OpenAI's Skydive to voice control Bambu Studio on my Mac, describing a simple 3D object out loud which it then models <em>and sends to the printer</em>, is the most Tony Stark Jarvis experience I've ever had.</p> <p>Tags: <a href=\"https://simonwillison.net/tags/generative-ai\">generative-ai</a>, <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/30/jarvis/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/30/jarvis",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T01:28:11.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Quoting Amos Wenger",
+      "excerpt": "<blockquote cite=\"https://fasterthanli.me/articles/where-to-find-me-2027\"><p>I did enjoy writing code by hand, just like I enjoyed arguing over the merits of zero-based indexing over one-based indexing, in my twenties. Your mileage may vary: you’re entitled to your own deeply held convictions no matter your age.</p> <p>For me, it feels like I’ve graduated…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/30/amos-wenger/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/30/amos-wenger",
+      "imageUrl": null,
+      "publishedAt": "2026-12-30T01:19:23.000Z",
+      "readingMinutes": 1,
+      "wordCount": 128,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Datasette video advent calendar retrospective",
+      "excerpt": "<p>From December 1st to 25th I published <a href=\"https://datasette.io/advent#2026\">a short daily video</a> illustrating one of the features that we added to the Datasette ecosystem of tools over the course of 2026. I recorded 22 of these videos and Alex Garcia made the other 3. Here's a retrospective on the Datasette advent calendar project.</p> <p><img…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/29/advent-calendar-retrospective",
+      "imageUrl": "https://static.simonwillison.net/static/2026/datasette-advent-grid.webp",
+      "publishedAt": "2026-12-29T20:24:35.000Z",
+      "readingMinutes": 13,
+      "wordCount": 2933,
+      "hnPoints": 3,
+      "hnComments": 0,
+      "hnStoryId": "51111443",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51111443",
+      "hnSubmittedAt": "2026-12-29T22:52:08.000Z",
+      "score": 3,
+      "topics": [
+        "ai-ml",
+        "culture"
       ]
     },
     {
