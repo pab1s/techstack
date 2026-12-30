@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-30T12:56:05.775Z",
+  "generatedAt": "2026-12-30T19:39:14.837Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -745960,28 +745960,6 @@
     },
     {
       "publicationSlug": "sakana-ai",
-      "title": "Sakana Fugu — Multi-agent System as A Model",
-      "excerpt": "One model to command them all",
-      "author": null,
-      "sourceUrl": "https://sakana.ai/fugu",
-      "canonicalUrl": "https://sakana.ai/fugu",
-      "imageUrl": "https://sakana.ai/assets/fugu_lp/ogp.png",
-      "publishedAt": "2027-01-05T12:00:00.000Z",
-      "readingMinutes": 2,
-      "wordCount": 348,
-      "hnPoints": 247,
-      "hnComments": 127,
-      "hnStoryId": "48624782",
-      "hnStoryUrl": "https://news.ycombinator.com/item?id=48624782",
-      "hnSubmittedAt": "2026-06-22T02:08:18.000Z",
-      "score": 501,
-      "topics": [
-        "ai-ml",
-        "research"
-      ]
-    },
-    {
-      "publicationSlug": "sakana-ai",
       "title": "防衛分野で、AIにできることを形にする：Sakana AI、Applied Research Engineer インタビュー",
       "excerpt": "Sakana AIは2025年にApplied Teamを始動し、金融や防衛など社会の基盤となる分野で、最先端のAI技術を実装する仕事に取り組んでいます。その中でApplied Research Engineer (ARE)は、顧客の課題を理解し、AIで解くべき部分を見極め、解決策を設計して実装まで担う役割です。防衛分野でAREとして働くとはどういうことなのか。防衛部門のAREである小室 慧さんに、プロジェクトの全体像、AREの役割、チームでの働き方、そしてどのような人と一緒に働きたいかを聞きました。 インタビューイー 小室 慧 Satoshi Komuro Applied Research Engineer…",
       "author": "Sakana AI",
@@ -746394,6 +746372,28 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=48802878",
       "hnSubmittedAt": "2026-07-06T10:37:00.000Z",
       "score": 2,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "sakana-ai",
+      "title": "Sakana Fugu — Multi-agent System as A Model",
+      "excerpt": "One model to command them all",
+      "author": null,
+      "sourceUrl": "https://sakana.ai/fugu",
+      "canonicalUrl": "https://sakana.ai/fugu",
+      "imageUrl": "https://sakana.ai/assets/fugu_lp/ogp.png",
+      "publishedAt": "2026-06-22T02:08:18.000Z",
+      "readingMinutes": 2,
+      "wordCount": 348,
+      "hnPoints": 247,
+      "hnComments": 127,
+      "hnStoryId": "48624782",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=48624782",
+      "hnSubmittedAt": "2026-06-22T02:08:18.000Z",
+      "score": 501,
       "topics": [
         "ai-ml",
         "research"
