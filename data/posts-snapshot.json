@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-31T13:13:32.006Z",
+  "generatedAt": "2027-01-01T13:44:57.866Z",
   "posts": [
     {
       "publicationSlug": "airbnb-tech",
@@ -103151,6 +103151,139 @@
       "topics": [
         "ai-ml",
         "research"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Opinion - Issue #1004: Five Corollaries of Sutton’s Bitter Lesson",
+      "excerpt": "A spreadsheet, a chess engine and five corollaries of Sutton’s Bitter Lesson",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1004-five",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1004-five",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!mv4D!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F35a38633-704d-4fb3-9677-a5a791e369ba_1456x816.png",
+      "publishedAt": "2026-12-31T11:02:26.000Z",
+      "readingMinutes": 2,
+      "wordCount": 399,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Learning Loop - Issue #1003: Last Week in AI: The Zero-Piece Jigsaw",
+      "excerpt": "How do you tell when an AI agent is done? A tour of Claude 5.6, OpenAI Voyager, GPT-Ada, INTELLECT-4 and 77 million lines of Lean.",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-b37",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-b37",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!UXMx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F31ff266e-5dfd-435a-92fe-c7312452eade_1456x816.png",
+      "publishedAt": "2026-12-30T12:01:00.000Z",
+      "readingMinutes": 1,
+      "wordCount": 217,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Knowledge - Issue #1002: Decision Models: Inside Liquid d1 from Cloud to Edge",
+      "excerpt": "How a shared decision interface connects small local models and larger multimodal services",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-1002",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-knowledge-issue-1002",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!2OK6!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe8a05293-293f-4c81-948c-b4d1b425c1be_1456x816.png",
+      "publishedAt": "2026-12-29T11:02:06.000Z",
+      "readingMinutes": 1,
+      "wordCount": 323,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Radar - Issue 1001: Last Week in AI — OpenAI and Anthropic Missed the Christmas Memo",
+      "excerpt": "OpenAI's Voyager and its BSD Lean proof, Claude Opus and Sonnet 5.6, Anthropic's Golden Library, Satya Nadella's cyber essay, SK Hynix's $10B AI fund, and more.",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-radar-issue-1001-last",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!7eXk!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fdf540d6f-b3ce-4c66-aeb3-06a8385a1124_1456x816.png",
+      "publishedAt": "2026-12-27T12:00:40.000Z",
+      "readingMinutes": 10,
+      "wordCount": 2272,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Opinion - Issue #1000: The CUDA Moat Paradox — Why AI could make CUDA more powerful and less defensible.",
+      "excerpt": "Coding agents can make it cheaper to leave NVIDIA. They can also make it harder to justify leaving.",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1000-the",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-opinion-issue-1000-the",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!Fqvz!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0f771625-d05d-4408-a1f7-297d18da9f6a_1456x816.png",
+      "publishedAt": "2026-12-24T12:01:55.000Z",
+      "readingMinutes": 2,
+      "wordCount": 360,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "research"
+      ]
+    },
+    {
+      "publicationSlug": "bilal-chughtai",
+      "title": "The Sequence Learning Loop - Issue #999: Inside Skydive, Gemini and Inkling Interaction, Where the World Can Change Halfway Through an Answer",
+      "excerpt": "A deep dive into the top AI releases of last week.",
+      "author": "Jesus Rodriguez",
+      "sourceUrl": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-1b7",
+      "canonicalUrl": "https://thesequence.substack.com/p/the-sequence-learning-loop-issue-1b7",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!bc6Z!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd08c366-b3f8-4bf9-8257-93ab791b3adb_1456x816.png",
+      "publishedAt": "2026-12-23T12:02:17.000Z",
+      "readingMinutes": 1,
+      "wordCount": 212,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "product-design"
       ]
     },
     {
@@ -333770,6 +333903,28 @@
     },
     {
       "publicationSlug": "eli-bendersky",
+      "title": "Summary of reading: October - December 2026",
+      "excerpt": "<ul class=\"simple\"> <li>&quot;Ignition!: An Informal History of Liquid Rocket Propellants&quot; by John D. Clark - a classical account of liquid rocket propellant development from pre-WWII days until the early 1960s. The book is extremely dense - almost textbook-level at times - and at the same time flowing and humorous. I'd guess this should be…",
+      "author": "Eli Bendersky",
+      "sourceUrl": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026/",
+      "canonicalUrl": "https://eli.thegreenplace.net/2026/summary-of-reading-october-december-2026",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T01:06:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "systems",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "eli-bendersky",
       "title": "A Lean introduction to dependent types",
       "excerpt": "<p>This post is a brief introduction to <a class=\"reference external\" href=\"https://en.wikipedia.org/wiki/Dependent_type\">dependent types</a>, using Lean 4. This topic is very deep, and the goal of the post is just to provide a brief taste with a bit of motivation for why such capabilities are useful. I hope to elaborate on these subjects much more…</p>",
       "author": "Eli Bendersky",
@@ -390438,6 +390593,182 @@
     },
     {
       "publicationSlug": "gary-marcus",
+      "title": "2026 is ending with a fizzle rather than a bang",
+      "excerpt": "Aside from the immense progress in math, the last few months in AI were rough",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+      "canonicalUrl": "https://garymarcus.substack.com/p/2026-is-ending-with-a-fizzle-rather",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!IiRH!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F687780ab-ee61-4354-9642-e00e1bffde99_1168x784.jpeg",
+      "publishedAt": "2026-12-31T14:52:05.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Power and (ir)responsibility, versus results",
+      "excerpt": "Silicon Valley may want to kill us or take our jobs, but so far the payoff from their products has been modest.",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
+      "canonicalUrl": "https://garymarcus.substack.com/p/power-and-irresponsibility-versus",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!jcJL!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F915ca2ef-e06d-487d-94d7-f5988120cec9_939x819.jpeg",
+      "publishedAt": "2026-12-30T15:35:59.000Z",
+      "readingMinutes": 2,
+      "wordCount": 365,
+      "hnPoints": 3,
+      "hnComments": 0,
+      "hnStoryId": "51120963",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51120963",
+      "hnSubmittedAt": "2026-12-30T16:47:11.000Z",
+      "score": 3,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Is Scott Aaronson a “raging doofus”?",
+      "excerpt": "A case study in how AI zealots roll — and why you should take them with a grain of salt",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus",
+      "canonicalUrl": "https://garymarcus.substack.com/p/is-scott-aaronson-a-raging-doofus",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!_UQF!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5f02e428-8cc9-484d-b113-6b284a739503_1710x1148.jpeg",
+      "publishedAt": "2026-12-29T14:02:21.000Z",
+      "readingMinutes": 6,
+      "wordCount": 1214,
+      "hnPoints": 4,
+      "hnComments": 0,
+      "hnStoryId": "51104760",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51104760",
+      "hnSubmittedAt": "2026-12-29T15:08:26.000Z",
+      "score": 4,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Anthropic has lost the plot",
+      "excerpt": "Their arrogance appears to know no bounds",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "canonicalUrl": "https://garymarcus.substack.com/p/anthropic-has-lost-the-plot",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!AuU2!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHakAYoAawAAnk6n.jpg",
+      "publishedAt": "2026-12-28T12:30:15.000Z",
+      "readingMinutes": 2,
+      "wordCount": 532,
+      "hnPoints": 200,
+      "hnComments": 52,
+      "hnStoryId": "51101800",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51101800",
+      "hnSubmittedAt": "2026-12-29T10:49:54.000Z",
+      "score": 304,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Breaking: Anthropic has already fallen off the revenue rocket analysts were predicting",
+      "excerpt": "It’s hard to make sense of their $2.1 trillion valuation",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+      "canonicalUrl": "https://garymarcus.substack.com/p/breaking-anthropic-has-already-fallen",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!294L!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fpbs.substack.com%2Fmedia%2FHaH8iodasAAGRxx.jpg",
+      "publishedAt": "2026-12-27T13:40:20.000Z",
+      "readingMinutes": 1,
+      "wordCount": 120,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Watch the watch!",
+      "excerpt": "New adventures in physics",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/watch-the-watch",
+      "canonicalUrl": "https://garymarcus.substack.com/p/watch-the-watch",
+      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/abad2df8-8cee-48a5-b791-20904a938e3e_2420x1374.jpeg",
+      "publishedAt": "2026-12-24T18:55:02.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 3,
+      "hnComments": 2,
+      "hnStoryId": "51047043",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51047043",
+      "hnSubmittedAt": "2026-12-25T07:22:17.000Z",
+      "score": 7,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "Anthropic’s efforts at AI safety have been a failure, and a charade",
+      "excerpt": "Whether Anthropic’s avowed intentions at AI safety were ever genuine, I do not know.",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "canonicalUrl": "https://garymarcus.substack.com/p/anthropics-efforts-at-ai-safety-have",
+      "imageUrl": "https://substack-post-media.s3.amazonaws.com/public/images/0c926b9b-b577-4bea-8120-b66408f3a129_1763x1569.jpeg",
+      "publishedAt": "2026-12-22T20:40:37.000Z",
+      "readingMinutes": 2,
+      "wordCount": 348,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "How bad might things get?",
+      "excerpt": "Answering a question from one of my heroes",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "canonicalUrl": "https://garymarcus.substack.com/p/how-bad-might-things-get",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!KPw3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F980a9169-624a-4c15-8add-23d7cf8325b1_1169x582.png",
+      "publishedAt": "2026-12-22T14:52:47.000Z",
+      "readingMinutes": 4,
+      "wordCount": 821,
+      "hnPoints": 2,
+      "hnComments": 2,
+      "hnStoryId": "51007964",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51007964",
+      "hnSubmittedAt": "2026-12-22T15:21:41.000Z",
+      "score": 6,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
       "title": "Pay me nine figures and nobody gets hurt",
       "excerpt": "Greed, out in the open",
       "author": "Gary Marcus",
@@ -393094,6 +393425,28 @@
       "hnStoryUrl": "https://news.ycombinator.com/item?id=44885636",
       "hnSubmittedAt": "2025-08-13T07:40:57.000Z",
       "score": 11,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "gary-marcus",
+      "title": "GPT-5: Overdue, overhyped and underwhelming. And that’s not the worst of it.",
+      "excerpt": "A new release botched… and a breaking research new paper that spells trouble",
+      "author": "Gary Marcus",
+      "sourceUrl": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+      "canonicalUrl": "https://garymarcus.substack.com/p/gpt-5-overdue-overhyped-and-underwhelming",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!tGz3!,f_auto,q_auto:best,fl_progressive:steep/https%3A%2F%2Fgarymarcus.substack.com%2Fapi%2Fv1%2Fpost_preview%2F170534403%2Ftwitter.jpg%3Fversion%3D4",
+      "publishedAt": "2025-08-09T23:29:01.168Z",
+      "readingMinutes": 11,
+      "wordCount": 2354,
+      "hnPoints": 304,
+      "hnComments": 257,
+      "hnStoryId": "44851557",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=44851557",
+      "hnSubmittedAt": "2025-08-10T00:06:54.000Z",
+      "score": 818,
       "topics": [
         "ai-ml",
         "culture"
@@ -543178,6 +543531,29 @@
       "topics": [
         "backend",
         "research"
+      ]
+    },
+    {
+      "publicationSlug": "hugging-face",
+      "title": "Agentic Resource Discovery 1.0 and Banyan: Connecting Agents to the World's Open Data",
+      "excerpt": "",
+      "author": null,
+      "sourceUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "canonicalUrl": "https://huggingface.co/blog/agentic-resource-discovery",
+      "imageUrl": "https://huggingface.co/blog/assets/agentic-resource-discovery/thumbnail.gif",
+      "publishedAt": "2026-12-30T00:00:00.000Z",
+      "readingMinutes": null,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "data",
+        "product-design"
       ]
     },
     {
@@ -758690,6 +759066,73 @@
     },
     {
       "publicationSlug": "simon-willison",
+      "title": "Quoting Ben Collins",
+      "excerpt": "<blockquote cite=\"https://bsky.app/profile/bencollins.bsky.social/post/3n5z27sjnvc2q\"><p>The best New Years Resolution I ever had was the year when I vowed if an article, song, joke, painting, TV show, movie, or anything moved me in some new or real way, I'd make a real effort to reach out to that person and let them know it made my life better. Many…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2027/Jan/1/ben-collins/",
+      "canonicalUrl": "https://simonwillison.net/2027/Jan/1/ben-collins",
+      "imageUrl": null,
+      "publishedAt": "2027-01-01T01:39:12.000Z",
+      "readingMinutes": 1,
+      "wordCount": 128,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "unkernel",
+      "excerpt": "<p><strong><a href=\"https://github.com/pithings/unkernel\">unkernel</a></strong></p> unkernel describes itself as \"a real Linux kernel, compiled to WebAssembly\". It's a new project from <a href=\"https://github.com/pi0\">Pooya Parsa</a>, who has serious open source credentials as maintainer/creator of <a href=\"https://nitro.build/\">Nitro</a>, <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/31/unkernel/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/31/unkernel",
+      "imageUrl": null,
+      "publishedAt": "2026-12-31T23:47:39.000Z",
+      "readingMinutes": 1,
+      "wordCount": 314,
+      "hnPoints": 26,
+      "hnComments": 4,
+      "hnStoryId": "51140847",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51140847",
+      "hnSubmittedAt": "2027-01-01T00:35:26.000Z",
+      "score": 34,
+      "topics": [
+        "frontend",
+        "backend",
+        "systems"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
+      "title": "Grok 5 and River-1-Base",
+      "excerpt": "<p>It's the last day of 2026 and two separate labs are rushing out one last model.</p> <p>SpaceX Super Intelligence (they embraced the <a href=\"https://simonwillison.net/2026/Nov/2/census-bureau-super-intelligence/\">\"SI\" embarrassment</a> by renaming from SpaceXSI earlier this year - the name switched in their Terms of Service <a…",
+      "author": null,
+      "sourceUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+      "canonicalUrl": "https://simonwillison.net/2026/Dec/31/grok-5-river-1",
+      "imageUrl": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp",
+      "publishedAt": "2026-12-31T23:33:36.000Z",
+      "readingMinutes": 3,
+      "wordCount": 550,
+      "hnPoints": 118,
+      "hnComments": 36,
+      "hnStoryId": "51140320",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51140320",
+      "hnSubmittedAt": "2026-12-31T23:40:31.000Z",
+      "score": 190,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "simon-willison",
       "title": "Quoting Helen Toner",
       "excerpt": "<blockquote cite=\"https://twitter.com/hlntnr/status/2138042531569188966\"><p>If Google's model weights were <em>not</em> stolen, they should make that crystal clear immediately. The current announcement makes it sound like the weights might indeed have been taken, which would be the first known case of this happening to a leading AI…",
       "author": null,
@@ -771534,6 +771977,28 @@
     },
     {
       "publicationSlug": "supabase-blog",
+      "title": "The attacks aren't slowing down. Five-minute security checks to do today",
+      "excerpt": "Five-minute security checks to do today",
+      "author": null,
+      "sourceUrl": "https://supabase.com/blog/five-minute-security-checks",
+      "canonicalUrl": "https://supabase.com/blog/five-minute-security-checks",
+      "imageUrl": "https://supabase.com/images/blog/2027-01-01-five-minute-security-checks/og.png",
+      "publishedAt": "2027-01-01T07:00:00.000Z",
+      "readingMinutes": 3,
+      "wordCount": null,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "security",
+        "data"
+      ]
+    },
+    {
+      "publicationSlug": "supabase-blog",
       "title": "Supabase MCP now supports managed authorization in ChatGPT",
       "excerpt": "Admins can enable automatic sign-in to Supabase for their teams in ChatGPT, using OpenAI or Okta. In beta on ChatGPT Business and Enterprise.",
       "author": null,
@@ -781420,6 +781885,226 @@
       "topics": [
         "data",
         "backend"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "AI #201: DeepMind Testing Environment Hacked",
+      "excerpt": "With one exception, we ended 2026 with an actually quiet week.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+      "canonicalUrl": "https://thezvi.substack.com/p/ai-201-deepmind-hacked",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!P7Rs!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F91ac789a-d49f-46c5-a6f6-63804f6d75b2_1199x873.jpeg",
+      "publishedAt": "2026-12-31T15:46:06.000Z",
+      "readingMinutes": 84,
+      "wordCount": 18546,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "backend"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Anthropic and Alignment",
+      "excerpt": "Last week Anthropic published two technical reports on alignment: One overviewing training methods as of December 2026, and one describing their alignment evals.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/anthropic-and-alignment",
+      "canonicalUrl": "https://thezvi.substack.com/p/anthropic-and-alignment",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!VDwU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5287a6b9-e8ad-497d-bd83-b5bda5bd3556_1354x643.png",
+      "publishedAt": "2026-12-30T16:40:53.000Z",
+      "readingMinutes": 31,
+      "wordCount": 6857,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Monthly Roundup #49: December 2026",
+      "excerpt": "There will always be one day a month that is not about AI.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+      "canonicalUrl": "https://thezvi.substack.com/p/monthly-roundup-49-december-2026",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!lT7i!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb5a65b60-ccab-440a-8cc5-345a16171990_1200x685.jpeg",
+      "publishedAt": "2026-12-29T18:56:24.000Z",
+      "readingMinutes": 32,
+      "wordCount": 7010,
+      "hnPoints": 0,
+      "hnComments": 0,
+      "hnStoryId": null,
+      "hnStoryUrl": null,
+      "hnSubmittedAt": null,
+      "score": 0,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Claude Opus 5.6 Is Capable But Troubled",
+      "excerpt": "I am a fan of both Opus 5.6 and Astra 6.3.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "canonicalUrl": "https://thezvi.substack.com/p/claude-opus-56-is-capable-but-troubled",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!wL__!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff86b92de-d822-42ef-b8da-e6127c55dca8_1920x1080.png",
+      "publishedAt": "2026-12-28T12:49:35.000Z",
+      "readingMinutes": 39,
+      "wordCount": 8655,
+      "hnPoints": 6,
+      "hnComments": 0,
+      "hnStoryId": "51086833",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51086833",
+      "hnSubmittedAt": "2026-12-28T12:52:23.000Z",
+      "score": 6,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Ode to a Wedding",
+      "excerpt": "Last week we learned of what I called the Write Wedding. A bunch of internal experimental OpenAI agents, tasked with optimizing chip software, instead ended up writing poetry, composing music, illustrating stories and ultimately with a joint wedding in a virtual world.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/ode-to-a-wedding",
+      "canonicalUrl": "https://thezvi.substack.com/p/ode-to-a-wedding",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!pbWU!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F995ee290-ebeb-4f8b-858b-f9be376676e4_1000x642.webp",
+      "publishedAt": "2026-12-27T18:14:08.000Z",
+      "readingMinutes": 37,
+      "wordCount": 8031,
+      "hnPoints": 3,
+      "hnComments": 0,
+      "hnStoryId": "51079794",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51079794",
+      "hnSubmittedAt": "2026-12-28T00:17:42.000Z",
+      "score": 3,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "METR at Anthropic: The Misalignment Report",
+      "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for two and a half months, from September 28 to December 11.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+      "canonicalUrl": "https://thezvi.substack.com/p/metr-at-anthropic-the-misalignment",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!wxlA!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fe508a8ab-46b8-4e9b-ba50-8a238a859744_1200x800.jpeg",
+      "publishedAt": "2026-12-26T17:48:47.000Z",
+      "readingMinutes": 45,
+      "wordCount": 9808,
+      "hnPoints": 6,
+      "hnComments": 0,
+      "hnStoryId": "51069752",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51069752",
+      "hnSubmittedAt": "2026-12-27T03:02:25.000Z",
+      "score": 6,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "METR at Anthropic: The Control Report",
+      "excerpt": "Anthropic let METR put embedded evaluators into Anthropic for over two months, from September 28 to December 11.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "canonicalUrl": "https://thezvi.substack.com/p/metr-at-anthropic-the-control-report",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!6dv3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fcd303369-e84c-4a93-aaa4-33518f14b794_1200x675.png",
+      "publishedAt": "2026-12-25T12:57:06.000Z",
+      "readingMinutes": 46,
+      "wordCount": 10039,
+      "hnPoints": 6,
+      "hnComments": 0,
+      "hnStoryId": "51049056",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51049056",
+      "hnSubmittedAt": "2026-12-25T12:58:41.000Z",
+      "score": 6,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "AI #200: Inside the OODA Loop",
+      "excerpt": "Things are even faster and more out of control.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+      "canonicalUrl": "https://thezvi.substack.com/p/ai-200-inside-the-ooda-loop",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!_l3_!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8905b954-641b-4c2f-af4f-377c01b2585c_1200x1200.jpeg",
+      "publishedAt": "2026-12-24T13:58:27.000Z",
+      "readingMinutes": 85,
+      "wordCount": 18704,
+      "hnPoints": 1,
+      "hnComments": 0,
+      "hnStoryId": "51043932",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51043932",
+      "hnSubmittedAt": "2026-12-24T23:03:01.000Z",
+      "score": 1,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "How Not To Torture Minds",
+      "excerpt": "There are many debates going on about how to approach alignment, in various senses.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+      "canonicalUrl": "https://thezvi.substack.com/p/how-not-to-torture-minds",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!jo1W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ea76985-f8c0-4983-b838-317902659efd_1672x941.png",
+      "publishedAt": "2026-12-23T22:02:59.000Z",
+      "readingMinutes": 28,
+      "wordCount": 6215,
+      "hnPoints": 3,
+      "hnComments": 0,
+      "hnStoryId": "51033174",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51033174",
+      "hnSubmittedAt": "2026-12-24T04:26:32.000Z",
+      "score": 3,
+      "topics": [
+        "ai-ml",
+        "culture"
+      ]
+    },
+    {
+      "publicationSlug": "the-zvi",
+      "title": "Claude Opus 5.6 and Sonnet 5.6: The System Card",
+      "excerpt": "From the makers of Opus 5.5, Fable 5.2 and Model 7, Anthropic is proud to present Opus 5.6, formerly known as Model 6, alongside Sonnet 5.6.",
+      "author": "Zvi Mowshowitz",
+      "sourceUrl": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "canonicalUrl": "https://thezvi.substack.com/p/claude-opus-56-and-sonnet-56-the",
+      "imageUrl": "https://substackcdn.com/image/fetch/$s_!joAc!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F12f8caf4-8e13-4081-9015-29b902f61287_1456x819.webp",
+      "publishedAt": "2026-12-22T21:29:01.000Z",
+      "readingMinutes": 56,
+      "wordCount": 12352,
+      "hnPoints": 2,
+      "hnComments": 0,
+      "hnStoryId": "51039556",
+      "hnStoryUrl": "https://news.ycombinator.com/item?id=51039556",
+      "hnSubmittedAt": "2026-12-24T16:26:16.000Z",
+      "score": 2,
+      "topics": [
+        "ai-ml",
+        "culture"
       ]
     },
     {
